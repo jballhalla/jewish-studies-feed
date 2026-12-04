@@ -1,297 +1,347 @@
 {
-  "update": "2026-11-27T17:16:33.302932",
-  "articles_count": 41,
-  "filtered_date": "2026-11-27",
-  "week_start": "2026-11-20",
+  "update": "2026-12-04T15:41:56.477181",
+  "articles_count": 45,
+  "filtered_date": "2026-12-04",
+  "week_start": "2026-11-27",
   "has_articles": true,
   "sources": {
-    "Haaretz": {
-      "count": 8,
+    "Jewish Journal": {
+      "count": 3,
       "articles": [
         {
-          "title": "Settlers risk damaging ancient West Bank mikveh by filling it with water without permit",
-          "description": "The mikveh at the Hasmonean Winter Palaces near Jericho was emptied on IDF orders after a week underwater. Emek Shaveh nonprofit said it documented 20 cases of damage to West Bank archaeological sites by Jews over the past year",
-          "link": "https://www.haaretz.com/west-bank/2026-11-26/ty-article/.premium/settlers-risk-damaging-ancient-w-bank-mikveh-fill-it-with-water-without-permit/000001a2-18d0-d3c8-adab-9cd626750000",
-          "source": "Haaretz",
-          "author": "Nir Hasson",
-          "published": "2026-11-26T19:04:11",
-          "scraped_at": "2026-11-26T23:31:16.419334",
-          "guid": "https://www.haaretz.com/west-bank/2026-11-26/ty-article/.premium/settlers-risk-damaging-ancient-w-bank-mikveh-fill-it-with-water-without-permit/000001a2-18d0-d3c8-adab-9cd626750000"
+          "title": "Groundbreaking Jews of Color Study Reveals New Insights on Community",
+          "description": "The study features quantitative and qualitative data from past studies, essays, memoirs, and other nonfiction writing by and about Jews of Color. The post Groundbreaking Jews of Color Study Reveals New Insights on Community appeared first on Jewish Journal .",
+          "link": "https://jewishjournal.com/community/394730/groundbreaking-jews-of-color-study-reveals-new-insights-on-community/",
+          "source": "Jewish Journal",
+          "author": "Kylie Ora Lobell",
+          "published": "2026-12-04T03:44:06",
+          "scraped_at": "2026-12-04T13:12:33.226512",
+          "guid": "https://jewishjournal.com/?p=394730"
         },
         {
-          "title": "The trouble with 'Zio': Nazis, progressives and the convergence of hate",
-          "description": "Popularized by ex-KKK head David Duke, the 'Zio' slur has seeped into U.S. progressive spaces. Is there now a meeting of minds, fueled by antisemitism and the Gaza and Iran wars, between political extremes?",
-          "link": "https://www.haaretz.com/us-news/2026-11-25/ty-article-magazine/.premium/the-trouble-with-zio-nazis-progressives-and-the-convergence-of-hate/000001a2-132c-ddf8-a5e2-5b3fba650000",
-          "source": "Haaretz",
-          "author": "Esther Solomon",
-          "published": "2026-11-25T18:59:56",
-          "scraped_at": "2026-11-25T22:58:20.794547",
-          "guid": "https://www.haaretz.com/us-news/2026-11-25/ty-article-magazine/.premium/the-trouble-with-zio-nazis-progressives-and-the-convergence-of-hate/000001a2-132c-ddf8-a5e2-5b3fba650000"
+          "title": "Celebrating the Jewish Contribution to America",
+          "description": "In a volume that is deeply informative and at times inspiring, Halpern cogently and convincingly proves his thesis that – in the words of Calvin Coolidge – “Hebraic mortar cemented the foundations of American democracy.” The post Celebrating the Jewish Contribution to America appeared first on Jewish Journal .",
+          "link": "https://jewishjournal.com/culture/arts/books/394641/celebrating-the-jewish-contribution-to-america/",
+          "source": "Jewish Journal",
+          "author": "Ilana Kurshan",
+          "published": "2026-12-02T08:34:58",
+          "scraped_at": "2026-12-02T23:57:25.357549",
+          "guid": "https://jewishjournal.com/?p=394641"
         },
         {
-          "title": "Echoes of classic antisemitism on Israeli TV",
-          "description": "In a regime based on supremacy, there's no contradiction in depicting a minority as both inferior and a threat to the state",
-          "link": "https://www.haaretz.com/opinion/2026-11-25/ty-article-opinion/.premium/echoes-of-classic-antisemitism-on-israeli-tv/000001a2-13fd-d62f-a5ff-dffdee660000",
-          "source": "Haaretz",
-          "author": "Hanin Majadli",
-          "published": "2026-11-25T21:28:12",
-          "scraped_at": "2026-11-25T22:58:20.794407",
-          "guid": "https://www.haaretz.com/opinion/2026-11-25/ty-article-opinion/.premium/echoes-of-classic-antisemitism-on-israeli-tv/000001a2-13fd-d62f-a5ff-dffdee660000"
+          "title": "Building a Shared Society: Mohammad Darawshe’s Mission to Bring Jews and Arabs Together",
+          "description": "Founded in 1949, Givat Haviva is Israel's oldest and one of its largest organizations dedicated to advancing Jewish-Arab relations and building a shared society. The post Building a Shared Society: Mohammad Darawshe&#8217;s Mission to Bring Jews and Arabs Together appeared first on Jewish Journal .",
+          "link": "https://jewishjournal.com/community/394590/building-a-shared-society-mohammad-darawshes-mission-to-bring-jews-and-arabs-together/",
+          "source": "Jewish Journal",
+          "author": "Ayala Or-El",
+          "published": "2026-11-30T08:14:10",
+          "scraped_at": "2026-11-30T14:57:33.265672",
+          "guid": "https://jewishjournal.com/?p=394590"
+        }
+      ]
+    },
+    "The Forward": {
+      "count": 6,
+      "articles": [
+        {
+          "title": "94% of U.S. Jews celebrate Hanukkah, a third mark Christmas and lots eat Chinese food, Pew finds",
+          "description": "(JTA) — When Hanukkah begins this Friday night, roughly six out of seven American Jews will mark the occasion by lighting a menorah, according to a new Pew Research Center survey. The study released Thursday shows an overwhelming majority of American Jews celebrate Hanukkah, a third also celebrate Christmas and more than half of those... The post 94% of U.S. Jews celebrate Hanukkah, a third mark Christmas and lots eat Chinese food, Pew finds appeared first on The Forward .",
+          "link": "https://forward.com/fast-forward/866401/jews-hanukkah-christmas-chinese-food/",
+          "source": "The Forward",
+          "author": "Andrew Silow-Carroll",
+          "published": "2026-12-04T11:23:53",
+          "scraped_at": "2026-12-04T13:12:29.093800",
+          "guid": "https://forward.com/?p=866401"
         },
         {
-          "title": "Archaeologist deduces location of lost Roman legion camp in Jerusalem",
-          "description": "It isn't that traces of the 10th Legion's camp described by Josephus were never found, it's that they weren't recognized, says Shimon Gibson of the University of North Carolina at Charlotte",
-          "link": "https://www.haaretz.com/archaeology/2026-11-23/ty-article-magazine/archaeologist-deduces-location-of-lost-roman-legion-camp-in-jerusalem/000001a2-07fa-d1da-a3fb-4ffefe870000",
-          "source": "Haaretz",
-          "author": "Ruth Schuster",
-          "published": "2026-11-23T12:22:15",
-          "scraped_at": "2026-11-23T23:29:11.485035",
-          "guid": "https://www.haaretz.com/archaeology/2026-11-23/ty-article-magazine/archaeologist-deduces-location-of-lost-roman-legion-camp-in-jerusalem/000001a2-07fa-d1da-a3fb-4ffefe870000"
+          "title": "Winged words (poems)",
+          "description": "איידער מעשׂה־מרכּבֿה אין אָנהייב איז געווען דער קלאַנג בלײַבן אַליין ט׳געטאָן אים באַנג פֿון אומדערהערטקייטס טויבן פֿאַנג ווערט ער מגולגל אין געזאַנג אין אָנהייב איז געווען דאָס וואָרט שטום בלײַבן האָט עס ניט געטאָרט איז איידער זיצן אויף אַן אָרט האָט עס אַ הילך געטאָן „זאָפֿאָרט!“ אין אָנהייב איז געווען דער שטויס פֿון טיפֿער ענגשאַפֿט... The post Winged words (poems) appeared first on The Forward .",
+          "link": "https://forward.com/yiddish/866188/winged-words-poems/",
+          "source": "The Forward",
+          "author": "באָריס קאַרלאָוו",
+          "published": "2026-12-03T02:08:28",
+          "scraped_at": "2026-12-04T00:01:44.979659",
+          "guid": "https://forward.com/?p=866188"
         },
         {
-          "title": "Buried in a Munich river for decades, synagogue ruins return to Jewish hands",
-          "description": "The stone fragments were recovered starting in 2023, many of which will now be on display at the Jewish Museum Munich",
-          "link": "https://www.haaretz.com/world-news/europe/2026-11-23/ty-article/.premium/new-details-emerge-on-remains-of-nazi-destroyed-synagogue-found-in-german-river/000001a2-02af-d175-abf6-1ebf23820000",
+          "title": "Israeli students to learn about the mass exodus of Jews from Arab countries",
+          "description": "(JTA) — When Egyptian authorities came to arrest Ovadia Yerushalmi in June 1967, they told his mother he would be gone for only five minutes. He was among hundreds of Egyptian Jewish men and boys rounded up following the outbreak of the Six-Day War, and spent the next two years in prisons where detainees were... The post Israeli students to learn about the mass exodus of Jews from Arab countries appeared first on The Forward .",
+          "link": "https://forward.com/fast-forward/865702/israeli-students-to-learn-about-the-mass-exodus-of-jews-from-arab-countries/",
+          "source": "The Forward",
+          "author": "Deborah Danan",
+          "published": "2026-12-02T10:36:41",
+          "scraped_at": "2026-12-02T23:57:21.187029",
+          "guid": "https://forward.com/?p=865702"
+        },
+        {
+          "title": "Jewish studies scholars defend Penn State lecture on ‘decolonizing’ Holocaust museums",
+          "description": "(JTA) — Hundreds of Jewish studies and Holocaust studies faculty at universities around the world are supporting a scholar whose recent talk on whether to “decolonize Holocaust museums” has touched off weeks of controversy. An open letter addressed to leaders of Penn State University and other Jewish and non-Jewish figures on Monday, backed Erica Lehrer,... The post Jewish studies scholars defend Penn State lecture on ‘decolonizing’ Holocaust museums appeared first on The Forward .",
+          "link": "https://forward.com/fast-forward/865711/jewish-studies-scholars-defend-penn-state-lecture-on-decolonizing-holocaust-museums/",
+          "source": "The Forward",
+          "author": "Andrew Lapin",
+          "published": "2026-12-01T11:00:33",
+          "scraped_at": "2026-12-02T01:25:31.294830",
+          "guid": "https://forward.com/?p=865711"
+        },
+        {
+          "title": "Historic Yiddish conference unites 20 organizations from across Europe",
+          "description": "In a well-known photograph taken at the historic 1908 Yiddish Language Conference in Czernowitz (now Chernivtsi, Ukraine), five male Yiddish cultural activists pose solemnly for the camera. On Nov. 23, 118 years later, that iconic photo was recreated at a Yiddish conference in Weimar, Germany, but with a twist: Using a tea set and two... The post Historic Yiddish conference unites 20 organizations from across Europe appeared first on The Forward .",
+          "link": "https://forward.com/yiddish-world/865525/historic-yiddish-conference-unites-20-organizations-from-across-europe/",
+          "source": "The Forward",
+          "author": "Jake Schneider",
+          "published": "2026-11-30T18:15:38",
+          "scraped_at": "2026-12-01T05:33:19.485084",
+          "guid": "https://forward.com/?p=865525"
+        },
+        {
+          "title": "The first bible published in North America had one goal: Converting Native Americans",
+          "description": "In 1663, colonial printers in New England produced a translation of the Bible into Wampanoag, an Algonquian language spoken in southern New England. Also known as Wôpanâak or Massachusett, it was one of several Native American languages in the region. Printing the book would be an important story on its own. But it is even... The post The first bible published in North America had one goal: Converting Native Americans appeared first on The Forward .",
+          "link": "https://forward.com/opinion/865171/the-first-bible-colonies-wampanoag-convert-native-americans/",
+          "source": "The Forward",
+          "author": "Peter C. Mancall",
+          "published": "2026-11-28T12:00:53",
+          "scraped_at": "2026-11-28T17:59:09.949585",
+          "guid": "https://forward.com/?p=865171"
+        }
+      ]
+    },
+    "Haaretz": {
+      "count": 13,
+      "articles": [
+        {
+          "title": "The curious case of Sigmund Freud taking the Gestapo at its word",
+          "description": "Why would the man who revolutionized our understanding of human behavior appeal to the Gestapo's sense of honor? A newly uncovered letter offers a fresh perspective on Freud's political judgment",
+          "link": "https://www.haaretz.com/jewish/2026-12-03/ty-article-magazine/.premium/the-curious-case-of-sigmund-freud-taking-the-gestapo-at-its-word/000001a2-32b7-d763-a5aa-7abf280b0000",
+          "source": "Haaretz",
+          "author": "Eran Rolnik",
+          "published": "2026-12-03T14:06:46",
+          "scraped_at": "2026-12-04T00:01:58.433248",
+          "guid": "https://www.haaretz.com/jewish/2026-12-03/ty-article-magazine/.premium/the-curious-case-of-sigmund-freud-taking-the-gestapo-at-its-word/000001a2-32b7-d763-a5aa-7abf280b0000"
+        },
+        {
+          "title": "Twice as many Americans celebrate Hanukkah as identify as Jewish, Pew finds",
+          "description": "A third of American Jews who celebrate Hanukkah also celebrate Christmas. Among Jews who don't celebrate Christmas, 57 percent say they typically eat Chinese food that day",
+          "link": "https://www.haaretz.com/jewish/2026-12-03/ty-article/.premium/twice-as-many-americans-celebrate-hanukkah-as-identify-as-jewish-pew-finds/000001a2-3d74-dd1f-a9a3-bd777f470000",
+          "source": "Haaretz",
+          "author": "Philissa Cramer",
+          "published": "2026-12-03T20:28:16",
+          "scraped_at": "2026-12-04T00:01:58.432689",
+          "guid": "https://www.haaretz.com/jewish/2026-12-03/ty-article/.premium/twice-as-many-americans-celebrate-hanukkah-as-identify-as-jewish-pew-finds/000001a2-3d74-dd1f-a9a3-bd777f470000"
+        },
+        {
+          "title": "'I find myself ashamed': An Israeli scholar's journey from Zionist pride to exile",
+          "description": null,
+          "link": "https://www.haaretz.com/israel-news/podcasts/2026-12-04/ty-article-podcast/an-israeli-scholars-journey-from-zionist-pride-to-exile/000001a2-3ca0-dbe4-a3bb-7db3eab80000",
+          "source": "Haaretz",
+          "author": "Haaretz Podcast",
+          "published": "2026-12-04T09:23:20",
+          "scraped_at": "2026-12-04T13:12:43.263410",
+          "guid": "https://www.haaretz.com/israel-news/podcasts/2026-12-04/ty-article-podcast/an-israeli-scholars-journey-from-zionist-pride-to-exile/000001a2-3ca0-dbe4-a3bb-7db3eab80000"
+        },
+        {
+          "title": "A little bit of Yiddishkeit in Woody Guthrie's American songbook",
+          "description": "Woody Guthrie wrote Hanukkah songs and immortalized his mother-in-law's cooking in verse. A new documentary explores the folk legend's Jewish world and his bond with Yiddish poet Aliza Greenblatt",
+          "link": "https://www.haaretz.com/jewish/features/2026-12-02/ty-article-magazine/.premium/a-little-bit-of-yiddishkeit-in-woody-guthries-american-songbook/000001a2-1794-d0a2-afb7-579f21830000",
+          "source": "Haaretz",
+          "author": "Judy Maltz",
+          "published": "2026-12-02T16:46:04",
+          "scraped_at": "2026-12-02T23:57:34.885245",
+          "guid": "https://www.haaretz.com/jewish/features/2026-12-02/ty-article-magazine/.premium/a-little-bit-of-yiddishkeit-in-woody-guthries-american-songbook/000001a2-1794-d0a2-afb7-579f21830000"
+        },
+        {
+          "title": "More than 550 scholars defend Penn State lecture on 'decolonizing' Holocaust museums",
+          "description": "Penn State said the term was 'hurtful' to many in its community, though one of the lecture's organizers says critics took 'two words from the title out of context'",
+          "link": "https://www.haaretz.com/us-news/2026-12-03/ty-article/.premium/more-than-550-scholars-back-penn-state-talk-on-decolonizing-holocaust-museums/000001a2-38f8-df92-a1ff-79ff8fb00000",
+          "source": "Haaretz",
+          "author": "Grace Gilson",
+          "published": "2026-12-02T23:23:59",
+          "scraped_at": "2026-12-02T23:57:34.885024",
+          "guid": "https://www.haaretz.com/us-news/2026-12-03/ty-article/.premium/more-than-550-scholars-back-penn-state-talk-on-decolonizing-holocaust-museums/000001a2-38f8-df92-a1ff-79ff8fb00000"
+        },
+        {
+          "title": "Avatars from Israel's Qatargate affair now defend genocidal militia in Sudan",
+          "description": "Hundreds of fake accounts originally run by Israelis are now whitewashing Sudan's RSF and promoting Morocco, Nvidia",
+          "link": "https://www.haaretz.com/israel-news/security-aviation/2026-12-02/ty-article-magazine/.premium/avatars-from-israels-qatargate-affair-now-defend-genocidal-militia-in-sudan/000001a2-312c-df92-a1ff-71effe1b0000",
+          "source": "Haaretz",
+          "author": "Bar Peleg",
+          "published": "2026-12-02T12:01:47",
+          "scraped_at": "2026-12-02T23:57:34.885527",
+          "guid": "https://www.haaretz.com/israel-news/security-aviation/2026-12-02/ty-article-magazine/.premium/avatars-from-israels-qatargate-affair-now-defend-genocidal-militia-in-sudan/000001a2-312c-df92-a1ff-71effe1b0000"
+        },
+        {
+          "title": "Israel investing in high-power microwave weapons to combat drones",
+          "description": "Israeli defense firms Rafael and Elbit are developing systems that could disable multiple drones at once. Researchers say they need large amounts of power and that spreading radiation could harm operators and nearby troops",
+          "link": "https://www.haaretz.com/israel-news/security-aviation/2026-12-02/ty-article/.premium/israel-investing-in-microwave-anti-drone-weapons-defense-official-says/000001a2-3713-df92-a1ff-77fffa100000",
+          "source": "Haaretz",
+          "author": "Oded Yaron",
+          "published": "2026-12-02T15:42:14",
+          "scraped_at": "2026-12-02T23:57:34.885274",
+          "guid": "https://www.haaretz.com/israel-news/security-aviation/2026-12-02/ty-article/.premium/israel-investing-in-microwave-anti-drone-weapons-defense-official-says/000001a2-3713-df92-a1ff-77fffa100000"
+        },
+        {
+          "title": "Why AI giants are both a blessing and a curse for Israeli cybersecurity",
+          "description": "After their models created new cyber threats, Anthropic and OpenAI are betting cybersecurity will be their next growth engine. While their moves could crush Israeli companies, the new reality may, in fact, boost the local industry",
+          "link": "https://www.haaretz.com/israel-news/business/tech-roundup/2026-12-02/ty-article-magazine/.premium/why-ai-giants-are-both-a-blessing-and-a-curse-for-israeli-cybersecurity/000001a2-3178-d41a-abaf-337d4aec0000",
+          "source": "Haaretz",
+          "author": "Sagi Cohen",
+          "published": "2026-12-02T15:02:18",
+          "scraped_at": "2026-12-02T23:57:34.885332",
+          "guid": "https://www.haaretz.com/israel-news/business/tech-roundup/2026-12-02/ty-article-magazine/.premium/why-ai-giants-are-both-a-blessing-and-a-curse-for-israeli-cybersecurity/000001a2-3178-d41a-abaf-337d4aec0000"
+        },
+        {
+          "title": "A tattoo to heal from trauma, with the blessing of Conservative rabbis",
+          "description": "A congregant's question sent Rabbi Daniel Greyber into a decade of research. Testimonies from October 7 survivors helped persuade Conservative rabbis to make a narrow exception to a prohibition rooted in the Torah",
+          "link": "https://www.haaretz.com/us-news/2026-12-01/ty-article-magazine/.premium/a-tattoo-to-heal-from-trauma-with-the-blessing-of-conservative-rabbis/000001a2-320c-d839-a9bf-362c8df10000",
+          "source": "Haaretz",
+          "author": "Philissa Cramer",
+          "published": "2026-12-01T19:42:39",
+          "scraped_at": "2026-12-02T01:25:44.388082",
+          "guid": "https://www.haaretz.com/us-news/2026-12-01/ty-article-magazine/.premium/a-tattoo-to-heal-from-trauma-with-the-blessing-of-conservative-rabbis/000001a2-320c-d839-a9bf-362c8df10000"
+        },
+        {
+          "title": "A threat to the nation or a cure for overpopulation? The pill's surprising history in Israel",
+          "description": "From opposition rooted in 'national' concerns to a 'dangerous days' alarm clock, the history of contraception in Israel reveals a society and state divided over birth control",
+          "link": "https://www.haaretz.com/israel-news/2026-11-29/ty-article-magazine/.premium/a-cure-for-overpopulation-the-surprising-history-of-the-pill-in-israel/000001a2-2664-dde4-ada2-26fc1d690000",
           "source": "Haaretz",
           "author": "Ofer Aderet",
-          "published": "2026-11-23T09:51:15",
-          "scraped_at": "2026-11-23T11:54:40.177584",
-          "guid": "https://www.haaretz.com/world-news/europe/2026-11-23/ty-article/.premium/new-details-emerge-on-remains-of-nazi-destroyed-synagogue-found-in-german-river/000001a2-02af-d175-abf6-1ebf23820000"
+          "published": "2026-11-29T14:01:55",
+          "scraped_at": "2026-11-29T15:12:40.323494",
+          "guid": "https://www.haaretz.com/israel-news/2026-11-29/ty-article-magazine/.premium/a-cure-for-overpopulation-the-surprising-history-of-the-pill-in-israel/000001a2-2664-dde4-ada2-26fc1d690000"
         },
         {
-          "title": "An Israeli historian's unsettling explanation for the rise of fascism: It's fun!",
-          "description": "Prof. David Ohana, a scholar of Israeli and European history who believes Zionism has served its purpose, says Israel isn't fascist – but is just 'two steps away'",
-          "link": "https://www.haaretz.com/israel-news/israel-politics/2026-11-21/ty-article-magazine/.highlight/an-israeli-historians-unsettling-explanation-for-the-rise-of-fascism-its-fun/000001a1-fc5f-d175-abf5-fe7f3b3e0000",
+          "title": "Israel says Iran is developing chemical weapons. How real is the threat?",
+          "description": "Israel's defense minister says Iran recently began developing chemical weapons, but reports suggest the program is decades old and poses little threat. A security source warns the claims could further erode U.S. trust in Israel",
+          "link": "https://www.haaretz.com/haaretz-explains/2026-11-29/ty-article-magazine/.premium/israel-says-iran-is-developing-chemical-weapons-how-real-is-the-threat/000001a2-2674-d1b9-a9a6-a77c02a80000",
           "source": "Haaretz",
-          "author": "Shany Littman",
-          "published": "2026-11-21T06:53:13",
-          "scraped_at": "2026-11-21T14:19:55.512461",
-          "guid": "https://www.haaretz.com/israel-news/israel-politics/2026-11-21/ty-article-magazine/.highlight/an-israeli-historians-unsettling-explanation-for-the-rise-of-fascism-its-fun/000001a1-fc5f-d175-abf5-fe7f3b3e0000"
+          "author": "Oded Yaron",
+          "published": "2026-11-29T13:09:16",
+          "scraped_at": "2026-11-29T15:12:40.323541",
+          "guid": "https://www.haaretz.com/haaretz-explains/2026-11-29/ty-article-magazine/.premium/israel-says-iran-is-developing-chemical-weapons-how-real-is-the-threat/000001a2-2674-d1b9-a9a6-a77c02a80000"
         },
         {
-          "title": "AI has entered Israel's courtrooms. Will an algorithm soon deliver verdicts?",
-          "description": "In a country that sanctifies innovation, AI introduced to ease judges' caseloads could ultimately replace them",
-          "link": "https://www.haaretz.com/israel-news/2026-11-21/ty-article-magazine/.highlight/ai-has-entered-israels-courtrooms-will-an-algorithm-soon-deliver-verdicts/000001a1-fd1e-dad7-a9fd-ff5f1d5e0000",
+          "title": "Fallen angels, giants and forbidden knowledge: The untamed world of Judaism's noncanonical texts",
+          "description": "'It will blow your mind': Biblical scholar Shachar Inbar explores a rich literary tradition the rabbinic sages pushed to the margins, and what Judaism lost in the process",
+          "link": "https://www.haaretz.com/jewish/2026-11-28/ty-article-magazine/.highlight/fallen-angels-forbidden-secrets-the-untamed-world-of-jewish-noncanonical-texts/000001a2-0325-d9ff-a7b6-93af4e530000",
           "source": "Haaretz",
-          "author": "Shay Aspril",
-          "published": "2026-11-21T12:42:25",
-          "scraped_at": "2026-11-21T14:19:55.512280",
-          "guid": "https://www.haaretz.com/israel-news/2026-11-21/ty-article-magazine/.highlight/ai-has-entered-israels-courtrooms-will-an-algorithm-soon-deliver-verdicts/000001a1-fd1e-dad7-a9fd-ff5f1d5e0000"
+          "author": "Ayelett Shani",
+          "published": "2026-11-28T06:38:27",
+          "scraped_at": "2026-11-28T09:52:43.946423",
+          "guid": "https://www.haaretz.com/jewish/2026-11-28/ty-article-magazine/.highlight/fallen-angels-forbidden-secrets-the-untamed-world-of-jewish-noncanonical-texts/000001a2-0325-d9ff-a7b6-93af4e530000"
         },
         {
-          "title": "Hannah Lillith Assadi's National Book Award puts Palestinian exile in the spotlight",
-          "description": "In \"Paradiso 17,\" Assadi draws on her father's flight after the Nakba to ask questions earlier generations of Jewish writers helped make central to American fiction",
-          "link": "https://www.haaretz.com/us-news/2026-11-20/ty-article/.premium/a-palestinian-story-of-exile-takes-one-of-americas-top-literary-prizes/000001a1-fa94-d381-ade5-fbf511090000",
+          "title": "The results are astonishing: A simple method can completely cure chronic pain",
+          "description": "Increasing numbers of researchers have discovered that most chronic pain stems from brain signals – not from actual, physical damage to the body. New methods of treatment based on that understanding have had dramatic results",
+          "link": "https://www.haaretz.com/science-and-health/2026-11-28/ty-article-magazine/a-surprisingly-simple-method-can-completely-cure-chronic-pain/000001a2-2078-d809-adef-6bfc35f40000",
           "source": "Haaretz",
-          "author": "Etan Nechin",
-          "published": "2026-11-20T20:37:01",
-          "scraped_at": "2026-11-20T23:44:25.274739",
-          "guid": "https://www.haaretz.com/us-news/2026-11-20/ty-article/.premium/a-palestinian-story-of-exile-takes-one-of-americas-top-literary-prizes/000001a1-fa94-d381-ade5-fbf511090000"
+          "author": "Dani Bar On",
+          "published": "2026-11-28T09:07:00",
+          "scraped_at": "2026-11-28T09:52:43.946343",
+          "guid": "https://www.haaretz.com/science-and-health/2026-11-28/ty-article-magazine/a-surprisingly-simple-method-can-completely-cure-chronic-pain/000001a2-2078-d809-adef-6bfc35f40000"
         }
       ]
     },
     "JNS": {
-      "count": 13,
+      "count": 10,
       "articles": [
         {
-          "title": "B'nai Brith calls on Canadian universities to act after new campus antisemitism report",
-          "description": "B’nai Brith Canada on Thursday called on universities across Canada to take immediate action after new research found that 42% of surveyed students witnessed at least one antisemitic event during the academic year. “These findings are profoundly disturbing,” said B’nai Brith Canada CEO Simon Wolle. “They suggest that some of the most historically dangerous expressions of antisemitism are being dismissed and/or accepted within the very institutions entrusted with educating Canada’s next generation.” The research, titled “Campus Antisemitism and Student Experiences II,” conducted by the Association for Canadian Studies and available on Canada’s government website, also revealed that 55% of responding students did not consider the statement that “Jews have too much influence on the economy” to be antisemitic. Thirty-nine percent did not consider the claim that the Holocaust is a myth or exaggerated to be antisemitic. \"When deeply rooted antisemitic stereotypes are permeating through Canadian campuses, we have a serious problem,\" B’nai Brith Canada said in a statement. \"These findings are a clear wake-up call that current efforts to address antisemitism on Canadian campuses are falling short.\" Despite accounting for only 1% of the Canadian population, Jewish Canadians were the targets of 71% of reported religiously motivated hate crimes in 2025.",
-          "link": "https://www.jns.org/news/antisemitism/bnai-brith-calls-on-canadian-universities-to-act-after-new-campus-antisemitism-report",
-          "source": "JNS",
-          "author": "JNS Staff",
-          "published": "2026-11-26T19:47:50",
-          "scraped_at": "2026-11-26T23:31:09.506785",
-          "guid": "https://www.jns.org/news/antisemitism/bnai-brith-calls-on-canadian-universities-to-act-after-new-campus-antisemitism-report"
-        },
-        {
-          "title": "Palestinian Authority schoolchildren taught to seek martyrdom death, according to 'Arafat’s will'",
-          "description": "P.A. schools glorify the late PLO leader's terror legacy, ignore Oslo peace accords.",
-          "link": "https://www.jns.org/news/israel-news/palestinian-authority-schoolchildren-taught-to-seek-martyrdom-death-according-to-arafats-will",
-          "source": "JNS",
-          "author": "Nan Jacques Zilberdik",
-          "published": "2026-11-26T05:06:07",
-          "scraped_at": "2026-11-26T14:46:08.363246",
-          "guid": "https://www.jns.org/news/israel-news/palestinian-authority-schoolchildren-taught-to-seek-martyrdom-death-according-to-arafats-will"
-        },
-        {
-          "title": "Is France a harbinger for American Jews?",
-          "description": "The question is what we can learn from other Jews living through this elsewhere.",
-          "link": "https://www.jns.org/opinion/robin-lemberg/is-france-a-harbinger-for-american-jews",
-          "source": "JNS",
-          "author": "Robin Lemberg",
-          "published": "2026-11-25T17:00:00",
-          "scraped_at": "2026-11-25T22:58:13.396869",
-          "guid": "https://www.jns.org/opinion/robin-lemberg/is-france-a-harbinger-for-american-jews"
-        },
-        {
-          "title": "Free online Torah library completes English summaries of two sections of the Shulchan Aruch",
-          "description": "TorahSages.com now has an English summary for every chapter of Orach Chayim and Yoreh De’ah, and work on Even HaEzer is underway.",
-          "link": "https://www.jns.org/wire/TorahSages.com/Free-online-Torah-library-completes-English-summaries-of-two-sections-of-the-Shulchan-Aruch",
+          "title": "New report reexamines decades of research and writing on Jews of Color",
+          "description": "A partnership between the Jews of Color Initiative and Rosov Consulting draws on more than 270 sources to examine identity and lived experiences and offer recommendations for a more inclusive Jewish community.",
+          "link": "https://www.jns.org/wire/jewsofcolorinitiative/new-report-reexamines-decades-of-research-and-writing-on-jews-of-color",
           "source": "JNS",
           "author": null,
-          "published": "2026-11-25T10:18:11",
-          "scraped_at": "2026-11-25T13:57:06.663936",
-          "guid": "https://www.jns.org/wire/TorahSages.com/Free-online-Torah-library-completes-English-summaries-of-two-sections-of-the-Shulchan-Aruch"
+          "published": "2026-12-03T14:37:32",
+          "scraped_at": "2026-12-04T00:01:51.421867",
+          "guid": "https://www.jns.org/wire/jewsofcolorinitiative/new-report-reexamines-decades-of-research-and-writing-on-jews-of-color"
         },
         {
-          "title": "Israeli experts survey heritage sites in Azerbaijan",
-          "description": "An Israel Antiquities Authority delegation visited Azerbaijan on Nov. 1–5 to assess archaeological and historical sites, including Jewish cemeteries, and discuss cooperation on their preservation, the authority said on Tuesday. The visit, at the invitation of Azerbaijan’s State Tourism Agency and with support from Israel’s Foreign Ministry, included examinations of eight significant archaeological and historical sites and discussions about conservation and public access.",
-          "link": "https://www.jns.org/news/world/israeli-experts-survey-heritage-sites-in-azerbaijan",
-          "source": "JNS",
-          "author": "JNS Staff",
-          "published": "2026-11-25T11:24:27",
-          "scraped_at": "2026-11-25T13:57:06.663622",
-          "guid": "https://www.jns.org/news/world/israeli-experts-survey-heritage-sites-in-azerbaijan"
-        },
-        {
-          "title": "When ‘decolonization’ becomes the lens for Holocaust remembrance",
-          "description": "A settler-colonial framework recasts a national movement of an indigenous and displaced people as a project of foreign domination.",
-          "link": "https://www.jns.org/opinion/andrea-j-martin/when-decolonization-becomes-the-lens-for-holocaust-remembrance",
-          "source": "JNS",
-          "author": "Andrea J. Martin",
-          "published": "2026-11-24T20:00:00",
-          "scraped_at": "2026-11-25T03:23:59.740848",
-          "guid": "https://www.jns.org/opinion/andrea-j-martin/when-decolonization-becomes-the-lens-for-holocaust-remembrance"
-        },
-        {
-          "title": "Unusually broad group of Sephardic leaders hold White House meeting",
-          "description": "“Greater Sephardic communities have been underrepresented both within the Jewish community and more broadly in civic life,” Jason Guberman of the American Sephardi Federation told JNS.",
-          "link": "https://www.jns.org/news/u-s-news/unusually-broad-group-of-sephardic-leaders-hold-white-house-meeting",
-          "source": "JNS",
-          "author": "Rebecca Szlechter",
-          "published": "2026-11-24T21:45:58",
-          "scraped_at": "2026-11-25T03:23:59.740799",
-          "guid": "https://www.jns.org/news/u-s-news/unusually-broad-group-of-sephardic-leaders-hold-white-house-meeting"
-        },
-        {
-          "title": "Yad Vashem inaugurates new center documenting Holocaust killing fields",
-          "description": "The site houses the archive of a French humanitarian organization founded two decades ago by a Catholic priest which identified more than 3,000 mass-killing sites throughout Eastern Europe.",
-          "link": "https://www.jns.org/news/israel-news/yad-vashem-inaugurates-new-center-documenting-holocaust-killing-fields",
+          "title": "Israeli initiative brings US Pentecostal academics to counter declining support for Jewish state",
+          "description": "The groundbreaking trip seeks to reverse the drop in evangelical backing, which is particularly acute among young adults on college campuses.",
+          "link": "https://www.jns.org/news/israel-news/israeli-initiative-brings-us-pentecostal-academics-to-counter-declining-support-for-jewish-state",
           "source": "JNS",
           "author": "Etgar Lefkovits",
-          "published": "2026-11-23T11:08:30",
-          "scraped_at": "2026-11-23T11:54:33.292328",
-          "guid": "https://www.jns.org/news/israel-news/yad-vashem-inaugurates-new-center-documenting-holocaust-killing-fields"
+          "published": "2026-12-04T09:26:18",
+          "scraped_at": "2026-12-04T13:12:35.612121",
+          "guid": "https://www.jns.org/news/israel-news/israeli-initiative-brings-us-pentecostal-academics-to-counter-declining-support-for-jewish-state"
         },
         {
-          "title": "‘Genocide’ news reporting in light of the Myanmar ruling",
-          "description": "A simple analysis of the extent of coverage devoted to alleged genocides in Myanmar, Sudan and Israel shows a uniquely intense focus on the Jewish state.",
-          "link": "https://www.jns.org/opinion/david-m-litman/genocide-news-reporting-in-light-of-the-myanmar-ruling",
+          "title": "Racial preferences of med schools echo past limits on Jewish students, report says",
+          "description": "“In both cases, the primary argument was that the medical profession should have roughly the same proportion in it by ethnicity and race as the population that it serves,” Jay Greene told JNS.",
+          "link": "https://www.jns.org/news/u-s-news/racial-preferences-of-med-schools-echo-past-limits-on-jewish-students-report-says",
           "source": "JNS",
-          "author": "David M. Litman",
-          "published": "2026-11-23T01:00:00",
-          "scraped_at": "2026-11-23T02:18:44.457886",
-          "guid": "https://www.jns.org/opinion/david-m-litman/genocide-news-reporting-in-light-of-the-myanmar-ruling"
+          "author": "Aaron Bandler",
+          "published": "2026-12-02T17:25:15",
+          "scraped_at": "2026-12-02T23:57:27.740085",
+          "guid": "https://www.jns.org/news/u-s-news/racial-preferences-of-med-schools-echo-past-limits-on-jewish-students-report-says"
         },
         {
-          "title": "WZO warns of rising ‘municipal antisemitism’ in Europe and US",
-          "description": "A World Zionist Organization report examined how activists use municipal powers to promote boycotts of Israel and exclude Jewish communities.",
-          "link": "https://www.jns.org/news/world/wzo-warns-of-rising-municipal-antisemitism-in-europe-and-us",
+          "title": "The refugees history forgot",
+          "description": "My family’s sudden flight from Libya in 1967 was part of a much larger, often overlooked exodus of Jews from the Middle East and North Africa.",
+          "link": "https://www.jns.org/opinion/eyal-david/the-refugees-history-forgot",
           "source": "JNS",
-          "author": "Golan Tal",
-          "published": "2026-11-23T05:17:41",
-          "scraped_at": "2026-11-23T11:54:33.292978",
-          "guid": "https://www.jns.org/news/world/wzo-warns-of-rising-municipal-antisemitism-in-europe-and-us"
+          "author": "Eyal David",
+          "published": "2026-11-30T16:00:00",
+          "scraped_at": "2026-12-01T05:33:26.162871",
+          "guid": "https://www.jns.org/opinion/eyal-david/the-refugees-history-forgot"
         },
         {
-          "title": "The International Court of Justice and the Oct. 7 genocide",
-          "description": "Israel must begin preparing to bring a genocide case against the Palestinians before the ICJ.",
-          "link": "https://www.jns.org/opinion/column/benjamin-kerstein/the-international-court-of-justice-and-the-oct-7-genocide",
+          "title": "2,300-year-old coin linked to Maccabean Revolt discovered in Israel",
+          "description": "The find bears the name of the Seleucid king whose rule sparked the Hasmonean-led rebellion.",
+          "link": "https://www.jns.org/news/israel-news/2-300-year-old-coin-linked-to-maccabean-revolt-discovered-in-israel",
           "source": "JNS",
-          "author": "Benjamin Kerstein",
-          "published": "2026-11-23T17:30:00",
-          "scraped_at": "2026-11-23T23:29:04.305425",
-          "guid": "https://www.jns.org/opinion/column/benjamin-kerstein/the-international-court-of-justice-and-the-oct-7-genocide"
+          "author": "Pesach Benson/TPS-IL",
+          "published": "2026-12-01T05:07:00",
+          "scraped_at": "2026-12-01T05:33:26.162557",
+          "guid": "https://www.jns.org/news/israel-news/2-300-year-old-coin-linked-to-maccabean-revolt-discovered-in-israel"
         },
         {
-          "title": "NYC educators gather to strengthen teaching of Jewish history and identity in K-12 classrooms",
-          "description": "Center for Jewish-Inclusive Learning conference provides tools for incorporating Jewish history and identity into humanities classrooms.",
-          "link": "https://www.jns.org/wire/Center-for-Jewish-Inclusive-Learning/nyc-educators-gather-to-strengthen-teaching-of-jewish-history-and-identity-in-k-12-classrooms",
+          "title": "Coin of Antiochus depicting war elephant unearthed ahead of Chanukah",
+          "description": "A roughly 2,200-year-old bronze coin bearing the name of Antiochus IV Epiphanes, the Seleucid king against whom the Hasmoneans revolted, was unearthed in Ness Ziona, the Israel Antiquities Authority (IAA) announced on Monday. The coin, minted between 175 and 172 BCE, features a portrait identified as Laodice IV, the king’s wife and sister, on one side and an elephant’s head alongside the Greek inscription “Of King Antiochus” on the other. The Seleucid army’s war elephants are mentioned in the First Book of Maccabees. The coin was discovered at a roughly 2,300-year-old farmstead during excavations ahead of road construction. The IAA has invited the public to visit the excavation site on Dec. 8, during Chanukah. Advance registration is required.",
+          "link": "https://www.jns.org/news/israel-news/coin-of-antiochus-depicting-war-elephant-unearthed-ahead-of-chanukah",
           "source": "JNS",
-          "author": null,
-          "published": "2026-11-22T10:19:18",
-          "scraped_at": "2026-11-22T15:58:54.836670",
-          "guid": "https://www.jns.org/wire/Center-for-Jewish-Inclusive-Learning/nyc-educators-gather-to-strengthen-teaching-of-jewish-history-and-identity-in-k-12-classrooms"
+          "author": "JNS Staff",
+          "published": "2026-11-30T11:43:50",
+          "scraped_at": "2026-11-30T14:57:35.430285",
+          "guid": "https://www.jns.org/news/israel-news/coin-of-antiochus-depicting-war-elephant-unearthed-ahead-of-chanukah"
         },
         {
-          "title": "Prizmah launches study examining long-term impact of day-school education on adult Jewish life",
-          "description": "“With this new research, we’re putting real evidence behind that story,” said Marc Wolf, chief strategy officer at Prizmah.",
-          "link": "https://www.jns.org/wire/prizmah/prizmah-launches-study-examining-long-term-impact-of-day-school-education-on-adult-jewish-life",
+          "title": "UK: 69% of Jewish academics report experiencing antisemitism at work",
+          "description": "More than three-quarters (76%) of Jewish academics said antisemitism at British universities has increased since the Oct. 7, 2023, massacres.",
+          "link": "https://www.jns.org/news/antisemitism/uk-69-of-jewish-academics-report-experiencing-antisemitism-at-work",
           "source": "JNS",
-          "author": null,
-          "published": "2026-11-20T21:30:00",
-          "scraped_at": "2026-11-20T23:44:17.858852",
-          "guid": "https://www.jns.org/wire/prizmah/prizmah-launches-study-examining-long-term-impact-of-day-school-education-on-adult-jewish-life"
-        }
-      ]
-    },
-    "Algemeiner": {
-      "count": 5,
-      "articles": [
-        {
-          "title": "Germany’s Commitment to Israel Faces Erosion as Political Extremes Gain Ground",
-          "description": "More than eight decades after the Holocaust, a majority of Germans no longer believe their country has a special historical...",
-          "link": "https://www.algemeiner.com/2026/11/25/germanys-commitment-israel-faces-erosion-political-extremes-gain-ground/",
-          "source": "Algemeiner",
-          "author": "Ailin Vilches Arguello",
-          "published": "2026-11-25T21:30:07",
-          "scraped_at": "2026-11-25T22:58:15.789366",
-          "guid": "https://www.algemeiner.com/?p=783361"
+          "author": "JNS Staff",
+          "published": "2026-11-29T08:18:04",
+          "scraped_at": "2026-11-29T15:12:33.127974",
+          "guid": "https://www.jns.org/news/antisemitism/uk-69-of-jewish-academics-report-experiencing-antisemitism-at-work"
         },
         {
-          "title": "Why Were the Maccabees Not Included in the Hebrew Bible?",
-          "description": "Canada Post began issuing annual Hanukkah stamps in 2017, as part of a broader program recognizing religious and cultural celebrations...",
-          "link": "https://www.algemeiner.com/2026/11/24/why-were-maccabees-not-included-hebrew-bible/",
-          "source": "Algemeiner",
-          "author": "Jacob Sivak",
-          "published": "2026-11-24T17:43:11",
-          "scraped_at": "2026-11-24T19:59:20.817814",
-          "guid": "https://www.algemeiner.com/?p=783228"
+          "title": "German Jewish leaders seek debate on Yiddish recognition",
+          "description": "Central Council's Abraham Lehrer cites the nation's \"unique historical responsibility\" at first European conference on the language's future in Weimar.",
+          "link": "https://www.jns.org/news/world/german-jewish-leaders-seek-debate-on-yiddish-recognition",
+          "source": "JNS",
+          "author": "Joshua Marks",
+          "published": "2026-11-29T07:17:30",
+          "scraped_at": "2026-11-29T15:12:33.128120",
+          "guid": "https://www.jns.org/news/world/german-jewish-leaders-seek-debate-on-yiddish-recognition"
         },
         {
-          "title": "Rock Icon Steven Van Zandt Launches Holocaust Education Curriculum Through His TeachRock Nonprofit",
-          "description": "Rock legend and former &#8220;Sopranos&#8221; star Steven Van Zandt is aiming to promote Holocaust education through his TeachRock nonprofit initiative,...",
-          "link": "https://www.algemeiner.com/2026/11/20/rock-icon-steven-van-zandt-launches-holocaust-education-curriculum-teachrock-nonprofit/",
-          "source": "Algemeiner",
-          "author": "Shiryn Ghermezian",
-          "published": "2026-11-20T20:49:27",
-          "scraped_at": "2026-11-20T23:44:20.177696",
-          "guid": "https://www.algemeiner.com/?p=783099"
+          "title": "What the ancient Greeks did with olive oil reveals a hidden meaning of Chanukah",
+          "description": "Its moral significance may be one of the famous winter holiday's lesser-known themes.",
+          "link": "https://www.jns.org/opinion/gavriel-cohn/what-the-ancient-greeks-did-with-olive-oil-reveals-a-hidden-meaning-of-chanukah",
+          "source": "JNS",
+          "author": "Gavriel Cohn",
+          "published": "2026-11-29T03:15:00",
+          "scraped_at": "2026-11-29T05:58:24.832804",
+          "guid": "https://www.jns.org/opinion/gavriel-cohn/what-the-ancient-greeks-did-with-olive-oil-reveals-a-hidden-meaning-of-chanukah"
         },
         {
-          "title": "Morocco Expands Efforts to Preserve Jewish Heritage With New Nationwide Restoration Campaign",
-          "description": "From centuries-old cemeteries to historic synagogues and cultural landmarks, Morocco is broadening its efforts to safeguard its Jewish heritage, launching...",
-          "link": "https://www.algemeiner.com/2026/11/20/morocco-expands-efforts-preserve-jewish-heritage-new-nationwide-restoration-campaign/",
-          "source": "Algemeiner",
-          "author": "Ailin Vilches Arguello",
-          "published": "2026-11-20T22:02:07",
-          "scraped_at": "2026-11-20T23:44:20.177648",
-          "guid": "https://www.algemeiner.com/?p=783143"
-        },
-        {
-          "title": "Jewish WWI Soldiers, Non-Jewish POW Honored With Ceremony, Tombstone Replacement at Arlington National Cemetery",
-          "description": "More than a century after three Jewish American soldiers were buried beneath headstones bearing Christian crosses, their identities were finally...",
-          "link": "https://www.algemeiner.com/2026/11/20/jewish-wwi-soldiers-non-jewish-pow-honored-ceremony-tombstone-replacement-arlington-national-cemetery/",
-          "source": "Algemeiner",
-          "author": "Corey Walker",
-          "published": "2026-11-20T21:50:43",
-          "scraped_at": "2026-11-20T23:44:20.177664",
-          "guid": "https://www.algemeiner.com/?p=783110"
-        }
-      ]
-    },
-    "Jewish Journal": {
-      "count": 1,
-      "articles": [
-        {
-          "title": "Thanksgiving Meets the Word of the Year",
-          "description": "Improbably, suddenly, “What is human?” has become the question of our time. The post Thanksgiving Meets the Word of the Year appeared first on Jewish Journal .",
-          "link": "https://jewishjournal.com/commentary/columnist/editors-note/394549/thanksgiving-meets-the-word-of-the-year/",
-          "source": "Jewish Journal",
-          "author": "David Suissa",
-          "published": "2026-11-25T18:53:12",
-          "scraped_at": "2026-11-25T22:58:10.992642",
-          "guid": "https://jewishjournal.com/?p=394549"
+          "title": "‘Like a million hearts on fire’: Marking 79 years since the UN partition vote",
+          "description": "Personal letters, diaries and archival photographs capture ‘Kaf-Tet B’November,’ 1947, the night when the dream of Jewish statehood came within reach.",
+          "link": "https://www.jns.org/feature/like-a-million-hearts-on-fire-marking-79-years-since-the-un-partition-vote",
+          "source": "JNS",
+          "author": "Tania Shalom Michaelian",
+          "published": "2026-11-29T05:00:00",
+          "scraped_at": "2026-11-29T05:58:24.832778",
+          "guid": "https://www.jns.org/feature/like-a-million-hearts-on-fire-marking-79-years-since-the-un-partition-vote"
         }
       ]
     },
@@ -299,578 +349,608 @@
       "count": 1,
       "articles": [
         {
-          "title": "Motherhood in Exile - My husband and I have worked hard to patch over the memories of bombs and loss for our son. But is it even possible to succeed?",
+          "title": "Who Is David Zini, Netanyahu’s Loyal Spymaster? - The fundamentalist Shin Bet chief brings the logic of occupation inside the Green Line.",
           "description": null,
-          "link": "https://jewishcurrents.org/motherhood-in-exile-from-gaza",
+          "link": "https://jewishcurrents.org/who-is-david-zini-netanyahus-loyal-spymaster",
           "source": "Jewish Currents",
-          "author": "Asmaa Khalil",
-          "published": "2026-11-25T10:00:00",
-          "scraped_at": "2026-11-25T13:57:11.246273",
-          "guid": "https://jewishcurrents.org/motherhood-in-exile-from-gaza"
-        }
-      ]
-    },
-    "J. Weekly": {
-      "count": 1,
-      "articles": [
-        {
-          "title": "50 years on, ‘World of Our Fathers’ finds a new audience",
-          "description": "(JTA) — Once you could walk into almost any American Jewish home, scan the bookshelves and find a copy of Irving Howe’s “World of Our Fathers.” The imposing 700-page history of the Eastern European Jews who came to America at the turn of the 20th century was practically standard equipment in a Jewish home, right [&#8230;]",
-          "link": "https://jweekly.com/2026/11/23/50-years-on-jewish-bestseller-world-of-our-fathers-finds-a-new-audience/",
-          "source": "J. Weekly",
-          "author": "Andrew Silow-Carroll",
-          "published": "2026-11-23T18:00:12",
-          "scraped_at": "2026-11-23T23:28:50.090806",
-          "guid": "https://jweekly.com/?p=314112"
-        }
-      ]
-    },
-    "eJewish Philanthropy": {
-      "count": 7,
-      "articles": [
-        {
-          "title": "With $1 million from Share Fund, Sefaria taps Zohar Atkins to lead new tech lab",
-          "description": "The Share Fund has granted $1 million to Sefaria, the free digital library of Jewish texts, to create Sefaria Labs, a new unit for experimenting with emerging technologies, including artificial intelligence, the organizations exclusively told eJewishPhilanthropy. Sefaria’s new CEO, Alex Luxenberg, told eJP that the gift will pay for two things: hiring Zohar Atkins, founder... Read More The post With $1 million from Share Fund, Sefaria taps Zohar Atkins to lead new tech lab appeared first on eJewishPhilanthropy .",
-          "link": "https://ejewishphilanthropy.com/with-1-million-from-share-fund-sefaria-taps-zohar-atkins-to-lead-new-tech-lab/",
-          "source": "eJewish Philanthropy",
-          "author": "Nira Dayanim",
-          "published": "2026-11-23T09:08:38",
-          "scraped_at": "2026-11-23T11:54:22.512379",
-          "guid": "https://ejewishphilanthropy.com/?p=183087"
-        },
-        {
-          "title": "Your Daily Phil: The joy of text: Sefaria gets $1M for AI development",
-          "description": "The post Your Daily Phil: The joy of text: Sefaria gets $1M for AI development appeared first on eJewishPhilanthropy .",
-          "link": "https://ejewishphilanthropy.com/your-daily-phil-the-joy-of-text-sefaria-gets-1m-for-ai-development/",
-          "source": "eJewish Philanthropy",
-          "author": "EJP",
-          "published": "2026-11-23T14:45:37",
-          "scraped_at": "2026-11-23T23:28:52.447148",
-          "guid": "https://ejewishphilanthropy.com/?p=183115"
-        },
-        {
-          "title": "The case for optimism about a generation everyone says is in crisis",
-          "description": "This fall, Ive spent a great deal of time traveling across Ontario, visiting university campuses, meeting with Jewish students and engaging with the leaders responsible for shaping their experience. Ive spoken with university presidents and provosts from across the province and met with elected officials from all three levels of government and accompanied 36 Jewish... Read More The post The case for optimism about a generation everyone says is in crisis appeared first on eJewishPhilanthropy .",
-          "link": "https://ejewishphilanthropy.com/the-case-for-optimism-about-a-generation-everyone-says-is-in-crisis/",
-          "source": "eJewish Philanthropy",
-          "author": "Jay Solomon",
-          "published": "2026-11-23T10:00:00",
-          "scraped_at": "2026-11-23T11:54:22.512333",
-          "guid": "https://ejewishphilanthropy.com/?p=183081"
-        },
-        {
-          "title": "After $250M gift to Hebrew U., investor John Paulson says U.S. Jews must ‘step up, support Israel’",
-          "description": "Last month, news outlets across Israel and the Jewish world received a tantalizing hint: A historic, nine-figure gift was about to be given to Hebrew University of Jerusalem, a nine-figure gift from one of the Jewish world’s largest donors. A few days later, on Oct. 17, the news was out: Investor John Paulson was pledging... Read More The post After $250M gift to Hebrew U., investor John Paulson says U.S. Jews must &#8216;step up, support Israel&#8217; appeared first on eJewishPhilanthropy .",
-          "link": "https://ejewishphilanthropy.com/after-250m-gift-to-hebrew-u-investor-john-paulson-says-u-s-jews-must-step-up-support-israel/",
-          "source": "eJewish Philanthropy",
-          "author": "Justin Hayet",
-          "published": "2026-11-20T10:53:00",
-          "scraped_at": "2026-11-20T17:35:06.466671",
-          "guid": "https://ejewishphilanthropy.com/?p=183025"
-        },
-        {
-          "title": "Seeing communal change in unexpected places",
-          "description": "Plus ça change, plus c’est la même chose. The more things change, the more they stay the same. As someone who has worked in Jewish education for a long time, as a teacher and a researcher, it hurts to admit how often this aphorism seems to apply to the challenges we face. How can we... Read More The post Seeing communal change in unexpected places appeared first on eJewishPhilanthropy .",
-          "link": "https://ejewishphilanthropy.com/seeing-communal-change-in-unexpected-places/",
-          "source": "eJewish Philanthropy",
-          "author": "Alex Pomson",
-          "published": "2026-11-20T13:40:09",
-          "scraped_at": "2026-11-20T17:35:06.466596",
-          "guid": "https://ejewishphilanthropy.com/?p=183049"
-        },
-        {
-          "title": "Nonprofits are embracing AI. Are their funders ready?",
-          "description": "In eight months, a WhatsApp chatbot called Raboti found $31 million in government benefits that Israeli reservists and their families are entitled to, and which most of them hadnt claimed. Persuading institutional funders to support the chatbot took two years. Raboti, built by the Israeli nonprofit PollyLabs, asks a few basic questions, works out what... Read More The post Nonprofits are embracing AI. Are their funders ready? appeared first on eJewishPhilanthropy .",
-          "link": "https://ejewishphilanthropy.com/nonprofits-are-embracing-ai-are-their-funders-ready/",
-          "source": "eJewish Philanthropy",
-          "author": "Rachel Gutman",
-          "published": "2026-11-20T10:21:00",
-          "scraped_at": "2026-11-20T17:35:06.466704",
-          "guid": "https://ejewishphilanthropy.com/?p=183036"
-        },
-        {
-          "title": "How Jewish nonprofits are directing charitable dollars to Qatar’s coffers",
-          "description": "Few settings for a charity gala are more quintessentially New York than the Plaza Hotel. Under glittering chandeliers, philanthropists and civic leaders in tuxedos and gowns sip champagne, dine lavishly and raise millions of dollars for their chosen causes, all inside a landmark synonymous with old-world Manhattan elegance. Some of its grandest evenings belong to... Read More The post How Jewish nonprofits are directing charitable dollars to Qatar&#8217;s coffers appeared first on eJewishPhilanthropy .",
-          "link": "https://ejewishphilanthropy.com/how-jewish-nonprofits-are-directing-charitable-dollars-to-qatars-coffers/",
-          "source": "eJewish Philanthropy",
-          "author": "Haley Cohen",
-          "published": "2026-11-20T12:45:59",
-          "scraped_at": "2026-11-20T17:35:06.466631",
-          "guid": "https://ejewishphilanthropy.com/?p=183043"
-        }
-      ]
-    },
-    "The Forward": {
-      "count": 3,
-      "articles": [
-        {
-          "title": "In a small town in Germany, remnants of the family history my father no longer remembers",
-          "description": "Whenever my parents travel, they like to find Jews. Living, dead — doesn’t matter. They just want to see the places their people once roamed. Send them to Greenland, and they’ll track down the tidal cavities that served as a mikveh circa 1571. So when my brother, Ray, planned a family vacation to Croatia, we... The post In a small town in Germany, remnants of the family history my father no longer remembers appeared first on The Forward .",
-          "link": "https://forward.com/culture/864013/stolpersteine-germany-holocaust-family-trip-memory-stumbling-stones-jewish-history/",
-          "source": "The Forward",
-          "author": "Abby Ellin",
-          "published": "2026-11-23T17:14:58",
-          "scraped_at": "2026-11-23T23:28:57.615896",
-          "guid": "https://forward.com/?p=864013"
-        },
-        {
-          "title": "Can Palestinian Christians undermine Christian Zionism?",
-          "description": "Americans tend to associate Palestinians with Islam. And studies show that most Americans view Islam in a negative light; a Pew study found that this has actually gotten worse since 9/11 — more than 50% of Americans surveyed in 2026 agreed with the statement that Islam encouraged violence, double the 25% who agreed with that... The post Can Palestinian Christians undermine Christian Zionism? appeared first on The Forward .",
-          "link": "https://forward.com/culture/864064/palestinian-christian-zionism-tucker-carlson/",
-          "source": "The Forward",
-          "author": "Mira Fox",
-          "published": "2026-11-21T15:00:45",
-          "scraped_at": "2026-11-21T20:46:59.960583",
-          "guid": "https://forward.com/?p=864064"
-        },
-        {
-          "title": "For Jewish democrats walking a fine line on Israel, Hannah Arendt charts a path forward",
-          "description": "As I periodically lifted my jaw back into place while watching the returns roll in from the midterm elections, I could not help but wonder what Hannah Arendt might have made of this event. In particular, what would this firmly secularist, proudly Jewish, and merciless theorist, one whose worldview was shaped by the experience of... The post For Jewish democrats walking a fine line on Israel, Hannah Arendt charts a path forward appeared first on The Forward .",
-          "link": "https://forward.com/opinion/864052/hannah-arendt-berkowitz-jewish-democrats-israel-gaza-palestine/",
-          "source": "The Forward",
-          "author": "Robert Zaretsky",
-          "published": "2026-11-21T14:00:26",
-          "scraped_at": "2026-11-21T14:19:42.680465",
-          "guid": "https://forward.com/?p=864052"
+          "author": "Natasha Soffer-Roth",
+          "published": "2026-12-03T20:24:00",
+          "scraped_at": "2026-12-04T00:01:56.129054",
+          "guid": "https://jewishcurrents.org/who-is-david-zini-netanyahus-loyal-spymaster"
         }
       ]
     },
     "JTA": {
+      "count": 4,
+      "articles": [
+        {
+          "title": "Pew: 94% of U.S. Jews celebrate Hanukkah, a third mark Christmas, and lots eat Chinese food",
+          "description": "Survey says Jews are also more likely to prefer generic “happy holidays” or “season’s greetings.” -- The post Pew: 94% of U.S. Jews celebrate Hanukkah, a third mark Christmas, and lots eat Chinese food appeared first on Jewish Telegraphic Agency .",
+          "link": "https://www.jta.org/2026/12/03/united-states/embargo-pew-94-of-u-s-jews-celebrate-hanukkah-a-third-mark-christmas-and-lots-eat-chinese-food",
+          "source": "JTA",
+          "author": "Andrew Silow-Carroll",
+          "published": "2026-12-03T18:00:00",
+          "scraped_at": "2026-12-04T00:01:42.210213",
+          "guid": "https://www.jta.org/?p=1914422"
+        },
+        {
+          "title": "Israeli students to learn about the mass exodus of Jews from Arab countries",
+          "description": "A new classroom initiative aims to fill an educational gap and counter challenges to Israel’s legitimacy. -- The post Israeli students to learn about the mass exodus of Jews from Arab countries appeared first on Jewish Telegraphic Agency .",
+          "link": "https://www.jta.org/2026/11/30/israel/israeli-students-to-learn-about-the-mass-exodus-of-jews-from-arab-countries",
+          "source": "JTA",
+          "author": "Deborah Danan",
+          "published": "2026-11-30T23:06:55",
+          "scraped_at": "2026-12-01T05:33:16.951438",
+          "guid": "https://www.jta.org/?p=1914287"
+        },
+        {
+          "title": "Jewish studies scholars defend Penn State lecture on ‘decolonizing’ Holocaust museums",
+          "description": "Defenders of the Jewish professor who gave the talk say the discourse around it has distorted her work. -- The post Jewish studies scholars defend Penn State lecture on ‘decolonizing’ Holocaust museums appeared first on Jewish Telegraphic Agency .",
+          "link": "https://www.jta.org/2026/11/30/united-states/jewish-studies-scholars-defend-penn-state-lecture-on-decolonizing-holocaust-museums",
+          "source": "JTA",
+          "author": "Louis Keene",
+          "published": "2026-12-01T00:08:18",
+          "scraped_at": "2026-12-01T05:33:16.951406",
+          "guid": "https://www.jta.org/?p=1914307"
+        },
+        {
+          "title": "A history of Jews in Nazi Vienna is a tragedy of impossible choices",
+          "description": "“The City Without Jews” draws on a survivor's diary to describe the destruction of a storied community. -- The post A history of Jews in Nazi Vienna is a tragedy of impossible choices appeared first on Jewish Telegraphic Agency .",
+          "link": "https://www.jta.org/2026/11/29/culture/a-history-of-jews-in-nazi-vienna-is-a-tragedy-of-impossible-choices",
+          "source": "JTA",
+          "author": "Andrew Silow-Carroll",
+          "published": "2026-11-29T11:45:00",
+          "scraped_at": "2026-11-29T15:12:24.118079",
+          "guid": "https://www.jta.org/?p=1913993"
+        }
+      ]
+    },
+    "J. Weekly": {
       "count": 2,
       "articles": [
         {
-          "title": "50 years on, Jewish bestseller ‘World of Our Fathers’ finds a new audience",
-          "description": "Irving Howe’s classic account of Jewish immigrants is a touchstone for nostalgia — and progressive politics. -- The post 50 years on, Jewish bestseller ‘World of Our Fathers’ finds a new audience appeared first on Jewish Telegraphic Agency .",
-          "link": "https://www.jta.org/2026/11/22/ideas/50-years-on-jewish-bestseller-world-of-our-fathers-finds-a-new-audience",
-          "source": "JTA",
+          "title": "94% of U.S. Jews celebrate Hanukkah, a third mark Christmas, lots eat Chinese food",
+          "description": "(JTA) — When Hanukkah begins this Friday night, roughly six out of seven American Jews will mark the occasion by lighting a menorah, according to a new Pew Research Center survey. The study released Thursday shows an overwhelming majority of American Jews celebrate Hanukkah, a third also celebrate Christmas and more than half of those [&#8230;]",
+          "link": "https://jweekly.com/2026/12/03/pew-94-of-u-s-jews-celebrate-hanukkah-a-third-mark-christmas-and-lots-eat-chinese-food/",
+          "source": "J. Weekly",
           "author": "Andrew Silow-Carroll",
-          "published": "2026-11-22T11:45:00",
-          "scraped_at": "2026-11-22T15:58:45.943697",
-          "guid": "https://www.jta.org/?p=1913741"
+          "published": "2026-12-03T21:19:32",
+          "scraped_at": "2026-12-04T00:01:37.577646",
+          "guid": "https://jweekly.com/?p=314474"
         },
         {
-          "title": "How Birthright Israel changed these couples’ lives in dramatic ways",
-          "description": "Young Jews meeting their bashert, or soulmate, on a trip to Israel has become something of a cliché. Yet research shows that participants are much more likely to have a Jewish partner. -- The post How Birthright Israel changed these couples’ lives in dramatic ways appeared first on Jewish Telegraphic Agency .",
-          "link": "https://www.jta.org/2026/11/22/israel/how-birthright-israel-changed-these-couples-lives-in-dramatic-ways",
-          "source": "JTA",
-          "author": "Sara Ivry",
-          "published": "2026-11-22T19:00:00",
-          "scraped_at": "2026-11-22T21:34:41.924421",
-          "guid": "https://www.jta.org/?p=1913799"
+          "title": "Israel should be concerned by the ICJ’s genocide ruling on Myanmar, experts say",
+          "description": "(JTA) — JERUSALEM – The International Court of Justice’s ruling that Myanmar committed genocide against the Rohingya could make it easier for South Africa to prove its genocide case against Israel over the war in Gaza, legal experts told the Jewish Telegraphic Agency. The genocide charges stem from Myanmar’s military campaign against the Rohingya, a [&#8230;]",
+          "link": "https://jweekly.com/2026/11/30/israel-should-be-concerned-by-the-icjs-genocide-ruling-on-myanmar-experts-say/",
+          "source": "J. Weekly",
+          "author": "Michele Chabin",
+          "published": "2026-11-30T18:45:04",
+          "scraped_at": "2026-12-01T05:33:12.271811",
+          "guid": "https://jweekly.com/?p=314321"
+        }
+      ]
+    },
+    "Algemeiner": {
+      "count": 3,
+      "articles": [
+        {
+          "title": "Israeli Think Tank Consulted by UN Slams New Lebanon Report for Downplaying Hezbollah Terrorism",
+          "description": "An Israeli think tank that the United Nations consulted for its newly released report on the Israel-Hezbollah war has accused...",
+          "link": "https://www.algemeiner.com/2026/12/02/israeli-think-tank-consulted-un-slams-new-lebanon-report-downplaying-hezbollah-terrorism/",
+          "source": "Algemeiner",
+          "author": "Ailin Vilches Arguello",
+          "published": "2026-12-02T22:58:29",
+          "scraped_at": "2026-12-02T23:57:30.026575",
+          "guid": "https://www.algemeiner.com/?p=783656"
+        },
+        {
+          "title": "German Antisemitism Commissioner Warns of Deepening Extremist Threat to Jewish Communities",
+          "description": "Germany&#8217;s newly appointed federal antisemitism commissioner, Katharina von Schnurbein, has warned that Jewish communities are increasingly exposed to a dangerous...",
+          "link": "https://www.algemeiner.com/2026/12/02/german-antisemitism-commissioner-warns-of-deepening-extremist-threat-to-jewish-communities/",
+          "source": "Algemeiner",
+          "author": "Ailin Vilches Arguello",
+          "published": "2026-12-02T23:34:20",
+          "scraped_at": "2026-12-02T23:57:30.026516",
+          "guid": "https://www.algemeiner.com/?p=783670"
+        },
+        {
+          "title": "New Report Sounds Alarm on Antisemitism in Canadian Universities",
+          "description": "A new Canadian government-commissioned study is raising fresh concerns about the normalization of antisemitism on university campuses, with Jewish organizations...",
+          "link": "https://www.algemeiner.com/2026/11/27/new-report-sounds-alarm-antisemitism-canadian-universities/",
+          "source": "Algemeiner",
+          "author": "Corey Walker",
+          "published": "2026-11-27T21:22:15",
+          "scraped_at": "2026-11-28T01:11:56.257347",
+          "guid": "https://www.algemeiner.com/?p=783452"
+        }
+      ]
+    },
+    "eJewish Philanthropy": {
+      "count": 3,
+      "articles": [
+        {
+          "title": "As fresh fighting with Iran looms, new study shows how previous one harmed young kids, parents",
+          "description": "As the specter of renewed war with Iran hangs over Israel, a new study by the social policy-focused Taub Center think tank released today has identified the profound detrimental effects that the previous round of fighting had on Israeli families with young children. The 40-day conflict earlier this year severely disrupted daily life in Israel,... Read More The post As fresh fighting with Iran looms, new study shows how previous one harmed young kids, parents appeared first on eJewishPhilanthropy .",
+          "link": "https://ejewishphilanthropy.com/as-fresh-fighting-with-iran-looms-new-study-shows-how-previous-one-harmed-young-kids-parents/",
+          "source": "eJewish Philanthropy",
+          "author": "Judah Ari Gross",
+          "published": "2026-11-30T13:09:46",
+          "scraped_at": "2026-11-30T14:57:23.990714",
+          "guid": "https://ejewishphilanthropy.com/?p=183239"
+        },
+        {
+          "title": "The missing chapter in Israel education",
+          "description": "Since Oct. 7, 2023, the field of Israel education has undergone a transformation. This shift has been driven, in part, by a growing recognition that traditional approaches have struggled to engage meaningfully with complexity, incorporate diverse perspectives and connect Israel to broader conversations about Jewish tradition and history. Against this backdrop, Reimagining Israel Education, an... Read More The post The missing chapter in Israel education appeared first on eJewishPhilanthropy .",
+          "link": "https://ejewishphilanthropy.com/the-missing-chapter-in-israel-education/",
+          "source": "eJewish Philanthropy",
+          "author": "Dyonna Ginsburg",
+          "published": "2026-11-30T13:14:26",
+          "scraped_at": "2026-11-30T14:57:23.990671",
+          "guid": "https://ejewishphilanthropy.com/?p=183244"
+        },
+        {
+          "title": "Backed by UJA-Fed. of New York, Sadad Center aims to prepare Arab Israeli communities for disasters",
+          "description": "What Arab Israelis want in this post-Oct. 7, war-torn period — perhaps more than equality in employment, housing, public transit and education — is shelter from the storm. Not metaphorical shelter. Literal shelter, as in bomb shelters and fortified rooms. Those other core concerns are for normal times, Hassan Tawafra, who worked for the Israeli... Read More The post Backed by UJA-Fed. of New York, Sadad Center aims to prepare Arab Israeli communities for disasters appeared first on eJewishPhilanthropy .",
+          "link": "https://ejewishphilanthropy.com/backed-by-uja-fed-of-new-york-sadad-center-aims-to-prepare-arab-israeli-communities-for-disasters/",
+          "source": "eJewish Philanthropy",
+          "author": "Jay Deitcher",
+          "published": "2026-11-30T09:30:41",
+          "scraped_at": "2026-11-30T14:57:23.990791",
+          "guid": "https://ejewishphilanthropy.com/?p=183229"
         }
       ]
     }
   },
   "all_articles": [
     {
-      "title": "Settlers risk damaging ancient West Bank mikveh by filling it with water without permit",
-      "description": "The mikveh at the Hasmonean Winter Palaces near Jericho was emptied on IDF orders after a week underwater. Emek Shaveh nonprofit said it documented 20 cases of damage to West Bank archaeological sites by Jews over the past year",
-      "link": "https://www.haaretz.com/west-bank/2026-11-26/ty-article/.premium/settlers-risk-damaging-ancient-w-bank-mikveh-fill-it-with-water-without-permit/000001a2-18d0-d3c8-adab-9cd626750000",
-      "source": "Haaretz",
-      "author": "Nir Hasson",
-      "published": "2026-11-26T19:04:11",
-      "scraped_at": "2026-11-26T23:31:16.419334",
-      "guid": "https://www.haaretz.com/west-bank/2026-11-26/ty-article/.premium/settlers-risk-damaging-ancient-w-bank-mikveh-fill-it-with-water-without-permit/000001a2-18d0-d3c8-adab-9cd626750000"
-    },
-    {
-      "title": "B'nai Brith calls on Canadian universities to act after new campus antisemitism report",
-      "description": "B’nai Brith Canada on Thursday called on universities across Canada to take immediate action after new research found that 42% of surveyed students witnessed at least one antisemitic event during the academic year. “These findings are profoundly disturbing,” said B’nai Brith Canada CEO Simon Wolle. “They suggest that some of the most historically dangerous expressions of antisemitism are being dismissed and/or accepted within the very institutions entrusted with educating Canada’s next generation.” The research, titled “Campus Antisemitism and Student Experiences II,” conducted by the Association for Canadian Studies and available on Canada’s government website, also revealed that 55% of responding students did not consider the statement that “Jews have too much influence on the economy” to be antisemitic. Thirty-nine percent did not consider the claim that the Holocaust is a myth or exaggerated to be antisemitic. \"When deeply rooted antisemitic stereotypes are permeating through Canadian campuses, we have a serious problem,\" B’nai Brith Canada said in a statement. \"These findings are a clear wake-up call that current efforts to address antisemitism on Canadian campuses are falling short.\" Despite accounting for only 1% of the Canadian population, Jewish Canadians were the targets of 71% of reported religiously motivated hate crimes in 2025.",
-      "link": "https://www.jns.org/news/antisemitism/bnai-brith-calls-on-canadian-universities-to-act-after-new-campus-antisemitism-report",
-      "source": "JNS",
-      "author": "JNS Staff",
-      "published": "2026-11-26T19:47:50",
-      "scraped_at": "2026-11-26T23:31:09.506785",
-      "guid": "https://www.jns.org/news/antisemitism/bnai-brith-calls-on-canadian-universities-to-act-after-new-campus-antisemitism-report"
-    },
-    {
-      "title": "Palestinian Authority schoolchildren taught to seek martyrdom death, according to 'Arafat’s will'",
-      "description": "P.A. schools glorify the late PLO leader's terror legacy, ignore Oslo peace accords.",
-      "link": "https://www.jns.org/news/israel-news/palestinian-authority-schoolchildren-taught-to-seek-martyrdom-death-according-to-arafats-will",
-      "source": "JNS",
-      "author": "Nan Jacques Zilberdik",
-      "published": "2026-11-26T05:06:07",
-      "scraped_at": "2026-11-26T14:46:08.363246",
-      "guid": "https://www.jns.org/news/israel-news/palestinian-authority-schoolchildren-taught-to-seek-martyrdom-death-according-to-arafats-will"
-    },
-    {
-      "title": "The trouble with 'Zio': Nazis, progressives and the convergence of hate",
-      "description": "Popularized by ex-KKK head David Duke, the 'Zio' slur has seeped into U.S. progressive spaces. Is there now a meeting of minds, fueled by antisemitism and the Gaza and Iran wars, between political extremes?",
-      "link": "https://www.haaretz.com/us-news/2026-11-25/ty-article-magazine/.premium/the-trouble-with-zio-nazis-progressives-and-the-convergence-of-hate/000001a2-132c-ddf8-a5e2-5b3fba650000",
-      "source": "Haaretz",
-      "author": "Esther Solomon",
-      "published": "2026-11-25T18:59:56",
-      "scraped_at": "2026-11-25T22:58:20.794547",
-      "guid": "https://www.haaretz.com/us-news/2026-11-25/ty-article-magazine/.premium/the-trouble-with-zio-nazis-progressives-and-the-convergence-of-hate/000001a2-132c-ddf8-a5e2-5b3fba650000"
-    },
-    {
-      "title": "Echoes of classic antisemitism on Israeli TV",
-      "description": "In a regime based on supremacy, there's no contradiction in depicting a minority as both inferior and a threat to the state",
-      "link": "https://www.haaretz.com/opinion/2026-11-25/ty-article-opinion/.premium/echoes-of-classic-antisemitism-on-israeli-tv/000001a2-13fd-d62f-a5ff-dffdee660000",
-      "source": "Haaretz",
-      "author": "Hanin Majadli",
-      "published": "2026-11-25T21:28:12",
-      "scraped_at": "2026-11-25T22:58:20.794407",
-      "guid": "https://www.haaretz.com/opinion/2026-11-25/ty-article-opinion/.premium/echoes-of-classic-antisemitism-on-israeli-tv/000001a2-13fd-d62f-a5ff-dffdee660000"
-    },
-    {
-      "title": "Germany’s Commitment to Israel Faces Erosion as Political Extremes Gain Ground",
-      "description": "More than eight decades after the Holocaust, a majority of Germans no longer believe their country has a special historical...",
-      "link": "https://www.algemeiner.com/2026/11/25/germanys-commitment-israel-faces-erosion-political-extremes-gain-ground/",
-      "source": "Algemeiner",
-      "author": "Ailin Vilches Arguello",
-      "published": "2026-11-25T21:30:07",
-      "scraped_at": "2026-11-25T22:58:15.789366",
-      "guid": "https://www.algemeiner.com/?p=783361"
-    },
-    {
-      "title": "Is France a harbinger for American Jews?",
-      "description": "The question is what we can learn from other Jews living through this elsewhere.",
-      "link": "https://www.jns.org/opinion/robin-lemberg/is-france-a-harbinger-for-american-jews",
-      "source": "JNS",
-      "author": "Robin Lemberg",
-      "published": "2026-11-25T17:00:00",
-      "scraped_at": "2026-11-25T22:58:13.396869",
-      "guid": "https://www.jns.org/opinion/robin-lemberg/is-france-a-harbinger-for-american-jews"
-    },
-    {
-      "title": "Thanksgiving Meets the Word of the Year",
-      "description": "Improbably, suddenly, “What is human?” has become the question of our time. The post Thanksgiving Meets the Word of the Year appeared first on Jewish Journal .",
-      "link": "https://jewishjournal.com/commentary/columnist/editors-note/394549/thanksgiving-meets-the-word-of-the-year/",
+      "title": "Groundbreaking Jews of Color Study Reveals New Insights on Community",
+      "description": "The study features quantitative and qualitative data from past studies, essays, memoirs, and other nonfiction writing by and about Jews of Color. The post Groundbreaking Jews of Color Study Reveals New Insights on Community appeared first on Jewish Journal .",
+      "link": "https://jewishjournal.com/community/394730/groundbreaking-jews-of-color-study-reveals-new-insights-on-community/",
       "source": "Jewish Journal",
-      "author": "David Suissa",
-      "published": "2026-11-25T18:53:12",
-      "scraped_at": "2026-11-25T22:58:10.992642",
-      "guid": "https://jewishjournal.com/?p=394549"
+      "author": "Kylie Ora Lobell",
+      "published": "2026-12-04T03:44:06",
+      "scraped_at": "2026-12-04T13:12:33.226512",
+      "guid": "https://jewishjournal.com/?p=394730"
     },
     {
-      "title": "Motherhood in Exile - My husband and I have worked hard to patch over the memories of bombs and loss for our son. But is it even possible to succeed?",
-      "description": null,
-      "link": "https://jewishcurrents.org/motherhood-in-exile-from-gaza",
-      "source": "Jewish Currents",
-      "author": "Asmaa Khalil",
-      "published": "2026-11-25T10:00:00",
-      "scraped_at": "2026-11-25T13:57:11.246273",
-      "guid": "https://jewishcurrents.org/motherhood-in-exile-from-gaza"
+      "title": "94% of U.S. Jews celebrate Hanukkah, a third mark Christmas and lots eat Chinese food, Pew finds",
+      "description": "(JTA) — When Hanukkah begins this Friday night, roughly six out of seven American Jews will mark the occasion by lighting a menorah, according to a new Pew Research Center survey. The study released Thursday shows an overwhelming majority of American Jews celebrate Hanukkah, a third also celebrate Christmas and more than half of those... The post 94% of U.S. Jews celebrate Hanukkah, a third mark Christmas and lots eat Chinese food, Pew finds appeared first on The Forward .",
+      "link": "https://forward.com/fast-forward/866401/jews-hanukkah-christmas-chinese-food/",
+      "source": "The Forward",
+      "author": "Andrew Silow-Carroll",
+      "published": "2026-12-04T11:23:53",
+      "scraped_at": "2026-12-04T13:12:29.093800",
+      "guid": "https://forward.com/?p=866401"
     },
     {
-      "title": "Free online Torah library completes English summaries of two sections of the Shulchan Aruch",
-      "description": "TorahSages.com now has an English summary for every chapter of Orach Chayim and Yoreh De’ah, and work on Even HaEzer is underway.",
-      "link": "https://www.jns.org/wire/TorahSages.com/Free-online-Torah-library-completes-English-summaries-of-two-sections-of-the-Shulchan-Aruch",
+      "title": "The curious case of Sigmund Freud taking the Gestapo at its word",
+      "description": "Why would the man who revolutionized our understanding of human behavior appeal to the Gestapo's sense of honor? A newly uncovered letter offers a fresh perspective on Freud's political judgment",
+      "link": "https://www.haaretz.com/jewish/2026-12-03/ty-article-magazine/.premium/the-curious-case-of-sigmund-freud-taking-the-gestapo-at-its-word/000001a2-32b7-d763-a5aa-7abf280b0000",
+      "source": "Haaretz",
+      "author": "Eran Rolnik",
+      "published": "2026-12-03T14:06:46",
+      "scraped_at": "2026-12-04T00:01:58.433248",
+      "guid": "https://www.haaretz.com/jewish/2026-12-03/ty-article-magazine/.premium/the-curious-case-of-sigmund-freud-taking-the-gestapo-at-its-word/000001a2-32b7-d763-a5aa-7abf280b0000"
+    },
+    {
+      "title": "Twice as many Americans celebrate Hanukkah as identify as Jewish, Pew finds",
+      "description": "A third of American Jews who celebrate Hanukkah also celebrate Christmas. Among Jews who don't celebrate Christmas, 57 percent say they typically eat Chinese food that day",
+      "link": "https://www.haaretz.com/jewish/2026-12-03/ty-article/.premium/twice-as-many-americans-celebrate-hanukkah-as-identify-as-jewish-pew-finds/000001a2-3d74-dd1f-a9a3-bd777f470000",
+      "source": "Haaretz",
+      "author": "Philissa Cramer",
+      "published": "2026-12-03T20:28:16",
+      "scraped_at": "2026-12-04T00:01:58.432689",
+      "guid": "https://www.haaretz.com/jewish/2026-12-03/ty-article/.premium/twice-as-many-americans-celebrate-hanukkah-as-identify-as-jewish-pew-finds/000001a2-3d74-dd1f-a9a3-bd777f470000"
+    },
+    {
+      "title": "New report reexamines decades of research and writing on Jews of Color",
+      "description": "A partnership between the Jews of Color Initiative and Rosov Consulting draws on more than 270 sources to examine identity and lived experiences and offer recommendations for a more inclusive Jewish community.",
+      "link": "https://www.jns.org/wire/jewsofcolorinitiative/new-report-reexamines-decades-of-research-and-writing-on-jews-of-color",
       "source": "JNS",
       "author": null,
-      "published": "2026-11-25T10:18:11",
-      "scraped_at": "2026-11-25T13:57:06.663936",
-      "guid": "https://www.jns.org/wire/TorahSages.com/Free-online-Torah-library-completes-English-summaries-of-two-sections-of-the-Shulchan-Aruch"
+      "published": "2026-12-03T14:37:32",
+      "scraped_at": "2026-12-04T00:01:51.421867",
+      "guid": "https://www.jns.org/wire/jewsofcolorinitiative/new-report-reexamines-decades-of-research-and-writing-on-jews-of-color"
     },
     {
-      "title": "Israeli experts survey heritage sites in Azerbaijan",
-      "description": "An Israel Antiquities Authority delegation visited Azerbaijan on Nov. 1–5 to assess archaeological and historical sites, including Jewish cemeteries, and discuss cooperation on their preservation, the authority said on Tuesday. The visit, at the invitation of Azerbaijan’s State Tourism Agency and with support from Israel’s Foreign Ministry, included examinations of eight significant archaeological and historical sites and discussions about conservation and public access.",
-      "link": "https://www.jns.org/news/world/israeli-experts-survey-heritage-sites-in-azerbaijan",
-      "source": "JNS",
-      "author": "JNS Staff",
-      "published": "2026-11-25T11:24:27",
-      "scraped_at": "2026-11-25T13:57:06.663622",
-      "guid": "https://www.jns.org/news/world/israeli-experts-survey-heritage-sites-in-azerbaijan"
-    },
-    {
-      "title": "When ‘decolonization’ becomes the lens for Holocaust remembrance",
-      "description": "A settler-colonial framework recasts a national movement of an indigenous and displaced people as a project of foreign domination.",
-      "link": "https://www.jns.org/opinion/andrea-j-martin/when-decolonization-becomes-the-lens-for-holocaust-remembrance",
-      "source": "JNS",
-      "author": "Andrea J. Martin",
-      "published": "2026-11-24T20:00:00",
-      "scraped_at": "2026-11-25T03:23:59.740848",
-      "guid": "https://www.jns.org/opinion/andrea-j-martin/when-decolonization-becomes-the-lens-for-holocaust-remembrance"
-    },
-    {
-      "title": "Unusually broad group of Sephardic leaders hold White House meeting",
-      "description": "“Greater Sephardic communities have been underrepresented both within the Jewish community and more broadly in civic life,” Jason Guberman of the American Sephardi Federation told JNS.",
-      "link": "https://www.jns.org/news/u-s-news/unusually-broad-group-of-sephardic-leaders-hold-white-house-meeting",
-      "source": "JNS",
-      "author": "Rebecca Szlechter",
-      "published": "2026-11-24T21:45:58",
-      "scraped_at": "2026-11-25T03:23:59.740799",
-      "guid": "https://www.jns.org/news/u-s-news/unusually-broad-group-of-sephardic-leaders-hold-white-house-meeting"
-    },
-    {
-      "title": "Why Were the Maccabees Not Included in the Hebrew Bible?",
-      "description": "Canada Post began issuing annual Hanukkah stamps in 2017, as part of a broader program recognizing religious and cultural celebrations...",
-      "link": "https://www.algemeiner.com/2026/11/24/why-were-maccabees-not-included-hebrew-bible/",
-      "source": "Algemeiner",
-      "author": "Jacob Sivak",
-      "published": "2026-11-24T17:43:11",
-      "scraped_at": "2026-11-24T19:59:20.817814",
-      "guid": "https://www.algemeiner.com/?p=783228"
-    },
-    {
-      "title": "Archaeologist deduces location of lost Roman legion camp in Jerusalem",
-      "description": "It isn't that traces of the 10th Legion's camp described by Josephus were never found, it's that they weren't recognized, says Shimon Gibson of the University of North Carolina at Charlotte",
-      "link": "https://www.haaretz.com/archaeology/2026-11-23/ty-article-magazine/archaeologist-deduces-location-of-lost-roman-legion-camp-in-jerusalem/000001a2-07fa-d1da-a3fb-4ffefe870000",
+      "title": "'I find myself ashamed': An Israeli scholar's journey from Zionist pride to exile",
+      "description": null,
+      "link": "https://www.haaretz.com/israel-news/podcasts/2026-12-04/ty-article-podcast/an-israeli-scholars-journey-from-zionist-pride-to-exile/000001a2-3ca0-dbe4-a3bb-7db3eab80000",
       "source": "Haaretz",
-      "author": "Ruth Schuster",
-      "published": "2026-11-23T12:22:15",
-      "scraped_at": "2026-11-23T23:29:11.485035",
-      "guid": "https://www.haaretz.com/archaeology/2026-11-23/ty-article-magazine/archaeologist-deduces-location-of-lost-roman-legion-camp-in-jerusalem/000001a2-07fa-d1da-a3fb-4ffefe870000"
+      "author": "Haaretz Podcast",
+      "published": "2026-12-04T09:23:20",
+      "scraped_at": "2026-12-04T13:12:43.263410",
+      "guid": "https://www.haaretz.com/israel-news/podcasts/2026-12-04/ty-article-podcast/an-israeli-scholars-journey-from-zionist-pride-to-exile/000001a2-3ca0-dbe4-a3bb-7db3eab80000"
     },
     {
-      "title": "50 years on, ‘World of Our Fathers’ finds a new audience",
-      "description": "(JTA) — Once you could walk into almost any American Jewish home, scan the bookshelves and find a copy of Irving Howe’s “World of Our Fathers.” The imposing 700-page history of the Eastern European Jews who came to America at the turn of the 20th century was practically standard equipment in a Jewish home, right [&#8230;]",
-      "link": "https://jweekly.com/2026/11/23/50-years-on-jewish-bestseller-world-of-our-fathers-finds-a-new-audience/",
-      "source": "J. Weekly",
-      "author": "Andrew Silow-Carroll",
-      "published": "2026-11-23T18:00:12",
-      "scraped_at": "2026-11-23T23:28:50.090806",
-      "guid": "https://jweekly.com/?p=314112"
-    },
-    {
-      "title": "With $1 million from Share Fund, Sefaria taps Zohar Atkins to lead new tech lab",
-      "description": "The Share Fund has granted $1 million to Sefaria, the free digital library of Jewish texts, to create Sefaria Labs, a new unit for experimenting with emerging technologies, including artificial intelligence, the organizations exclusively told eJewishPhilanthropy. Sefaria’s new CEO, Alex Luxenberg, told eJP that the gift will pay for two things: hiring Zohar Atkins, founder... Read More The post With $1 million from Share Fund, Sefaria taps Zohar Atkins to lead new tech lab appeared first on eJewishPhilanthropy .",
-      "link": "https://ejewishphilanthropy.com/with-1-million-from-share-fund-sefaria-taps-zohar-atkins-to-lead-new-tech-lab/",
-      "source": "eJewish Philanthropy",
-      "author": "Nira Dayanim",
-      "published": "2026-11-23T09:08:38",
-      "scraped_at": "2026-11-23T11:54:22.512379",
-      "guid": "https://ejewishphilanthropy.com/?p=183087"
-    },
-    {
-      "title": "Your Daily Phil: The joy of text: Sefaria gets $1M for AI development",
-      "description": "The post Your Daily Phil: The joy of text: Sefaria gets $1M for AI development appeared first on eJewishPhilanthropy .",
-      "link": "https://ejewishphilanthropy.com/your-daily-phil-the-joy-of-text-sefaria-gets-1m-for-ai-development/",
-      "source": "eJewish Philanthropy",
-      "author": "EJP",
-      "published": "2026-11-23T14:45:37",
-      "scraped_at": "2026-11-23T23:28:52.447148",
-      "guid": "https://ejewishphilanthropy.com/?p=183115"
-    },
-    {
-      "title": "The case for optimism about a generation everyone says is in crisis",
-      "description": "This fall, Ive spent a great deal of time traveling across Ontario, visiting university campuses, meeting with Jewish students and engaging with the leaders responsible for shaping their experience. Ive spoken with university presidents and provosts from across the province and met with elected officials from all three levels of government and accompanied 36 Jewish... Read More The post The case for optimism about a generation everyone says is in crisis appeared first on eJewishPhilanthropy .",
-      "link": "https://ejewishphilanthropy.com/the-case-for-optimism-about-a-generation-everyone-says-is-in-crisis/",
-      "source": "eJewish Philanthropy",
-      "author": "Jay Solomon",
-      "published": "2026-11-23T10:00:00",
-      "scraped_at": "2026-11-23T11:54:22.512333",
-      "guid": "https://ejewishphilanthropy.com/?p=183081"
-    },
-    {
-      "title": "Yad Vashem inaugurates new center documenting Holocaust killing fields",
-      "description": "The site houses the archive of a French humanitarian organization founded two decades ago by a Catholic priest which identified more than 3,000 mass-killing sites throughout Eastern Europe.",
-      "link": "https://www.jns.org/news/israel-news/yad-vashem-inaugurates-new-center-documenting-holocaust-killing-fields",
+      "title": "Israeli initiative brings US Pentecostal academics to counter declining support for Jewish state",
+      "description": "The groundbreaking trip seeks to reverse the drop in evangelical backing, which is particularly acute among young adults on college campuses.",
+      "link": "https://www.jns.org/news/israel-news/israeli-initiative-brings-us-pentecostal-academics-to-counter-declining-support-for-jewish-state",
       "source": "JNS",
       "author": "Etgar Lefkovits",
-      "published": "2026-11-23T11:08:30",
-      "scraped_at": "2026-11-23T11:54:33.292328",
-      "guid": "https://www.jns.org/news/israel-news/yad-vashem-inaugurates-new-center-documenting-holocaust-killing-fields"
+      "published": "2026-12-04T09:26:18",
+      "scraped_at": "2026-12-04T13:12:35.612121",
+      "guid": "https://www.jns.org/news/israel-news/israeli-initiative-brings-us-pentecostal-academics-to-counter-declining-support-for-jewish-state"
     },
     {
-      "title": "‘Genocide’ news reporting in light of the Myanmar ruling",
-      "description": "A simple analysis of the extent of coverage devoted to alleged genocides in Myanmar, Sudan and Israel shows a uniquely intense focus on the Jewish state.",
-      "link": "https://www.jns.org/opinion/david-m-litman/genocide-news-reporting-in-light-of-the-myanmar-ruling",
-      "source": "JNS",
-      "author": "David M. Litman",
-      "published": "2026-11-23T01:00:00",
-      "scraped_at": "2026-11-23T02:18:44.457886",
-      "guid": "https://www.jns.org/opinion/david-m-litman/genocide-news-reporting-in-light-of-the-myanmar-ruling"
+      "title": "Who Is David Zini, Netanyahu’s Loyal Spymaster? - The fundamentalist Shin Bet chief brings the logic of occupation inside the Green Line.",
+      "description": null,
+      "link": "https://jewishcurrents.org/who-is-david-zini-netanyahus-loyal-spymaster",
+      "source": "Jewish Currents",
+      "author": "Natasha Soffer-Roth",
+      "published": "2026-12-03T20:24:00",
+      "scraped_at": "2026-12-04T00:01:56.129054",
+      "guid": "https://jewishcurrents.org/who-is-david-zini-netanyahus-loyal-spymaster"
     },
     {
-      "title": "In a small town in Germany, remnants of the family history my father no longer remembers",
-      "description": "Whenever my parents travel, they like to find Jews. Living, dead — doesn’t matter. They just want to see the places their people once roamed. Send them to Greenland, and they’ll track down the tidal cavities that served as a mikveh circa 1571. So when my brother, Ray, planned a family vacation to Croatia, we... The post In a small town in Germany, remnants of the family history my father no longer remembers appeared first on The Forward .",
-      "link": "https://forward.com/culture/864013/stolpersteine-germany-holocaust-family-trip-memory-stumbling-stones-jewish-history/",
-      "source": "The Forward",
-      "author": "Abby Ellin",
-      "published": "2026-11-23T17:14:58",
-      "scraped_at": "2026-11-23T23:28:57.615896",
-      "guid": "https://forward.com/?p=864013"
-    },
-    {
-      "title": "Buried in a Munich river for decades, synagogue ruins return to Jewish hands",
-      "description": "The stone fragments were recovered starting in 2023, many of which will now be on display at the Jewish Museum Munich",
-      "link": "https://www.haaretz.com/world-news/europe/2026-11-23/ty-article/.premium/new-details-emerge-on-remains-of-nazi-destroyed-synagogue-found-in-german-river/000001a2-02af-d175-abf6-1ebf23820000",
-      "source": "Haaretz",
-      "author": "Ofer Aderet",
-      "published": "2026-11-23T09:51:15",
-      "scraped_at": "2026-11-23T11:54:40.177584",
-      "guid": "https://www.haaretz.com/world-news/europe/2026-11-23/ty-article/.premium/new-details-emerge-on-remains-of-nazi-destroyed-synagogue-found-in-german-river/000001a2-02af-d175-abf6-1ebf23820000"
-    },
-    {
-      "title": "WZO warns of rising ‘municipal antisemitism’ in Europe and US",
-      "description": "A World Zionist Organization report examined how activists use municipal powers to promote boycotts of Israel and exclude Jewish communities.",
-      "link": "https://www.jns.org/news/world/wzo-warns-of-rising-municipal-antisemitism-in-europe-and-us",
-      "source": "JNS",
-      "author": "Golan Tal",
-      "published": "2026-11-23T05:17:41",
-      "scraped_at": "2026-11-23T11:54:33.292978",
-      "guid": "https://www.jns.org/news/world/wzo-warns-of-rising-municipal-antisemitism-in-europe-and-us"
-    },
-    {
-      "title": "The International Court of Justice and the Oct. 7 genocide",
-      "description": "Israel must begin preparing to bring a genocide case against the Palestinians before the ICJ.",
-      "link": "https://www.jns.org/opinion/column/benjamin-kerstein/the-international-court-of-justice-and-the-oct-7-genocide",
-      "source": "JNS",
-      "author": "Benjamin Kerstein",
-      "published": "2026-11-23T17:30:00",
-      "scraped_at": "2026-11-23T23:29:04.305425",
-      "guid": "https://www.jns.org/opinion/column/benjamin-kerstein/the-international-court-of-justice-and-the-oct-7-genocide"
-    },
-    {
-      "title": "NYC educators gather to strengthen teaching of Jewish history and identity in K-12 classrooms",
-      "description": "Center for Jewish-Inclusive Learning conference provides tools for incorporating Jewish history and identity into humanities classrooms.",
-      "link": "https://www.jns.org/wire/Center-for-Jewish-Inclusive-Learning/nyc-educators-gather-to-strengthen-teaching-of-jewish-history-and-identity-in-k-12-classrooms",
-      "source": "JNS",
-      "author": null,
-      "published": "2026-11-22T10:19:18",
-      "scraped_at": "2026-11-22T15:58:54.836670",
-      "guid": "https://www.jns.org/wire/Center-for-Jewish-Inclusive-Learning/nyc-educators-gather-to-strengthen-teaching-of-jewish-history-and-identity-in-k-12-classrooms"
-    },
-    {
-      "title": "Can Palestinian Christians undermine Christian Zionism?",
-      "description": "Americans tend to associate Palestinians with Islam. And studies show that most Americans view Islam in a negative light; a Pew study found that this has actually gotten worse since 9/11 — more than 50% of Americans surveyed in 2026 agreed with the statement that Islam encouraged violence, double the 25% who agreed with that... The post Can Palestinian Christians undermine Christian Zionism? appeared first on The Forward .",
-      "link": "https://forward.com/culture/864064/palestinian-christian-zionism-tucker-carlson/",
-      "source": "The Forward",
-      "author": "Mira Fox",
-      "published": "2026-11-21T15:00:45",
-      "scraped_at": "2026-11-21T20:46:59.960583",
-      "guid": "https://forward.com/?p=864064"
-    },
-    {
-      "title": "An Israeli historian's unsettling explanation for the rise of fascism: It's fun!",
-      "description": "Prof. David Ohana, a scholar of Israeli and European history who believes Zionism has served its purpose, says Israel isn't fascist – but is just 'two steps away'",
-      "link": "https://www.haaretz.com/israel-news/israel-politics/2026-11-21/ty-article-magazine/.highlight/an-israeli-historians-unsettling-explanation-for-the-rise-of-fascism-its-fun/000001a1-fc5f-d175-abf5-fe7f3b3e0000",
-      "source": "Haaretz",
-      "author": "Shany Littman",
-      "published": "2026-11-21T06:53:13",
-      "scraped_at": "2026-11-21T14:19:55.512461",
-      "guid": "https://www.haaretz.com/israel-news/israel-politics/2026-11-21/ty-article-magazine/.highlight/an-israeli-historians-unsettling-explanation-for-the-rise-of-fascism-its-fun/000001a1-fc5f-d175-abf5-fe7f3b3e0000"
-    },
-    {
-      "title": "AI has entered Israel's courtrooms. Will an algorithm soon deliver verdicts?",
-      "description": "In a country that sanctifies innovation, AI introduced to ease judges' caseloads could ultimately replace them",
-      "link": "https://www.haaretz.com/israel-news/2026-11-21/ty-article-magazine/.highlight/ai-has-entered-israels-courtrooms-will-an-algorithm-soon-deliver-verdicts/000001a1-fd1e-dad7-a9fd-ff5f1d5e0000",
-      "source": "Haaretz",
-      "author": "Shay Aspril",
-      "published": "2026-11-21T12:42:25",
-      "scraped_at": "2026-11-21T14:19:55.512280",
-      "guid": "https://www.haaretz.com/israel-news/2026-11-21/ty-article-magazine/.highlight/ai-has-entered-israels-courtrooms-will-an-algorithm-soon-deliver-verdicts/000001a1-fd1e-dad7-a9fd-ff5f1d5e0000"
-    },
-    {
-      "title": "For Jewish democrats walking a fine line on Israel, Hannah Arendt charts a path forward",
-      "description": "As I periodically lifted my jaw back into place while watching the returns roll in from the midterm elections, I could not help but wonder what Hannah Arendt might have made of this event. In particular, what would this firmly secularist, proudly Jewish, and merciless theorist, one whose worldview was shaped by the experience of... The post For Jewish democrats walking a fine line on Israel, Hannah Arendt charts a path forward appeared first on The Forward .",
-      "link": "https://forward.com/opinion/864052/hannah-arendt-berkowitz-jewish-democrats-israel-gaza-palestine/",
-      "source": "The Forward",
-      "author": "Robert Zaretsky",
-      "published": "2026-11-21T14:00:26",
-      "scraped_at": "2026-11-21T14:19:42.680465",
-      "guid": "https://forward.com/?p=864052"
-    },
-    {
-      "title": "Hannah Lillith Assadi's National Book Award puts Palestinian exile in the spotlight",
-      "description": "In \"Paradiso 17,\" Assadi draws on her father's flight after the Nakba to ask questions earlier generations of Jewish writers helped make central to American fiction",
-      "link": "https://www.haaretz.com/us-news/2026-11-20/ty-article/.premium/a-palestinian-story-of-exile-takes-one-of-americas-top-literary-prizes/000001a1-fa94-d381-ade5-fbf511090000",
-      "source": "Haaretz",
-      "author": "Etan Nechin",
-      "published": "2026-11-20T20:37:01",
-      "scraped_at": "2026-11-20T23:44:25.274739",
-      "guid": "https://www.haaretz.com/us-news/2026-11-20/ty-article/.premium/a-palestinian-story-of-exile-takes-one-of-americas-top-literary-prizes/000001a1-fa94-d381-ade5-fbf511090000"
-    },
-    {
-      "title": "50 years on, Jewish bestseller ‘World of Our Fathers’ finds a new audience",
-      "description": "Irving Howe’s classic account of Jewish immigrants is a touchstone for nostalgia — and progressive politics. -- The post 50 years on, Jewish bestseller ‘World of Our Fathers’ finds a new audience appeared first on Jewish Telegraphic Agency .",
-      "link": "https://www.jta.org/2026/11/22/ideas/50-years-on-jewish-bestseller-world-of-our-fathers-finds-a-new-audience",
+      "title": "Pew: 94% of U.S. Jews celebrate Hanukkah, a third mark Christmas, and lots eat Chinese food",
+      "description": "Survey says Jews are also more likely to prefer generic “happy holidays” or “season’s greetings.” -- The post Pew: 94% of U.S. Jews celebrate Hanukkah, a third mark Christmas, and lots eat Chinese food appeared first on Jewish Telegraphic Agency .",
+      "link": "https://www.jta.org/2026/12/03/united-states/embargo-pew-94-of-u-s-jews-celebrate-hanukkah-a-third-mark-christmas-and-lots-eat-chinese-food",
       "source": "JTA",
       "author": "Andrew Silow-Carroll",
-      "published": "2026-11-22T11:45:00",
-      "scraped_at": "2026-11-22T15:58:45.943697",
-      "guid": "https://www.jta.org/?p=1913741"
+      "published": "2026-12-03T18:00:00",
+      "scraped_at": "2026-12-04T00:01:42.210213",
+      "guid": "https://www.jta.org/?p=1914422"
     },
     {
-      "title": "How Birthright Israel changed these couples’ lives in dramatic ways",
-      "description": "Young Jews meeting their bashert, or soulmate, on a trip to Israel has become something of a cliché. Yet research shows that participants are much more likely to have a Jewish partner. -- The post How Birthright Israel changed these couples’ lives in dramatic ways appeared first on Jewish Telegraphic Agency .",
-      "link": "https://www.jta.org/2026/11/22/israel/how-birthright-israel-changed-these-couples-lives-in-dramatic-ways",
-      "source": "JTA",
-      "author": "Sara Ivry",
-      "published": "2026-11-22T19:00:00",
-      "scraped_at": "2026-11-22T21:34:41.924421",
-      "guid": "https://www.jta.org/?p=1913799"
+      "title": "94% of U.S. Jews celebrate Hanukkah, a third mark Christmas, lots eat Chinese food",
+      "description": "(JTA) — When Hanukkah begins this Friday night, roughly six out of seven American Jews will mark the occasion by lighting a menorah, according to a new Pew Research Center survey. The study released Thursday shows an overwhelming majority of American Jews celebrate Hanukkah, a third also celebrate Christmas and more than half of those [&#8230;]",
+      "link": "https://jweekly.com/2026/12/03/pew-94-of-u-s-jews-celebrate-hanukkah-a-third-mark-christmas-and-lots-eat-chinese-food/",
+      "source": "J. Weekly",
+      "author": "Andrew Silow-Carroll",
+      "published": "2026-12-03T21:19:32",
+      "scraped_at": "2026-12-04T00:01:37.577646",
+      "guid": "https://jweekly.com/?p=314474"
     },
     {
-      "title": "Prizmah launches study examining long-term impact of day-school education on adult Jewish life",
-      "description": "“With this new research, we’re putting real evidence behind that story,” said Marc Wolf, chief strategy officer at Prizmah.",
-      "link": "https://www.jns.org/wire/prizmah/prizmah-launches-study-examining-long-term-impact-of-day-school-education-on-adult-jewish-life",
-      "source": "JNS",
-      "author": null,
-      "published": "2026-11-20T21:30:00",
-      "scraped_at": "2026-11-20T23:44:17.858852",
-      "guid": "https://www.jns.org/wire/prizmah/prizmah-launches-study-examining-long-term-impact-of-day-school-education-on-adult-jewish-life"
+      "title": "A little bit of Yiddishkeit in Woody Guthrie's American songbook",
+      "description": "Woody Guthrie wrote Hanukkah songs and immortalized his mother-in-law's cooking in verse. A new documentary explores the folk legend's Jewish world and his bond with Yiddish poet Aliza Greenblatt",
+      "link": "https://www.haaretz.com/jewish/features/2026-12-02/ty-article-magazine/.premium/a-little-bit-of-yiddishkeit-in-woody-guthries-american-songbook/000001a2-1794-d0a2-afb7-579f21830000",
+      "source": "Haaretz",
+      "author": "Judy Maltz",
+      "published": "2026-12-02T16:46:04",
+      "scraped_at": "2026-12-02T23:57:34.885245",
+      "guid": "https://www.haaretz.com/jewish/features/2026-12-02/ty-article-magazine/.premium/a-little-bit-of-yiddishkeit-in-woody-guthries-american-songbook/000001a2-1794-d0a2-afb7-579f21830000"
     },
     {
-      "title": "Rock Icon Steven Van Zandt Launches Holocaust Education Curriculum Through His TeachRock Nonprofit",
-      "description": "Rock legend and former &#8220;Sopranos&#8221; star Steven Van Zandt is aiming to promote Holocaust education through his TeachRock nonprofit initiative,...",
-      "link": "https://www.algemeiner.com/2026/11/20/rock-icon-steven-van-zandt-launches-holocaust-education-curriculum-teachrock-nonprofit/",
-      "source": "Algemeiner",
-      "author": "Shiryn Ghermezian",
-      "published": "2026-11-20T20:49:27",
-      "scraped_at": "2026-11-20T23:44:20.177696",
-      "guid": "https://www.algemeiner.com/?p=783099"
+      "title": "More than 550 scholars defend Penn State lecture on 'decolonizing' Holocaust museums",
+      "description": "Penn State said the term was 'hurtful' to many in its community, though one of the lecture's organizers says critics took 'two words from the title out of context'",
+      "link": "https://www.haaretz.com/us-news/2026-12-03/ty-article/.premium/more-than-550-scholars-back-penn-state-talk-on-decolonizing-holocaust-museums/000001a2-38f8-df92-a1ff-79ff8fb00000",
+      "source": "Haaretz",
+      "author": "Grace Gilson",
+      "published": "2026-12-02T23:23:59",
+      "scraped_at": "2026-12-02T23:57:34.885024",
+      "guid": "https://www.haaretz.com/us-news/2026-12-03/ty-article/.premium/more-than-550-scholars-back-penn-state-talk-on-decolonizing-holocaust-museums/000001a2-38f8-df92-a1ff-79ff8fb00000"
     },
     {
-      "title": "Morocco Expands Efforts to Preserve Jewish Heritage With New Nationwide Restoration Campaign",
-      "description": "From centuries-old cemeteries to historic synagogues and cultural landmarks, Morocco is broadening its efforts to safeguard its Jewish heritage, launching...",
-      "link": "https://www.algemeiner.com/2026/11/20/morocco-expands-efforts-preserve-jewish-heritage-new-nationwide-restoration-campaign/",
+      "title": "Winged words (poems)",
+      "description": "איידער מעשׂה־מרכּבֿה אין אָנהייב איז געווען דער קלאַנג בלײַבן אַליין ט׳געטאָן אים באַנג פֿון אומדערהערטקייטס טויבן פֿאַנג ווערט ער מגולגל אין געזאַנג אין אָנהייב איז געווען דאָס וואָרט שטום בלײַבן האָט עס ניט געטאָרט איז איידער זיצן אויף אַן אָרט האָט עס אַ הילך געטאָן „זאָפֿאָרט!“ אין אָנהייב איז געווען דער שטויס פֿון טיפֿער ענגשאַפֿט... The post Winged words (poems) appeared first on The Forward .",
+      "link": "https://forward.com/yiddish/866188/winged-words-poems/",
+      "source": "The Forward",
+      "author": "באָריס קאַרלאָוו",
+      "published": "2026-12-03T02:08:28",
+      "scraped_at": "2026-12-04T00:01:44.979659",
+      "guid": "https://forward.com/?p=866188"
+    },
+    {
+      "title": "Israeli Think Tank Consulted by UN Slams New Lebanon Report for Downplaying Hezbollah Terrorism",
+      "description": "An Israeli think tank that the United Nations consulted for its newly released report on the Israel-Hezbollah war has accused...",
+      "link": "https://www.algemeiner.com/2026/12/02/israeli-think-tank-consulted-un-slams-new-lebanon-report-downplaying-hezbollah-terrorism/",
       "source": "Algemeiner",
       "author": "Ailin Vilches Arguello",
-      "published": "2026-11-20T22:02:07",
-      "scraped_at": "2026-11-20T23:44:20.177648",
-      "guid": "https://www.algemeiner.com/?p=783143"
+      "published": "2026-12-02T22:58:29",
+      "scraped_at": "2026-12-02T23:57:30.026575",
+      "guid": "https://www.algemeiner.com/?p=783656"
     },
     {
-      "title": "Jewish WWI Soldiers, Non-Jewish POW Honored With Ceremony, Tombstone Replacement at Arlington National Cemetery",
-      "description": "More than a century after three Jewish American soldiers were buried beneath headstones bearing Christian crosses, their identities were finally...",
-      "link": "https://www.algemeiner.com/2026/11/20/jewish-wwi-soldiers-non-jewish-pow-honored-ceremony-tombstone-replacement-arlington-national-cemetery/",
+      "title": "Avatars from Israel's Qatargate affair now defend genocidal militia in Sudan",
+      "description": "Hundreds of fake accounts originally run by Israelis are now whitewashing Sudan's RSF and promoting Morocco, Nvidia",
+      "link": "https://www.haaretz.com/israel-news/security-aviation/2026-12-02/ty-article-magazine/.premium/avatars-from-israels-qatargate-affair-now-defend-genocidal-militia-in-sudan/000001a2-312c-df92-a1ff-71effe1b0000",
+      "source": "Haaretz",
+      "author": "Bar Peleg",
+      "published": "2026-12-02T12:01:47",
+      "scraped_at": "2026-12-02T23:57:34.885527",
+      "guid": "https://www.haaretz.com/israel-news/security-aviation/2026-12-02/ty-article-magazine/.premium/avatars-from-israels-qatargate-affair-now-defend-genocidal-militia-in-sudan/000001a2-312c-df92-a1ff-71effe1b0000"
+    },
+    {
+      "title": "German Antisemitism Commissioner Warns of Deepening Extremist Threat to Jewish Communities",
+      "description": "Germany&#8217;s newly appointed federal antisemitism commissioner, Katharina von Schnurbein, has warned that Jewish communities are increasingly exposed to a dangerous...",
+      "link": "https://www.algemeiner.com/2026/12/02/german-antisemitism-commissioner-warns-of-deepening-extremist-threat-to-jewish-communities/",
+      "source": "Algemeiner",
+      "author": "Ailin Vilches Arguello",
+      "published": "2026-12-02T23:34:20",
+      "scraped_at": "2026-12-02T23:57:30.026516",
+      "guid": "https://www.algemeiner.com/?p=783670"
+    },
+    {
+      "title": "Israel investing in high-power microwave weapons to combat drones",
+      "description": "Israeli defense firms Rafael and Elbit are developing systems that could disable multiple drones at once. Researchers say they need large amounts of power and that spreading radiation could harm operators and nearby troops",
+      "link": "https://www.haaretz.com/israel-news/security-aviation/2026-12-02/ty-article/.premium/israel-investing-in-microwave-anti-drone-weapons-defense-official-says/000001a2-3713-df92-a1ff-77fffa100000",
+      "source": "Haaretz",
+      "author": "Oded Yaron",
+      "published": "2026-12-02T15:42:14",
+      "scraped_at": "2026-12-02T23:57:34.885274",
+      "guid": "https://www.haaretz.com/israel-news/security-aviation/2026-12-02/ty-article/.premium/israel-investing-in-microwave-anti-drone-weapons-defense-official-says/000001a2-3713-df92-a1ff-77fffa100000"
+    },
+    {
+      "title": "Why AI giants are both a blessing and a curse for Israeli cybersecurity",
+      "description": "After their models created new cyber threats, Anthropic and OpenAI are betting cybersecurity will be their next growth engine. While their moves could crush Israeli companies, the new reality may, in fact, boost the local industry",
+      "link": "https://www.haaretz.com/israel-news/business/tech-roundup/2026-12-02/ty-article-magazine/.premium/why-ai-giants-are-both-a-blessing-and-a-curse-for-israeli-cybersecurity/000001a2-3178-d41a-abaf-337d4aec0000",
+      "source": "Haaretz",
+      "author": "Sagi Cohen",
+      "published": "2026-12-02T15:02:18",
+      "scraped_at": "2026-12-02T23:57:34.885332",
+      "guid": "https://www.haaretz.com/israel-news/business/tech-roundup/2026-12-02/ty-article-magazine/.premium/why-ai-giants-are-both-a-blessing-and-a-curse-for-israeli-cybersecurity/000001a2-3178-d41a-abaf-337d4aec0000"
+    },
+    {
+      "title": "Racial preferences of med schools echo past limits on Jewish students, report says",
+      "description": "“In both cases, the primary argument was that the medical profession should have roughly the same proportion in it by ethnicity and race as the population that it serves,” Jay Greene told JNS.",
+      "link": "https://www.jns.org/news/u-s-news/racial-preferences-of-med-schools-echo-past-limits-on-jewish-students-report-says",
+      "source": "JNS",
+      "author": "Aaron Bandler",
+      "published": "2026-12-02T17:25:15",
+      "scraped_at": "2026-12-02T23:57:27.740085",
+      "guid": "https://www.jns.org/news/u-s-news/racial-preferences-of-med-schools-echo-past-limits-on-jewish-students-report-says"
+    },
+    {
+      "title": "Israeli students to learn about the mass exodus of Jews from Arab countries",
+      "description": "(JTA) — When Egyptian authorities came to arrest Ovadia Yerushalmi in June 1967, they told his mother he would be gone for only five minutes. He was among hundreds of Egyptian Jewish men and boys rounded up following the outbreak of the Six-Day War, and spent the next two years in prisons where detainees were... The post Israeli students to learn about the mass exodus of Jews from Arab countries appeared first on The Forward .",
+      "link": "https://forward.com/fast-forward/865702/israeli-students-to-learn-about-the-mass-exodus-of-jews-from-arab-countries/",
+      "source": "The Forward",
+      "author": "Deborah Danan",
+      "published": "2026-12-02T10:36:41",
+      "scraped_at": "2026-12-02T23:57:21.187029",
+      "guid": "https://forward.com/?p=865702"
+    },
+    {
+      "title": "Celebrating the Jewish Contribution to America",
+      "description": "In a volume that is deeply informative and at times inspiring, Halpern cogently and convincingly proves his thesis that – in the words of Calvin Coolidge – “Hebraic mortar cemented the foundations of American democracy.” The post Celebrating the Jewish Contribution to America appeared first on Jewish Journal .",
+      "link": "https://jewishjournal.com/culture/arts/books/394641/celebrating-the-jewish-contribution-to-america/",
+      "source": "Jewish Journal",
+      "author": "Ilana Kurshan",
+      "published": "2026-12-02T08:34:58",
+      "scraped_at": "2026-12-02T23:57:25.357549",
+      "guid": "https://jewishjournal.com/?p=394641"
+    },
+    {
+      "title": "A tattoo to heal from trauma, with the blessing of Conservative rabbis",
+      "description": "A congregant's question sent Rabbi Daniel Greyber into a decade of research. Testimonies from October 7 survivors helped persuade Conservative rabbis to make a narrow exception to a prohibition rooted in the Torah",
+      "link": "https://www.haaretz.com/us-news/2026-12-01/ty-article-magazine/.premium/a-tattoo-to-heal-from-trauma-with-the-blessing-of-conservative-rabbis/000001a2-320c-d839-a9bf-362c8df10000",
+      "source": "Haaretz",
+      "author": "Philissa Cramer",
+      "published": "2026-12-01T19:42:39",
+      "scraped_at": "2026-12-02T01:25:44.388082",
+      "guid": "https://www.haaretz.com/us-news/2026-12-01/ty-article-magazine/.premium/a-tattoo-to-heal-from-trauma-with-the-blessing-of-conservative-rabbis/000001a2-320c-d839-a9bf-362c8df10000"
+    },
+    {
+      "title": "Jewish studies scholars defend Penn State lecture on ‘decolonizing’ Holocaust museums",
+      "description": "(JTA) — Hundreds of Jewish studies and Holocaust studies faculty at universities around the world are supporting a scholar whose recent talk on whether to “decolonize Holocaust museums” has touched off weeks of controversy. An open letter addressed to leaders of Penn State University and other Jewish and non-Jewish figures on Monday, backed Erica Lehrer,... The post Jewish studies scholars defend Penn State lecture on ‘decolonizing’ Holocaust museums appeared first on The Forward .",
+      "link": "https://forward.com/fast-forward/865711/jewish-studies-scholars-defend-penn-state-lecture-on-decolonizing-holocaust-museums/",
+      "source": "The Forward",
+      "author": "Andrew Lapin",
+      "published": "2026-12-01T11:00:33",
+      "scraped_at": "2026-12-02T01:25:31.294830",
+      "guid": "https://forward.com/?p=865711"
+    },
+    {
+      "title": "The refugees history forgot",
+      "description": "My family’s sudden flight from Libya in 1967 was part of a much larger, often overlooked exodus of Jews from the Middle East and North Africa.",
+      "link": "https://www.jns.org/opinion/eyal-david/the-refugees-history-forgot",
+      "source": "JNS",
+      "author": "Eyal David",
+      "published": "2026-11-30T16:00:00",
+      "scraped_at": "2026-12-01T05:33:26.162871",
+      "guid": "https://www.jns.org/opinion/eyal-david/the-refugees-history-forgot"
+    },
+    {
+      "title": "2,300-year-old coin linked to Maccabean Revolt discovered in Israel",
+      "description": "The find bears the name of the Seleucid king whose rule sparked the Hasmonean-led rebellion.",
+      "link": "https://www.jns.org/news/israel-news/2-300-year-old-coin-linked-to-maccabean-revolt-discovered-in-israel",
+      "source": "JNS",
+      "author": "Pesach Benson/TPS-IL",
+      "published": "2026-12-01T05:07:00",
+      "scraped_at": "2026-12-01T05:33:26.162557",
+      "guid": "https://www.jns.org/news/israel-news/2-300-year-old-coin-linked-to-maccabean-revolt-discovered-in-israel"
+    },
+    {
+      "title": "Israeli students to learn about the mass exodus of Jews from Arab countries",
+      "description": "A new classroom initiative aims to fill an educational gap and counter challenges to Israel’s legitimacy. -- The post Israeli students to learn about the mass exodus of Jews from Arab countries appeared first on Jewish Telegraphic Agency .",
+      "link": "https://www.jta.org/2026/11/30/israel/israeli-students-to-learn-about-the-mass-exodus-of-jews-from-arab-countries",
+      "source": "JTA",
+      "author": "Deborah Danan",
+      "published": "2026-11-30T23:06:55",
+      "scraped_at": "2026-12-01T05:33:16.951438",
+      "guid": "https://www.jta.org/?p=1914287"
+    },
+    {
+      "title": "Jewish studies scholars defend Penn State lecture on ‘decolonizing’ Holocaust museums",
+      "description": "Defenders of the Jewish professor who gave the talk say the discourse around it has distorted her work. -- The post Jewish studies scholars defend Penn State lecture on ‘decolonizing’ Holocaust museums appeared first on Jewish Telegraphic Agency .",
+      "link": "https://www.jta.org/2026/11/30/united-states/jewish-studies-scholars-defend-penn-state-lecture-on-decolonizing-holocaust-museums",
+      "source": "JTA",
+      "author": "Louis Keene",
+      "published": "2026-12-01T00:08:18",
+      "scraped_at": "2026-12-01T05:33:16.951406",
+      "guid": "https://www.jta.org/?p=1914307"
+    },
+    {
+      "title": "Coin of Antiochus depicting war elephant unearthed ahead of Chanukah",
+      "description": "A roughly 2,200-year-old bronze coin bearing the name of Antiochus IV Epiphanes, the Seleucid king against whom the Hasmoneans revolted, was unearthed in Ness Ziona, the Israel Antiquities Authority (IAA) announced on Monday. The coin, minted between 175 and 172 BCE, features a portrait identified as Laodice IV, the king’s wife and sister, on one side and an elephant’s head alongside the Greek inscription “Of King Antiochus” on the other. The Seleucid army’s war elephants are mentioned in the First Book of Maccabees. The coin was discovered at a roughly 2,300-year-old farmstead during excavations ahead of road construction. The IAA has invited the public to visit the excavation site on Dec. 8, during Chanukah. Advance registration is required.",
+      "link": "https://www.jns.org/news/israel-news/coin-of-antiochus-depicting-war-elephant-unearthed-ahead-of-chanukah",
+      "source": "JNS",
+      "author": "JNS Staff",
+      "published": "2026-11-30T11:43:50",
+      "scraped_at": "2026-11-30T14:57:35.430285",
+      "guid": "https://www.jns.org/news/israel-news/coin-of-antiochus-depicting-war-elephant-unearthed-ahead-of-chanukah"
+    },
+    {
+      "title": "Historic Yiddish conference unites 20 organizations from across Europe",
+      "description": "In a well-known photograph taken at the historic 1908 Yiddish Language Conference in Czernowitz (now Chernivtsi, Ukraine), five male Yiddish cultural activists pose solemnly for the camera. On Nov. 23, 118 years later, that iconic photo was recreated at a Yiddish conference in Weimar, Germany, but with a twist: Using a tea set and two... The post Historic Yiddish conference unites 20 organizations from across Europe appeared first on The Forward .",
+      "link": "https://forward.com/yiddish-world/865525/historic-yiddish-conference-unites-20-organizations-from-across-europe/",
+      "source": "The Forward",
+      "author": "Jake Schneider",
+      "published": "2026-11-30T18:15:38",
+      "scraped_at": "2026-12-01T05:33:19.485084",
+      "guid": "https://forward.com/?p=865525"
+    },
+    {
+      "title": "Israel should be concerned by the ICJ’s genocide ruling on Myanmar, experts say",
+      "description": "(JTA) — JERUSALEM – The International Court of Justice’s ruling that Myanmar committed genocide against the Rohingya could make it easier for South Africa to prove its genocide case against Israel over the war in Gaza, legal experts told the Jewish Telegraphic Agency. The genocide charges stem from Myanmar’s military campaign against the Rohingya, a [&#8230;]",
+      "link": "https://jweekly.com/2026/11/30/israel-should-be-concerned-by-the-icjs-genocide-ruling-on-myanmar-experts-say/",
+      "source": "J. Weekly",
+      "author": "Michele Chabin",
+      "published": "2026-11-30T18:45:04",
+      "scraped_at": "2026-12-01T05:33:12.271811",
+      "guid": "https://jweekly.com/?p=314321"
+    },
+    {
+      "title": "Building a Shared Society: Mohammad Darawshe’s Mission to Bring Jews and Arabs Together",
+      "description": "Founded in 1949, Givat Haviva is Israel's oldest and one of its largest organizations dedicated to advancing Jewish-Arab relations and building a shared society. The post Building a Shared Society: Mohammad Darawshe&#8217;s Mission to Bring Jews and Arabs Together appeared first on Jewish Journal .",
+      "link": "https://jewishjournal.com/community/394590/building-a-shared-society-mohammad-darawshes-mission-to-bring-jews-and-arabs-together/",
+      "source": "Jewish Journal",
+      "author": "Ayala Or-El",
+      "published": "2026-11-30T08:14:10",
+      "scraped_at": "2026-11-30T14:57:33.265672",
+      "guid": "https://jewishjournal.com/?p=394590"
+    },
+    {
+      "title": "As fresh fighting with Iran looms, new study shows how previous one harmed young kids, parents",
+      "description": "As the specter of renewed war with Iran hangs over Israel, a new study by the social policy-focused Taub Center think tank released today has identified the profound detrimental effects that the previous round of fighting had on Israeli families with young children. The 40-day conflict earlier this year severely disrupted daily life in Israel,... Read More The post As fresh fighting with Iran looms, new study shows how previous one harmed young kids, parents appeared first on eJewishPhilanthropy .",
+      "link": "https://ejewishphilanthropy.com/as-fresh-fighting-with-iran-looms-new-study-shows-how-previous-one-harmed-young-kids-parents/",
+      "source": "eJewish Philanthropy",
+      "author": "Judah Ari Gross",
+      "published": "2026-11-30T13:09:46",
+      "scraped_at": "2026-11-30T14:57:23.990714",
+      "guid": "https://ejewishphilanthropy.com/?p=183239"
+    },
+    {
+      "title": "The missing chapter in Israel education",
+      "description": "Since Oct. 7, 2023, the field of Israel education has undergone a transformation. This shift has been driven, in part, by a growing recognition that traditional approaches have struggled to engage meaningfully with complexity, incorporate diverse perspectives and connect Israel to broader conversations about Jewish tradition and history. Against this backdrop, Reimagining Israel Education, an... Read More The post The missing chapter in Israel education appeared first on eJewishPhilanthropy .",
+      "link": "https://ejewishphilanthropy.com/the-missing-chapter-in-israel-education/",
+      "source": "eJewish Philanthropy",
+      "author": "Dyonna Ginsburg",
+      "published": "2026-11-30T13:14:26",
+      "scraped_at": "2026-11-30T14:57:23.990671",
+      "guid": "https://ejewishphilanthropy.com/?p=183244"
+    },
+    {
+      "title": "UK: 69% of Jewish academics report experiencing antisemitism at work",
+      "description": "More than three-quarters (76%) of Jewish academics said antisemitism at British universities has increased since the Oct. 7, 2023, massacres.",
+      "link": "https://www.jns.org/news/antisemitism/uk-69-of-jewish-academics-report-experiencing-antisemitism-at-work",
+      "source": "JNS",
+      "author": "JNS Staff",
+      "published": "2026-11-29T08:18:04",
+      "scraped_at": "2026-11-29T15:12:33.127974",
+      "guid": "https://www.jns.org/news/antisemitism/uk-69-of-jewish-academics-report-experiencing-antisemitism-at-work"
+    },
+    {
+      "title": "German Jewish leaders seek debate on Yiddish recognition",
+      "description": "Central Council's Abraham Lehrer cites the nation's \"unique historical responsibility\" at first European conference on the language's future in Weimar.",
+      "link": "https://www.jns.org/news/world/german-jewish-leaders-seek-debate-on-yiddish-recognition",
+      "source": "JNS",
+      "author": "Joshua Marks",
+      "published": "2026-11-29T07:17:30",
+      "scraped_at": "2026-11-29T15:12:33.128120",
+      "guid": "https://www.jns.org/news/world/german-jewish-leaders-seek-debate-on-yiddish-recognition"
+    },
+    {
+      "title": "A history of Jews in Nazi Vienna is a tragedy of impossible choices",
+      "description": "“The City Without Jews” draws on a survivor's diary to describe the destruction of a storied community. -- The post A history of Jews in Nazi Vienna is a tragedy of impossible choices appeared first on Jewish Telegraphic Agency .",
+      "link": "https://www.jta.org/2026/11/29/culture/a-history-of-jews-in-nazi-vienna-is-a-tragedy-of-impossible-choices",
+      "source": "JTA",
+      "author": "Andrew Silow-Carroll",
+      "published": "2026-11-29T11:45:00",
+      "scraped_at": "2026-11-29T15:12:24.118079",
+      "guid": "https://www.jta.org/?p=1913993"
+    },
+    {
+      "title": "What the ancient Greeks did with olive oil reveals a hidden meaning of Chanukah",
+      "description": "Its moral significance may be one of the famous winter holiday's lesser-known themes.",
+      "link": "https://www.jns.org/opinion/gavriel-cohn/what-the-ancient-greeks-did-with-olive-oil-reveals-a-hidden-meaning-of-chanukah",
+      "source": "JNS",
+      "author": "Gavriel Cohn",
+      "published": "2026-11-29T03:15:00",
+      "scraped_at": "2026-11-29T05:58:24.832804",
+      "guid": "https://www.jns.org/opinion/gavriel-cohn/what-the-ancient-greeks-did-with-olive-oil-reveals-a-hidden-meaning-of-chanukah"
+    },
+    {
+      "title": "‘Like a million hearts on fire’: Marking 79 years since the UN partition vote",
+      "description": "Personal letters, diaries and archival photographs capture ‘Kaf-Tet B’November,’ 1947, the night when the dream of Jewish statehood came within reach.",
+      "link": "https://www.jns.org/feature/like-a-million-hearts-on-fire-marking-79-years-since-the-un-partition-vote",
+      "source": "JNS",
+      "author": "Tania Shalom Michaelian",
+      "published": "2026-11-29T05:00:00",
+      "scraped_at": "2026-11-29T05:58:24.832778",
+      "guid": "https://www.jns.org/feature/like-a-million-hearts-on-fire-marking-79-years-since-the-un-partition-vote"
+    },
+    {
+      "title": "A threat to the nation or a cure for overpopulation? The pill's surprising history in Israel",
+      "description": "From opposition rooted in 'national' concerns to a 'dangerous days' alarm clock, the history of contraception in Israel reveals a society and state divided over birth control",
+      "link": "https://www.haaretz.com/israel-news/2026-11-29/ty-article-magazine/.premium/a-cure-for-overpopulation-the-surprising-history-of-the-pill-in-israel/000001a2-2664-dde4-ada2-26fc1d690000",
+      "source": "Haaretz",
+      "author": "Ofer Aderet",
+      "published": "2026-11-29T14:01:55",
+      "scraped_at": "2026-11-29T15:12:40.323494",
+      "guid": "https://www.haaretz.com/israel-news/2026-11-29/ty-article-magazine/.premium/a-cure-for-overpopulation-the-surprising-history-of-the-pill-in-israel/000001a2-2664-dde4-ada2-26fc1d690000"
+    },
+    {
+      "title": "Israel says Iran is developing chemical weapons. How real is the threat?",
+      "description": "Israel's defense minister says Iran recently began developing chemical weapons, but reports suggest the program is decades old and poses little threat. A security source warns the claims could further erode U.S. trust in Israel",
+      "link": "https://www.haaretz.com/haaretz-explains/2026-11-29/ty-article-magazine/.premium/israel-says-iran-is-developing-chemical-weapons-how-real-is-the-threat/000001a2-2674-d1b9-a9a6-a77c02a80000",
+      "source": "Haaretz",
+      "author": "Oded Yaron",
+      "published": "2026-11-29T13:09:16",
+      "scraped_at": "2026-11-29T15:12:40.323541",
+      "guid": "https://www.haaretz.com/haaretz-explains/2026-11-29/ty-article-magazine/.premium/israel-says-iran-is-developing-chemical-weapons-how-real-is-the-threat/000001a2-2674-d1b9-a9a6-a77c02a80000"
+    },
+    {
+      "title": "Backed by UJA-Fed. of New York, Sadad Center aims to prepare Arab Israeli communities for disasters",
+      "description": "What Arab Israelis want in this post-Oct. 7, war-torn period — perhaps more than equality in employment, housing, public transit and education — is shelter from the storm. Not metaphorical shelter. Literal shelter, as in bomb shelters and fortified rooms. Those other core concerns are for normal times, Hassan Tawafra, who worked for the Israeli... Read More The post Backed by UJA-Fed. of New York, Sadad Center aims to prepare Arab Israeli communities for disasters appeared first on eJewishPhilanthropy .",
+      "link": "https://ejewishphilanthropy.com/backed-by-uja-fed-of-new-york-sadad-center-aims-to-prepare-arab-israeli-communities-for-disasters/",
+      "source": "eJewish Philanthropy",
+      "author": "Jay Deitcher",
+      "published": "2026-11-30T09:30:41",
+      "scraped_at": "2026-11-30T14:57:23.990791",
+      "guid": "https://ejewishphilanthropy.com/?p=183229"
+    },
+    {
+      "title": "The first bible published in North America had one goal: Converting Native Americans",
+      "description": "In 1663, colonial printers in New England produced a translation of the Bible into Wampanoag, an Algonquian language spoken in southern New England. Also known as Wôpanâak or Massachusett, it was one of several Native American languages in the region. Printing the book would be an important story on its own. But it is even... The post The first bible published in North America had one goal: Converting Native Americans appeared first on The Forward .",
+      "link": "https://forward.com/opinion/865171/the-first-bible-colonies-wampanoag-convert-native-americans/",
+      "source": "The Forward",
+      "author": "Peter C. Mancall",
+      "published": "2026-11-28T12:00:53",
+      "scraped_at": "2026-11-28T17:59:09.949585",
+      "guid": "https://forward.com/?p=865171"
+    },
+    {
+      "title": "Fallen angels, giants and forbidden knowledge: The untamed world of Judaism's noncanonical texts",
+      "description": "'It will blow your mind': Biblical scholar Shachar Inbar explores a rich literary tradition the rabbinic sages pushed to the margins, and what Judaism lost in the process",
+      "link": "https://www.haaretz.com/jewish/2026-11-28/ty-article-magazine/.highlight/fallen-angels-forbidden-secrets-the-untamed-world-of-jewish-noncanonical-texts/000001a2-0325-d9ff-a7b6-93af4e530000",
+      "source": "Haaretz",
+      "author": "Ayelett Shani",
+      "published": "2026-11-28T06:38:27",
+      "scraped_at": "2026-11-28T09:52:43.946423",
+      "guid": "https://www.haaretz.com/jewish/2026-11-28/ty-article-magazine/.highlight/fallen-angels-forbidden-secrets-the-untamed-world-of-jewish-noncanonical-texts/000001a2-0325-d9ff-a7b6-93af4e530000"
+    },
+    {
+      "title": "New Report Sounds Alarm on Antisemitism in Canadian Universities",
+      "description": "A new Canadian government-commissioned study is raising fresh concerns about the normalization of antisemitism on university campuses, with Jewish organizations...",
+      "link": "https://www.algemeiner.com/2026/11/27/new-report-sounds-alarm-antisemitism-canadian-universities/",
       "source": "Algemeiner",
       "author": "Corey Walker",
-      "published": "2026-11-20T21:50:43",
-      "scraped_at": "2026-11-20T23:44:20.177664",
-      "guid": "https://www.algemeiner.com/?p=783110"
+      "published": "2026-11-27T21:22:15",
+      "scraped_at": "2026-11-28T01:11:56.257347",
+      "guid": "https://www.algemeiner.com/?p=783452"
     },
     {
-      "title": "After $250M gift to Hebrew U., investor John Paulson says U.S. Jews must ‘step up, support Israel’",
-      "description": "Last month, news outlets across Israel and the Jewish world received a tantalizing hint: A historic, nine-figure gift was about to be given to Hebrew University of Jerusalem, a nine-figure gift from one of the Jewish world’s largest donors. A few days later, on Oct. 17, the news was out: Investor John Paulson was pledging... Read More The post After $250M gift to Hebrew U., investor John Paulson says U.S. Jews must &#8216;step up, support Israel&#8217; appeared first on eJewishPhilanthropy .",
-      "link": "https://ejewishphilanthropy.com/after-250m-gift-to-hebrew-u-investor-john-paulson-says-u-s-jews-must-step-up-support-israel/",
-      "source": "eJewish Philanthropy",
-      "author": "Justin Hayet",
-      "published": "2026-11-20T10:53:00",
-      "scraped_at": "2026-11-20T17:35:06.466671",
-      "guid": "https://ejewishphilanthropy.com/?p=183025"
-    },
-    {
-      "title": "Seeing communal change in unexpected places",
-      "description": "Plus ça change, plus c’est la même chose. The more things change, the more they stay the same. As someone who has worked in Jewish education for a long time, as a teacher and a researcher, it hurts to admit how often this aphorism seems to apply to the challenges we face. How can we... Read More The post Seeing communal change in unexpected places appeared first on eJewishPhilanthropy .",
-      "link": "https://ejewishphilanthropy.com/seeing-communal-change-in-unexpected-places/",
-      "source": "eJewish Philanthropy",
-      "author": "Alex Pomson",
-      "published": "2026-11-20T13:40:09",
-      "scraped_at": "2026-11-20T17:35:06.466596",
-      "guid": "https://ejewishphilanthropy.com/?p=183049"
-    },
-    {
-      "title": "Nonprofits are embracing AI. Are their funders ready?",
-      "description": "In eight months, a WhatsApp chatbot called Raboti found $31 million in government benefits that Israeli reservists and their families are entitled to, and which most of them hadnt claimed. Persuading institutional funders to support the chatbot took two years. Raboti, built by the Israeli nonprofit PollyLabs, asks a few basic questions, works out what... Read More The post Nonprofits are embracing AI. Are their funders ready? appeared first on eJewishPhilanthropy .",
-      "link": "https://ejewishphilanthropy.com/nonprofits-are-embracing-ai-are-their-funders-ready/",
-      "source": "eJewish Philanthropy",
-      "author": "Rachel Gutman",
-      "published": "2026-11-20T10:21:00",
-      "scraped_at": "2026-11-20T17:35:06.466704",
-      "guid": "https://ejewishphilanthropy.com/?p=183036"
-    },
-    {
-      "title": "How Jewish nonprofits are directing charitable dollars to Qatar’s coffers",
-      "description": "Few settings for a charity gala are more quintessentially New York than the Plaza Hotel. Under glittering chandeliers, philanthropists and civic leaders in tuxedos and gowns sip champagne, dine lavishly and raise millions of dollars for their chosen causes, all inside a landmark synonymous with old-world Manhattan elegance. Some of its grandest evenings belong to... Read More The post How Jewish nonprofits are directing charitable dollars to Qatar&#8217;s coffers appeared first on eJewishPhilanthropy .",
-      "link": "https://ejewishphilanthropy.com/how-jewish-nonprofits-are-directing-charitable-dollars-to-qatars-coffers/",
-      "source": "eJewish Philanthropy",
-      "author": "Haley Cohen",
-      "published": "2026-11-20T12:45:59",
-      "scraped_at": "2026-11-20T17:35:06.466631",
-      "guid": "https://ejewishphilanthropy.com/?p=183043"
+      "title": "The results are astonishing: A simple method can completely cure chronic pain",
+      "description": "Increasing numbers of researchers have discovered that most chronic pain stems from brain signals – not from actual, physical damage to the body. New methods of treatment based on that understanding have had dramatic results",
+      "link": "https://www.haaretz.com/science-and-health/2026-11-28/ty-article-magazine/a-surprisingly-simple-method-can-completely-cure-chronic-pain/000001a2-2078-d809-adef-6bfc35f40000",
+      "source": "Haaretz",
+      "author": "Dani Bar On",
+      "published": "2026-11-28T09:07:00",
+      "scraped_at": "2026-11-28T09:52:43.946343",
+      "guid": "https://www.haaretz.com/science-and-health/2026-11-28/ty-article-magazine/a-surprisingly-simple-method-can-completely-cure-chronic-pain/000001a2-2078-d809-adef-6bfc35f40000"
     }
   ]
 }

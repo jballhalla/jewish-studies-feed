@@ -1,626 +1,1641 @@
 {
-  "update": "2026-12-25T14:33:07.978600",
-  "articles_count": 29,
-  "filtered_date": "2026-12-25",
-  "week_start": "2026-12-18",
+  "update": "2027-01-01T15:39:01.693529",
+  "articles_count": 80,
+  "filtered_date": "2027-01-01",
+  "week_start": "2026-12-25",
   "has_articles": true,
   "sources": {
-    "Algemeiner": {
-      "count": 1,
-      "articles": [
-        {
-          "title": "Jewish Identity Crisis Poses Greater Threat to Diaspora Jewry Than Antisemitism, Israeli Researchers Warn",
-          "description": "The growing tendency to define Jewish identity through the struggle against antisemitism risks undermining the long-term vitality of Diaspora Jewish...",
-          "link": "https://www.algemeiner.com/2026/12/24/jewish-identity-crisis-poses-greater-threat-diaspora-jewry-antisemitism-israeli-researchers-warn/",
-          "source": "Algemeiner",
-          "author": "Ailin Vilches Arguello",
-          "published": "2026-12-24T21:42:09",
-          "scraped_at": "2026-12-24T21:51:29.679661",
-          "guid": "https://www.algemeiner.com/?p=784741"
-        }
-      ]
-    },
-    "The Forward": {
-      "count": 5,
-      "articles": [
-        {
-          "title": "How to get American Jews to support a one-state solution in two questions",
-          "description": "A new University of Maryland poll of American Jews produced two numbers that raced across social media: a quarter of Jews aged 18 to 34 call themselves anti-Zionist, and nearly two-thirds would choose a single state with full equality for Israelis and Palestinians if two states were off the table. But a closer look at... The post How to get American Jews to support a one-state solution in two questions appeared first on The Forward .",
-          "link": "https://forward.com/opinion/870201/zionist-poll-israel-palestinians-gaza/",
-          "source": "The Forward",
-          "author": "Barak Sella",
-          "published": "2026-12-23T19:49:48",
-          "scraped_at": "2026-12-23T20:28:27.285991",
-          "guid": "https://forward.com/?p=870201"
-        },
-        {
-          "title": "Jewish scholar Dov Waxman wants to have a different conversation about antisemitism",
-          "description": "(JTA) — Dov Waxman began thinking about a new book after the 2017 white supremacist rally in Charlottesville, Virginia, and the massacre at the Tree of Life synagogue in Pittsburgh in 2018. He was concerned about the normalization of antisemitism on the right and the rise of white nationalism. But after the Hamas attack on... The post Jewish scholar Dov Waxman wants to have a different conversation about antisemitism appeared first on The Forward .",
-          "link": "https://forward.com/fast-forward/869619/jewish-scholar-dov-waxman-wants-to-have-a-different-conversation-about-antisemitism/",
-          "source": "The Forward",
-          "author": "Andrew Silow-Carroll",
-          "published": "2026-12-20T12:23:45",
-          "scraped_at": "2026-12-20T16:56:19.124483",
-          "guid": "https://forward.com/?p=869619"
-        },
-        {
-          "title": "Reform Judaism is moving the goalposts on Israel, but is that enough?",
-          "description": "(JTA) — PHILADELPHIA – Staring down an existential question in the Reform movement, Rabbi Lindsey Danziger invoked a famous Talmudic rivalry. Rabbi Yochanan and Resh Lakish were scholars whose spirited disagreement brought them to a deeper understanding of the Torah, Danziger said, addressing the plenary at the Union for Reform Judaism’s 2026 Biennial conference. Danziger,... The post Reform Judaism is moving the goalposts on Israel, but is that enough? appeared first on The Forward .",
-          "link": "https://forward.com/fast-forward/869580/reform-judaism-is-moving-the-goalposts-on-israel-but-is-that-enough/",
-          "source": "The Forward",
-          "author": "Micah Arenstein",
-          "published": "2026-12-18T21:57:07",
-          "scraped_at": "2026-12-18T22:39:10.167982",
-          "guid": "https://forward.com/?p=869580"
-        },
-        {
-          "title": "The success of ‘NAZA’ reveals Israel’s failure in courting the American public",
-          "description": "Just two years after they released their Oscar-winning documentary No Other Land, Israeli filmmakers Yuval Abraham and Rachel Szor produced NAZA, which investigates the high civilian death toll in Gaza through testimony from IDF soldiers. In October, NAZA was picked up by Neon, a film distributor whose roster includes Anora, Parasite, and this year&#8217;s Palme... The post The success of &#8216;NAZA&#8217; reveals Israel’s failure in courting the American public appeared first on The Forward .",
-          "link": "https://forward.com/culture/869355/naza-abraham-szor-success-no-other-land-distributor-israel-america/",
-          "source": "The Forward",
-          "author": "Olivia Haynie",
-          "published": "2026-12-18T15:28:08",
-          "scraped_at": "2026-12-18T18:40:14.547509",
-          "guid": "https://forward.com/?p=869355"
-        },
-        {
-          "title": "Australian Jews remain under threat a year after Bondi, Royal Commission finds",
-          "description": "(JTA) — MELBOURNE — Australian Jews face rising antisemitism and remain under threat, according to a government-commissioned report released Friday, one year after a terror attack at a Hanukkah event on Bondi Beach claimed 16 lives. The report by Australia’s Royal Commission on Antisemitism and Social Cohesion is a three-volume tome that spans more than... The post Australian Jews remain under threat a year after Bondi, Royal Commission finds appeared first on The Forward .",
-          "link": "https://forward.com/fast-forward/869397/australian-jews-remain-under-threat-a-year-after-bondi-royal-commission-finds/",
-          "source": "The Forward",
-          "author": "Nomi Kaltmann",
-          "published": "2026-12-18T21:52:47",
-          "scraped_at": "2026-12-18T22:39:10.168019",
-          "guid": "https://forward.com/?p=869397"
-        }
-      ]
-    },
-    "J. Weekly": {
-      "count": 5,
-      "articles": [
-        {
-          "title": "The new survey of Bay Area Jews has a Chabad-sized hole in it",
-          "description": "Jewish Federation Bay Area recently conducted a survey to better understand how our community engages with Jewish life today. In all 58 pages devoted to understanding Jewish life in the Bay Area, the word “Chabad” isn’t mentioned even once. Here’s why that disturbed me. When my family arrived in America from the former Soviet Union [&#8230;]",
-          "link": "https://jweekly.com/2026/12/23/the-new-survey-of-bay-area-jews-has-a-chabad-sized-hole-in-it/",
-          "source": "J. Weekly",
-          "author": "Julia Povlak",
-          "published": "2026-12-23T18:30:00",
-          "scraped_at": "2026-12-23T20:28:19.745702",
-          "guid": "https://jweekly.com/?p=315143"
-        },
-        {
-          "title": "OPINION | Why rabbis need to start talking about AI",
-          "description": "This story was originally published in the Forward. Click here to get the Forward&#8217;s free email newsletters delivered to your inbox. Warnings about artificial intelligence are everywhere: warnings from AI company executives, dire predictions from computer scientists, and, most recently, an impromptu plea from Timothee Chalamet at the end of last week’s &#8220;Saturday Night Live.&#8221; [&#8230;]",
-          "link": "https://jweekly.com/2026/12/22/why-rabbis-need-to-start-talking-about-ai/",
-          "source": "J. Weekly",
-          "author": "Rabbi Jay Michaelson",
-          "published": "2026-12-22T17:53:32",
-          "scraped_at": "2026-12-22T20:14:12.942608",
-          "guid": "https://jweekly.com/?p=315083"
-        },
-        {
-          "title": "This Jewish scholar wants to have a different conversation about antisemitism",
-          "description": "(JTA) — Dov Waxman began thinking about a new book after the 2017 white supremacist rally in Charlottesville, Virginia, and the massacre at the Tree of Life synagogue in Pittsburgh in 2018. He was concerned about the normalization of antisemitism on the right and the rise of white nationalism. But after the Hamas attack on [&#8230;]",
-          "link": "https://jweekly.com/2026/12/22/jewish-scholar-dov-waxman-wants-to-have-a-different-conversation-about-antisemitism/",
-          "source": "J. Weekly",
-          "author": "Andrew Silow-Carroll",
-          "published": "2026-12-22T17:58:53",
-          "scraped_at": "2026-12-22T20:14:12.942556",
-          "guid": "https://jweekly.com/?p=315087"
-        },
-        {
-          "title": "Zionist, anti-Zionist or 'unsure'? New poll finds young U.S. Jews evenly split",
-          "description": "Jewish American adults under 35 are about as likely to identify as anti-Zionist as they are to identify as Zionists, according to a survey released on Wednesday. The University of Maryland&#8217;s Critical Issues Poll found that American Jews ages 18–34 were almost evenly divided into four groups: 23% who identified as Zionist, 27% as non-Zionist, [&#8230;]",
-          "link": "https://jweekly.com/2026/12/18/zionist-anti-zionist-non-zionist-or-unsure-new-poll-finds-young-u-s-jews-evenly-split/",
-          "source": "J. Weekly",
-          "author": "Philissa Cramer",
-          "published": "2026-12-18T17:52:51",
-          "scraped_at": "2026-12-18T18:40:07.100385",
-          "guid": "https://jweekly.com/?p=314993"
-        },
-        {
-          "title": "New books on female artists, parenting, graphic design",
-          "description": "Books coverage is supported by a generous grant from The Milton and Sophie Meyer Fund. This is J.’s semi-regular column featuring new releases across genres by Jewish authors in Northern California. Writers have been busy creating new works about forgotten female artists, parenting, graphic design and more. You can find these books online or at [&#8230;]",
-          "link": "https://jweekly.com/2026/12/18/new-books-on-forgotten-jewish-women-artists-parenting-graphic-design/",
-          "source": "J. Weekly",
-          "author": "Rahel Knight",
-          "published": "2026-12-18T18:19:47",
-          "scraped_at": "2026-12-18T18:40:07.100333",
-          "guid": "https://jweekly.com/?p=314995"
-        }
-      ]
-    },
     "JNS": {
-      "count": 5,
+      "count": 26,
       "articles": [
         {
-          "title": "74% of Israelis prefer to remain in Israel, poll finds",
-          "description": "Nearly three-quarters of Israelis would prefer to remain in Israel even if given the opportunity to live and work in a Western country, according to the Israel Democracy Institute’s 2026 Israeli Democracy Index, released on Wednesday. The figure rose to 74% after the Knesset elections, up from 69% in a survey conducted beforehand. In the earlier survey, about 70% of respondents said Israel was a good place to live. Average public trust in state institutions was 35.5%, roughly the same as last year and below the multiyear average of 44.1%. Tensions between the right and left remained the most frequently cited societal divide (48%), while tensions between religious and secular Israelis (24%) surpassed those between Jews and Arabs (21%) for the first time since the index began asking the question in 2012.",
-          "link": "https://www.jns.org/news/israel-news/74-of-israelis-prefer-to-remain-in-israel-poll-finds",
+          "title": "World Jewish population approaches 16 million, study finds",
+          "description": "Approximately 24.8 million people are eligible to immigrate to Israel under the Law of Return.",
+          "link": "https://www.jns.org/news/world/world-jewish-population-approaches-16-million-study-finds",
           "source": "JNS",
           "author": "JNS Staff",
-          "published": "2026-12-23T11:28:33",
-          "scraped_at": "2026-12-23T14:46:01.092116",
-          "guid": "https://www.jns.org/news/israel-news/74-of-israelis-prefer-to-remain-in-israel-poll-finds"
+          "published": "2027-01-01T07:41:13",
+          "scraped_at": "2027-01-01T09:23:01.983659",
+          "guid": "https://www.jns.org/news/world/world-jewish-population-approaches-16-million-study-finds"
         },
         {
-          "title": "Jewish Americans see rising anti-Jewish prejudice, split on whether anti-Zionism is antisemitic, poll finds",
-          "description": "The University of Maryland survey also found that respondents viewed Michigan senator-elect Dr. Abdul El-Sayed, New York City Mayor Zohran Mamdani and Sen. Chris Van Hollen more favorably than Senate Minority Leader Chuck Schumer.",
-          "link": "https://www.jns.org/news/u-s-news/jewish-americans-see-rising-anti-jewish-prejudice-split-on-whether-anti-zionism-is-antisemitic-poll-finds",
+          "title": "‘A seed not uprooted’: Palermo to see first synagogue in more than five centuries",
+          "description": "The expulsion of 1492-1493 was intended to bring Jewish life in Sicily to an end. The return of a house of worship reveals the limits of that ambition.",
+          "link": "https://www.jns.org/feature/a-seed-not-uprooted-palermo-to-see-first-synagogue-in-more-than-five-centuries",
           "source": "JNS",
-          "author": "Debra Flax",
-          "published": "2026-12-22T19:37:00",
-          "scraped_at": "2026-12-22T20:14:26.270123",
-          "guid": "https://www.jns.org/news/u-s-news/jewish-americans-see-rising-anti-jewish-prejudice-split-on-whether-anti-zionism-is-antisemitic-poll-finds"
+          "author": "Angelo Leone",
+          "published": "2026-12-31T15:15:00",
+          "scraped_at": "2026-12-31T19:35:25.446659",
+          "guid": "https://www.jns.org/feature/a-seed-not-uprooted-palermo-to-see-first-synagogue-in-more-than-five-centuries"
         },
         {
-          "title": "Israel signs $778 million deal to secure advanced AI computing capacity",
-          "description": "Israel has signed a six-year agreement worth about 2.59 billion shekels ($778 million) with AI infrastructure company Nebius to provide advanced computing services to academia, industry and the public sector, the Israeli Prime Minister’s Office and Finance Ministry announced on Tuesday. The agreement will provide access to advanced Nvidia graphics processing units (GPUs), with availability expected to begin in November 2027. The infrastructure will operate abroad, with an interim facility in Israel if necessary. The agreement is part of Israel’s national artificial intelligence program, which aims to provide access to 100,000 advanced AI accelerators. Brig. Gen. (res.) Erez Askal, head of the country's National AI Directorate, described the initiative as “a critical milestone in ensuring Israel’s technological sovereignty and ability to act independently.” הודעה משותפת למטה הלאומי לבינה מלאכותית במשרד ראש הממשלה ולאגף החשבת הכללית במשרד האוצר: ישראל מבטיחה גישה לכוח מחשוב מתקדם לבינה מלאכותית עבור האקדמיה, המגזר הציבורי והתעשייה. המטה הלאומי לבינה מלאכותית ואגף החשבת הכללית במשרד האוצר חתמו על הסכם רב-שנתי עם חב' Nebius לאספקת… &mdash; ראש ממשלת ישראל (@IsraeliPM_heb) December 22, 2026",
-          "link": "https://www.jns.org/news/israel-news/israel-signs-778-million-deal-to-secure-advanced-ai-compute",
+          "title": "Cracking the Hebrew code: A language competition goes global",
+          "description": "From Egypt to Japan, students are discovering the intricacies of the Hebrew language as Tel Aviv University expands its annual Hebrew Language Olympiad.",
+          "link": "https://www.jns.org/feature/cracking-the-hebrew-code-a-language-competition-goes-global",
+          "source": "JNS",
+          "author": "Tania Shalom Michaelian",
+          "published": "2026-12-31T07:00:38",
+          "scraped_at": "2026-12-31T11:58:23.115457",
+          "guid": "https://www.jns.org/feature/cracking-the-hebrew-code-a-language-competition-goes-global"
+        },
+        {
+          "title": "Jerusalem seals hint at Hasmonean role in pottery trade",
+          "description": "Israel Antiquities Authority researchers said stamped jar handles unearthed beside the capital suggested state involvement 2,160 years ago.",
+          "link": "https://www.jns.org/news/israel-news/jerusalem-seals-hint-at-hasmonean-role-in-pottery-trade",
+          "source": "JNS",
+          "author": "Joshua Marks",
+          "published": "2026-12-31T10:38:30",
+          "scraped_at": "2026-12-31T11:58:23.115135",
+          "guid": "https://www.jns.org/news/israel-news/jerusalem-seals-hint-at-hasmonean-role-in-pottery-trade"
+        },
+        {
+          "title": "The expanding Palestinian campaign to dismantle Christian support for Israel",
+          "description": "A coordinated Palestinian effort to influence Western churches is gaining institutional traction, with potentially far-reaching consequences for Israel.",
+          "link": "https://www.jns.org/analysis/the-expanding-palestinian-campaign-to-dismantle-christian-support-for-israel",
+          "source": "JNS",
+          "author": "Alexandra Cohen",
+          "published": "2026-12-30T07:41:20",
+          "scraped_at": "2026-12-30T09:01:30.009250",
+          "guid": "https://www.jns.org/analysis/the-expanding-palestinian-campaign-to-dismantle-christian-support-for-israel"
+        },
+        {
+          "title": "JCFA poll: 72% of Israelis back keeping IDF security zones",
+          "description": "Seventy-two percent of Israelis support keeping buffer zones in Gaza, Lebanon and Syria under Israel Defense Forces control even after hostilities end, according to a survey by the Jerusalem Center for Security and Foreign Affairs (JCFA). Support for maintaining the security zones reached 84% among Jewish Israelis in the survey, which was published on Sunday. Asked about the most important condition for ending the fighting, 57% of respondents cited dismantling terrorist organizations' military capabilities, while just 7% said hostilities should end as soon as possible without conditions. Seventy-two percent expressed little or no confidence in the ability of international forces to keep terror groups from reestablishing themselves near Israel's borders without a permanent IDF presence. JCFA president Dan Diker said that after the Hamas-led Oct. 7, 2023, massacre, \"the Israeli public understands the potential cost of relinquishing security control and relying on external guarantees.\" The survey also found that 59% of Israelis oppose transferring to the Palestinian Authority parts of Area B in Judea and Samaria where no Israeli civilians live, compared with 23% in favor. The poll was conducted on Dec. 23-24 among a representative sample of 701 Jewish and Arab adults, with a maximum sampling error of 3.7 percentage points.",
+          "link": "https://www.jns.org/news/israel-news/jcfa-poll-72-of-israelis-back-keeping-idf-security-zones",
           "source": "JNS",
           "author": "JNS Staff",
-          "published": "2026-12-22T11:27:16",
-          "scraped_at": "2026-12-22T13:36:29.760935",
-          "guid": "https://www.jns.org/news/israel-news/israel-signs-778-million-deal-to-secure-advanced-ai-compute"
+          "published": "2026-12-30T08:05:02",
+          "scraped_at": "2026-12-30T09:01:30.009209",
+          "guid": "https://www.jns.org/news/israel-news/jcfa-poll-72-of-israelis-back-keeping-idf-security-zones"
         },
         {
-          "title": "Nearly half of US Jews live in states projected to lose congressional seats",
-          "description": "New York and California, home to the country’s two largest Jewish populations, could lose as many as six combined seats after the 2030 census.",
-          "link": "https://www.jns.org/news/u-s-news/nearly-half-of-us-jews-live-in-states-projected-to-lose-congressional-seats",
+          "title": "The forgotten 1066 Muslim pogrom",
+          "description": "The slaughter of the Jews of Granada, Spain, has been erased from public memory.",
+          "link": "https://www.jns.org/opinion/andrew-g-bostom/the-forgotten-1066-muslim-pogrom",
+          "source": "JNS",
+          "author": "Andrew G. Bostom",
+          "published": "2026-12-30T21:45:00",
+          "scraped_at": "2026-12-30T22:41:20.558030",
+          "guid": "https://www.jns.org/opinion/andrew-g-bostom/the-forgotten-1066-muslim-pogrom"
+        },
+        {
+          "title": "'The spirit of our people is in the language'",
+          "description": "As Israel marks Hebrew Language Day, historical documents reveal the ingenuity, arguments and determination behind the transformation of an ancient language into that of a modern Jewish state.",
+          "link": "https://www.jns.org/feature/the-spirit-of-our-people-is-in-the-language",
+          "source": "JNS",
+          "author": "Tania Shalom Michaelian",
+          "published": "2026-12-30T11:50:58",
+          "scraped_at": "2026-12-30T16:52:04.865946",
+          "guid": "https://www.jns.org/feature/the-spirit-of-our-people-is-in-the-language"
+        },
+        {
+          "title": "Israel records 21,127 new immigrants in 2026, down 5%",
+          "description": "A total of 21,127 immigrants arrived in Israel from more than 100 countries in 2026, down 5% from 22,262 last year, according to figures released on Tuesday by the Aliyah and Integration Ministry and the Jewish Agency. Russia led with 5,636 arrivals, followed by France (4,654), the United States and Canada (about 4,150 combined), and Britain (1,159). Immigration from France rose 41%, while arrivals from Britain increased 32%. “In light of rising antisemitism around the world, the State of Israel must prepare to absorb significant waves of aliyah from every corner of the globe,” said Aliyah, Integration and Diaspora Affairs Minister Alex Kushnir.",
+          "link": "https://www.jns.org/news/israel-news/israel-records-21-127-new-immigrants-in-2026-down-5",
+          "source": "JNS",
+          "author": "JNS Staff",
+          "published": "2026-12-29T12:01:32",
+          "scraped_at": "2026-12-29T19:48:18.395267",
+          "guid": "https://www.jns.org/news/israel-news/israel-records-21-127-new-immigrants-in-2026-down-5"
+        },
+        {
+          "title": "Two-thirds of software engineering students in Israeli government training programs are Haredi",
+          "description": "About two-thirds of students in Israeli government-supervised software engineering programs are Haredi, according to an annual employment report published this week by the Kemach Foundation, which promotes Haredi employment. Haredim made up 4,439 of the 6,645 students enrolled in software engineering programs overseen by Israel's Governmental Institute of Technological Education and Training (MAHAT) during the 2025-26 academic year, the report found. Across all MAHAT programs, 11,306 Haredi men and women represented 27.6% of total enrollment, with Haredi women accounting for 47% of all female students. Among the six demographic groups examined, Haredi women had the highest proportion of students qualifying for a professional diploma (83.1%) and of surveyed graduates working in their field of study (72%). The employment rate among Haredi women aged 25 to 66 rose from 51% in 2003 to 81% in 2025, just below the 83% rate among non-Haredi Jewish women.",
+          "link": "https://www.jns.org/news/israel-news/two-thirds-of-software-engineering-students-in-israeli-government-training-programs-are-haredi",
+          "source": "JNS",
+          "author": "JNS Staff",
+          "published": "2026-12-29T08:30:42",
+          "scraped_at": "2026-12-29T12:02:59.190180",
+          "guid": "https://www.jns.org/news/israel-news/two-thirds-of-software-engineering-students-in-israeli-government-training-programs-are-haredi"
+        },
+        {
+          "title": "Israeli classrooms significantly more crowded than OECD average",
+          "description": "Israeli elementary school classes average 27 students, compared with 21 across countries in the Organization for Economic Cooperation and Development (OECD), according to a Knesset Research and Information Center report cited by Ynet on Tuesday. Israeli middle school classes average 30 students, compared with 23 in OECD countries. The averages for European Union countries surveyed are 19 in elementary schools and 21 in middle schools. Some 55% of Israeli middle school students study in classes of more than 30 students, the report found. Classes in secular state middle schools are the most crowded, averaging 31.9 students. The figures remain well above the target set by the Shapira Committee, established in 2023 to examine Israel’s special education system, which recommended reducing regular classes to an average of 19 students.",
+          "link": "https://www.jns.org/news/israel-news/israeli-classrooms-significantly-more-crowded-than-oecd-average",
+          "source": "JNS",
+          "author": "JNS Staff",
+          "published": "2026-12-29T08:33:13",
+          "scraped_at": "2026-12-29T12:02:59.190118",
+          "guid": "https://www.jns.org/news/israel-news/israeli-classrooms-significantly-more-crowded-than-oecd-average"
+        },
+        {
+          "title": "The PA’s false claim of a million years of Palestinian history",
+          "description": "“Judeacation” takes viewers to the heart of Judea and Samaria, where history, faith and modern Israel meet. Hosted by JNS Middle East correspondent Josh Hasten, the series dispels myths and misconceptions about life in the region the world calls the “West Bank,” but which Jews know as the cradle of their civilization. Through on-the-ground reporting and candid conversations with residents, leaders and pioneers, “Judeacation” reveals the truth about the people who live and build in the heart of the Jewish homeland—a place where ancient history and contemporary Zionism intertwine. Each episode offers a look at the realities of Israel’s heartland, countering media bias with firsthand stories of courage, community and connection to the land. Hasten explores topics ranging from security and sovereignty to faith, culture and innovation, spotlighting those shaping Israel’s future from its biblical core. As Hasten often reminds viewers, Jews are called Jews because they come from Judea. And “Judeacation” is where that story continues to unfold. See more at: @JNS_TV and subscribe to our YouTube channel.",
+          "link": "https://www.jns.org/jns-tv/judeacation/the-pas-false-claim-of-a-million-years-of-palestinian-history",
+          "source": "JNS",
+          "author": "Josh Hasten",
+          "published": "2026-12-29T13:29:21",
+          "scraped_at": "2026-12-29T19:48:18.395035",
+          "guid": "https://www.jns.org/jns-tv/judeacation/the-pas-false-claim-of-a-million-years-of-palestinian-history"
+        },
+        {
+          "title": "Who played in the Palestine orchestra?",
+          "description": "Those interested in finding out can buy tickets to one of its concerts. Today, it goes by the name of the Israel Philharmonic Orchestra.",
+          "link": "https://www.jns.org/opinion/max-blankfeld/who-played-in-the-palestine-orchestra",
+          "source": "JNS",
+          "author": "Max Blankfeld",
+          "published": "2026-12-29T07:00:00",
+          "scraped_at": "2026-12-29T12:02:59.190419",
+          "guid": "https://www.jns.org/opinion/max-blankfeld/who-played-in-the-palestine-orchestra"
+        },
+        {
+          "title": "My son is college-bound. I’d like to know who’s funding his university",
+          "description": "Parents still can’t tell which foreign governments and donors are giving huge sums to American schools.",
+          "link": "https://www.jns.org/opinion/karen-barall/my-son-is-college-bound-id-like-to-know-whos-funding-his-university",
+          "source": "JNS",
+          "author": "Karen Paikin Barall",
+          "published": "2026-12-29T16:00:00",
+          "scraped_at": "2026-12-29T19:48:18.394910",
+          "guid": "https://www.jns.org/opinion/karen-barall/my-son-is-college-bound-id-like-to-know-whos-funding-his-university"
+        },
+        {
+          "title": "Australian Holocaust education initiative expands abroad to combat antisemitism",
+          "description": "A Kindertransport survivor's story brings Holocaust history to primary school students as an Australian royal commission calls for early anti-discrimination education.",
+          "link": "https://www.jns.org/wire/we-are-here-foundation-limited/australian-holocaust-education-initiative-expands-abroad-to-combat-antisemitism-and-other-prejudice",
+          "source": "JNS",
+          "author": null,
+          "published": "2026-12-29T11:23:34",
+          "scraped_at": "2026-12-29T12:02:59.189427",
+          "guid": "https://www.jns.org/wire/we-are-here-foundation-limited/australian-holocaust-education-initiative-expands-abroad-to-combat-antisemitism-and-other-prejudice"
+        },
+        {
+          "title": "Ed Dept bars American Psychological Association commission from accrediting new programs amid Jew-hatred concerns",
+          "description": "Jewish psychologists who reported “rampant and systemic antisemitism were subjected to further harassment and retaliation, and the commission repeatedly failed to address our concerns,” stated Kenneth Marcus of the Brandeis Center.",
+          "link": "https://www.jns.org/news/u-s-news/ed-dept-bars-american-psychological-association-commission-from-accrediting-new-programs-amid-jew-hatred-concerns",
           "source": "JNS",
           "author": "Rikki Zagelbaum",
-          "published": "2026-12-21T16:49:01",
-          "scraped_at": "2026-12-21T23:28:52.776453",
-          "guid": "https://www.jns.org/news/u-s-news/nearly-half-of-us-jews-live-in-states-projected-to-lose-congressional-seats"
+          "published": "2026-12-28T19:15:46",
+          "scraped_at": "2026-12-28T20:38:49.712786",
+          "guid": "https://www.jns.org/news/u-s-news/ed-dept-bars-american-psychological-association-commission-from-accrediting-new-programs-amid-jew-hatred-concerns"
         },
         {
-          "title": "Report finds 64% of Jewish med students targets of Jew-hatred on campus, just 44% trust schools to respond correctly",
-          "description": "“The consequences could extend far beyond the classroom and directly into patient care,” Liora Rez of StopAntisemitism told JNS.",
-          "link": "https://www.jns.org/news/u-s-news/report-finds-64-of-jewish-med-students-targets-of-jew-hatred-on-campus-just-44-trust-schools-to-respond-correctly",
+          "title": "Jewish Foundation for the Righteous to distribute over $300k to 51 Righteous Gentiles",
+          "description": "The foundation has provided more than $46.5 million to an estimated 3,600 recipients in over 34 countries.",
+          "link": "https://www.jns.org/news/world/jewish-foundation-for-the-righteous-to-distribute-over-300k-to-51-righteous-gentiles",
           "source": "JNS",
-          "author": "Aaron Bandler",
-          "published": "2026-12-21T15:35:07",
-          "scraped_at": "2026-12-21T16:41:03.063666",
-          "guid": "https://www.jns.org/news/u-s-news/report-finds-64-of-jewish-med-students-targets-of-jew-hatred-on-campus-just-44-trust-schools-to-respond-correctly"
-        }
-      ]
-    },
-    "JTA": {
-      "count": 4,
-      "articles": [
-        {
-          "title": "Mamdani favored by nearly half of American Jews, says new poll",
-          "description": "Plus, Mamdani’s administration faces an anti-Palestinian discrimination case inherited from his predecessor. -- The post Mamdani favored by nearly half of American Jews, says new poll appeared first on Jewish Telegraphic Agency .",
-          "link": "https://www.jta.org/2026/12/23/ny/mamdani-favored-by-nearly-half-of-american-jews-says-new-poll",
-          "source": "JTA",
-          "author": "New York Jewish Week Staff",
-          "published": "2026-12-23T11:29:29",
-          "scraped_at": "2026-12-23T14:45:51.892474",
-          "guid": "https://www.jta.org/?p=1916178"
+          "author": "JNS Staff",
+          "published": "2026-12-28T19:26:45",
+          "scraped_at": "2026-12-28T20:38:49.712762",
+          "guid": "https://www.jns.org/news/world/jewish-foundation-for-the-righteous-to-distribute-over-300k-to-51-righteous-gentiles"
         },
         {
-          "title": "Jewish scholar Dov Waxman wants to have a different conversation about antisemitism",
-          "description": "A new book challenges a communal narrative that defines anti-Zionism as Jew-hatred. -- The post Jewish scholar Dov Waxman wants to have a different conversation about antisemitism appeared first on Jewish Telegraphic Agency .",
-          "link": "https://www.jta.org/2026/12/20/ideas/jewish-scholar-dov-waxman-wants-to-have-a-different-conversation-about-antisemitism",
-          "source": "JTA",
-          "author": "Andrew Silow-Carroll",
-          "published": "2026-12-20T11:45:00",
-          "scraped_at": "2026-12-20T16:56:16.619483",
-          "guid": "https://www.jta.org/?p=1915207"
+          "title": "Who will be tapped as the next chief rabbi of the United Kingdom?",
+          "description": "With British Jews facing unprecedented questions and fears about their future, whoever follows Chief Rabbi Ephraim Mirvis is likely to face a challenge few would envy.",
+          "link": "https://www.jns.org/opinion/marcus-dysch/who-will-be-tapped-as-the-next-chief-rabbi-of-the-united-kingdom",
+          "source": "JNS",
+          "author": "Marcus Dysch",
+          "published": "2026-12-28T21:00:00",
+          "scraped_at": "2026-12-29T03:30:03.138551",
+          "guid": "https://www.jns.org/opinion/marcus-dysch/who-will-be-tapped-as-the-next-chief-rabbi-of-the-united-kingdom"
         },
         {
-          "title": "Reform Judaism is grappling with wider viewpoints on Israel. Some members say it’s not enough.",
-          "description": "A conference that promised viewpoint diversity had dozens of sessions about Israel, but did not feature any non-Zionists. -- The post Reform Judaism is grappling with wider viewpoints on Israel. Some members say it’s not enough. appeared first on Jewish Telegraphic Agency .",
-          "link": "https://www.jta.org/2026/12/18/united-states/reform-judaism-is-grappling-with-wider-viewpoints-on-israel-some-members-say-its-not-enough",
-          "source": "JTA",
-          "author": "Micah Arenstein",
-          "published": "2026-12-18T20:35:09",
-          "scraped_at": "2026-12-18T22:39:07.544903",
-          "guid": "https://www.jta.org/?p=1915836"
+          "title": "IDF establishes fourth branch aimed at Robotics, AI",
+          "description": "The military aims to have one million drones, 10,000 robots and around 1,000 unmanned naval vessels within two years.",
+          "link": "https://www.jns.org/news/israel-news/idf-establishes-fourth-branch-aimed-at-robotics-ai",
+          "source": "JNS",
+          "author": "JNS Staff",
+          "published": "2026-12-28T18:08:03",
+          "scraped_at": "2026-12-28T20:38:49.712888",
+          "guid": "https://www.jns.org/news/israel-news/idf-establishes-fourth-branch-aimed-at-robotics-ai"
         },
         {
-          "title": "Royal commission finds Australian Jews remain under threat a year after Bondi",
-          "description": "The inquiry found no reasonable basis to conclude that additional counterterrorism resources would have enabled authorities to detect and prevent the attack. -- The post Royal commission finds Australian Jews remain under threat a year after Bondi appeared first on Jewish Telegraphic Agency .",
-          "link": "https://www.jta.org/2026/12/18/global/royal-commission-finds-australian-jews-remain-under-threat-a-year-after-bondi",
-          "source": "JTA",
-          "author": "Nomi Kaltmann",
-          "published": "2026-12-18T15:33:36",
-          "scraped_at": "2026-12-18T18:40:11.884160",
-          "guid": "https://www.jta.org/?p=1915861"
+          "title": "Why does the idea of separating the art from the artist apply only to antisemitism?",
+          "description": "The controversy over author J.K. Rowling’s views on transgender people underlines an egregious double standard.",
+          "link": "https://www.jns.org/opinion/stuart-n-brotman/why-does-the-idea-of-separating-the-art-from-the-artist-apply-only-to-antisemitism",
+          "source": "JNS",
+          "author": "Stuart N. Brotman",
+          "published": "2026-12-28T20:00:00",
+          "scraped_at": "2026-12-28T20:38:49.712680",
+          "guid": "https://www.jns.org/opinion/stuart-n-brotman/why-does-the-idea-of-separating-the-art-from-the-artist-apply-only-to-antisemitism"
+        },
+        {
+          "title": "Avigdor Liberman is wrong about the Jewish Diaspora",
+          "description": "Jerusalem should treat the defense of Jewish communities worldwide as a national objective.",
+          "link": "https://www.jns.org/opinion/daniel-rosen/avigdor-liberman-is-wrong-about-the-jewish-diaspora",
+          "source": "JNS",
+          "author": "Daniel Rosen",
+          "published": "2026-12-28T06:30:00",
+          "scraped_at": "2026-12-28T09:25:47.262217",
+          "guid": "https://www.jns.org/opinion/daniel-rosen/avigdor-liberman-is-wrong-about-the-jewish-diaspora"
+        },
+        {
+          "title": "The truth about the demonstrations",
+          "description": "The portrayal of Israelis protesting the Eisenkot government as a dangerous, almost fascist mob is the latest expression of a familiar campaign to demonize Israel and the Jewish people.",
+          "link": "https://www.jns.org/opinion/column/fiamma-nirenstein/the-truth-about-the-demonstrations",
+          "source": "JNS",
+          "author": "Fiamma Nirenstein",
+          "published": "2026-12-27T18:12:59",
+          "scraped_at": "2026-12-27T21:56:05.941187",
+          "guid": "https://www.jns.org/opinion/column/fiamma-nirenstein/the-truth-about-the-demonstrations"
+        },
+        {
+          "title": "Diaspora Jews could help revive Israel’s struggling housing market",
+          "description": "Rising antisemitism is prompting more Jews to consider aliyah, creating what industry leaders see as a major economic and Zionist opportunity.",
+          "link": "https://www.jns.org/feature/diaspora-jews-could-help-revive-israels-struggling-housing-market",
+          "source": "JNS",
+          "author": "Golan Tal",
+          "published": "2026-12-27T14:23:01",
+          "scraped_at": "2026-12-27T17:50:32.347413",
+          "guid": "https://www.jns.org/feature/diaspora-jews-could-help-revive-israels-struggling-housing-market"
+        },
+        {
+          "title": "Holocaust survivor, logotherapy pioneer David Guttmann dies at 94",
+          "description": "Prof. David Guttmann, a Holocaust survivor and internationally renowned expert in logotherapy, died on Saturday at the age of 94. A former head of the University of Haifa’s School of Social Work, he was a close friend and colleague of psychiatrist Viktor Frankl, who founded logotherapy, a form of psychotherapy centered on the search for meaning. Guttmann helped pioneer the approach in Israel. Born in Hungary in 1932, Guttmann survived the Holocaust in the Budapest ghetto. In 1947, he was a passenger on the Exodus , the ship of Jewish refugees that the British turned back. He immigrated to Israel the following year. He is survived by his partner, Michal Yahalom, and two children, Ziv and Nirit. His funeral will take place on Sunday at Haifa's Sde Yehoshua Cemetery.",
+          "link": "https://www.jns.org/news/israel-news/holocaust-survivor-logotherapy-pioneer-david-guttmann-dies-at-94",
+          "source": "JNS",
+          "author": "JNS Staff",
+          "published": "2026-12-27T09:37:04",
+          "scraped_at": "2026-12-27T11:37:41.812384",
+          "guid": "https://www.jns.org/news/israel-news/holocaust-survivor-logotherapy-pioneer-david-guttmann-dies-at-94"
+        },
+        {
+          "title": "IDSF survey: Reservists warn territorial withdrawals could erode trust in government",
+          "description": "A poll of 477 respondents, most of them active IDF reservists, found that 58% expect withdrawals from areas where they served to undermine their trust in Israel’s political leadership.",
+          "link": "https://www.jns.org/news/israel-news/idsf-survey-reservists-warn-territorial-withdrawals-could-erode-trust-in-government",
+          "source": "JNS",
+          "author": "Steve Linde",
+          "published": "2026-12-26T14:00:00",
+          "scraped_at": "2026-12-26T15:33:09.794517",
+          "guid": "https://www.jns.org/news/israel-news/idsf-survey-reservists-warn-territorial-withdrawals-could-erode-trust-in-government"
+        },
+        {
+          "title": "Americans who believe Netanyahu’s ouster signals Israel’s transformation will likely be disappointed",
+          "description": "Current policies on Iran, Gaza, two states and settlements are unlikely to change because most Israelis support them.",
+          "link": "https://www.jns.org/opinion/james-sinkinson/americans-who-believe-netanyahus-ouster-signals-israels-transformation-will-likely-be-disappointed",
+          "source": "JNS",
+          "author": "James Sinkinson",
+          "published": "2026-12-25T07:30:00",
+          "scraped_at": "2026-12-25T17:05:55.568441",
+          "guid": "https://www.jns.org/opinion/james-sinkinson/americans-who-believe-netanyahus-ouster-signals-israels-transformation-will-likely-be-disappointed"
         }
       ]
     },
     "Haaretz": {
-      "count": 4,
+      "count": 25,
       "articles": [
         {
-          "title": "Herbivores at war and King David for kids: Biblical archaeology's best of 2026",
-          "description": null,
-          "link": "https://www.haaretz.com/archaeology/2026-12-22/ty-article-timeline/warring-herbivores-king-david-for-kids-biblical-archaeology-in-2026/000001a2-9cdf-dc5c-ada3-dfff19b60000",
+          "title": "Global Jewish population reaches 15.9 million in 2026, study finds",
+          "description": "A broader count of people eligible under Israel's Law of Return, including those who do not identify as Jewish, puts the number at 24.78 million – far above the study's 'core Jewish population'",
+          "link": "https://www.haaretz.com/jewish/2027-01-01/ty-article/.premium/global-jewish-population-reaches-15-9-million-in-2026-study-finds/000001a2-ccdb-d607-a7ff-fedf592c0000",
           "source": "Haaretz",
-          "author": "Ruth Schuster",
-          "published": "2026-12-22T20:48:18",
-          "scraped_at": "2026-12-23T01:05:03.868324",
-          "guid": "https://www.haaretz.com/archaeology/2026-12-22/ty-article-timeline/warring-herbivores-king-david-for-kids-biblical-archaeology-in-2026/000001a2-9cdf-dc5c-ada3-dfff19b60000"
+          "author": "Linda Dayan",
+          "published": "2026-12-31T23:13:02",
+          "scraped_at": "2027-01-01T01:13:54.946792",
+          "guid": "https://www.haaretz.com/jewish/2027-01-01/ty-article/.premium/global-jewish-population-reaches-15-9-million-in-2026-study-finds/000001a2-ccdb-d607-a7ff-fedf592c0000"
         },
         {
-          "title": "Defying trend below the border, young Canadian Jews more likely to identify as 'Zionist'",
-          "description": "A survey published by several liberal Jewish organizations found that 75 percent of Canadian Jews remain attached to Israel but support sanctions against violent West Bank settlers and far-right politicians",
-          "link": "https://www.haaretz.com/jewish/diaspora/2026-12-21/ty-article/.premium/young-canadian-jews-more-likely-to-identify-as-zionist-poll-finds/000001a2-986a-d9ec-afe7-d9fe062a0000",
+          "title": "An AI family tree craze is pushing Europe's archivists to the brink",
+          "description": "A viral trend of using AI to uncover long-lost relatives has taken off in Israel, inundating European Jewish archives with research requests and forcing some to suspend their services",
+          "link": "https://www.haaretz.com/jewish/2026-12-31/ty-article/.premium/an-ai-family-tree-craze-is-pushing-europes-archivists-to-the-brink/000001a2-cc2f-d295-a7ef-deef751a0000",
           "source": "Haaretz",
-          "author": "Judy Maltz",
-          "published": "2026-12-21T14:07:57",
-          "scraped_at": "2026-12-21T16:41:09.859176",
-          "guid": "https://www.haaretz.com/jewish/diaspora/2026-12-21/ty-article/.premium/young-canadian-jews-more-likely-to-identify-as-zionist-poll-finds/000001a2-986a-d9ec-afe7-d9fe062a0000"
+          "author": "Vera Weidenbach",
+          "published": "2026-12-31T14:43:15",
+          "scraped_at": "2026-12-31T19:35:32.571891",
+          "guid": "https://www.haaretz.com/jewish/2026-12-31/ty-article/.premium/an-ai-family-tree-craze-is-pushing-europes-archivists-to-the-brink/000001a2-cc2f-d295-a7ef-deef751a0000"
         },
         {
-          "title": "Reptiles, dentists and stabbed Neanderthals: A review of 2026 in human evolution",
-          "description": "Sahelanthropus is outed as a hominin, Homo erectus turns out to have a sense of wonder and attraction for Denisovans. But then who didn't",
-          "link": "https://www.haaretz.com/archaeology/2026-12-20/ty-article-timeline/snakes-dentists-and-stabbed-neanderthals-2026-in-human-evolution/000001a2-92d9-de99-a1bb-96f905340000",
+          "title": "What Israel could learn from Diaspora Jews in 2027",
+          "description": "How does the Judaism young Israelis grow up with compare to the Jewish experience in the Diaspora?",
+          "link": "https://www.haaretz.com/israel-news/haaretz-today/2026-12-31/ty-article/.highlight/what-israel-could-learn-from-diaspora-jews-in-2027/000001a2-cc34-dc56-a5ef-df35a9010000",
           "source": "Haaretz",
-          "author": "Ruth Schuster",
-          "published": "2026-12-20T18:45:57",
-          "scraped_at": "2026-12-20T20:29:33.470005",
-          "guid": "https://www.haaretz.com/archaeology/2026-12-20/ty-article-timeline/snakes-dentists-and-stabbed-neanderthals-2026-in-human-evolution/000001a2-92d9-de99-a1bb-96f905340000"
+          "author": "Dahlia Scheindlin",
+          "published": "2026-12-31T18:31:59",
+          "scraped_at": "2026-12-31T19:35:32.571609",
+          "guid": "https://www.haaretz.com/israel-news/haaretz-today/2026-12-31/ty-article/.highlight/what-israel-could-learn-from-diaspora-jews-in-2027/000001a2-cc34-dc56-a5ef-df35a9010000"
         },
         {
-          "title": "Naftali Bennett only ever offered Israel paralysis",
-          "description": "The unity government he wanted would have faltered in forming a state commission of inquiry into October 7, halting the judicial coup and fighting Jewish terror in the West Bank",
-          "link": "https://www.haaretz.com/opinion/2026-12-18/ty-article-opinion/.premium/naftali-bennett-only-ever-offered-israel-paralysis/000001a2-884c-d92c-a9e3-dacf3c9f0000",
+          "title": "Even in a sovereign Jewish state, we remain in exile",
+          "description": "A century ago, Gershom Scholem wrote a letter to Franz Rosenzweig that remains relevant today. The letter warned of the dangers in secularizing Hebrew and conflating Zionism with messianism",
+          "link": "https://www.haaretz.com/jewish/2026-12-31/ty-article-magazine/.premium/even-in-a-sovereign-jewish-state-we-remain-in-exile/000001a2-cb38-dde6-a3e6-cf7aed5f0000",
           "source": "Haaretz",
-          "author": "Sami Peretz",
-          "published": "2026-12-18T14:43:36",
-          "scraped_at": "2026-12-18T18:40:28.162174",
-          "guid": "https://www.haaretz.com/opinion/2026-12-18/ty-article-opinion/.premium/naftali-bennett-only-ever-offered-israel-paralysis/000001a2-884c-d92c-a9e3-dacf3c9f0000"
+          "author": "Delphine Horvilleur",
+          "published": "2026-12-31T15:50:32",
+          "scraped_at": "2026-12-31T19:35:32.571767",
+          "guid": "https://www.haaretz.com/jewish/2026-12-31/ty-article-magazine/.premium/even-in-a-sovereign-jewish-state-we-remain-in-exile/000001a2-cb38-dde6-a3e6-cf7aed5f0000"
+        },
+        {
+          "title": "Israel cut museum funding over low visits despite post-Oct. 7 restrictions",
+          "description": "The Education Ministry froze funding to museums in Israel's north for not meeting required tour hours, despite having banned school trips there after October 7. 'The ministry failed to adjust its eligibility requirements,' one museum director said",
+          "link": "https://www.haaretz.com/israel-news/2026-12-31/ty-article/.premium/israel-cut-museum-funding-over-low-visits-despite-post-oct-7-restrictions/000001a2-cbfc-dde6-a3e6-cffe4a400000",
+          "source": "Haaretz",
+          "author": "Adi Hashmonai",
+          "published": "2026-12-31T16:22:41",
+          "scraped_at": "2026-12-31T19:35:32.571746",
+          "guid": "https://www.haaretz.com/israel-news/2026-12-31/ty-article/.premium/israel-cut-museum-funding-over-low-visits-despite-post-oct-7-restrictions/000001a2-cbfc-dde6-a3e6-cffe4a400000"
+        },
+        {
+          "title": "Israel's brain drain: More academics continue to leave Israel than return",
+          "description": "Nearly 59,000 people who earned degrees in Israel had lived abroad for at least three years. The Weizmann Institute had the highest share of graduates living abroad",
+          "link": "https://www.haaretz.com/israel-news/2026-12-30/ty-article/.premium/israels-brain-drain-more-academics-continue-to-leave-israel-than-return/000001a2-c6c4-df12-a1b2-efc5a6c80000",
+          "source": "Haaretz",
+          "author": "Lior Dattel",
+          "published": "2026-12-30T15:16:02",
+          "scraped_at": "2026-12-30T16:52:11.784351",
+          "guid": "https://www.haaretz.com/israel-news/2026-12-30/ty-article/.premium/israels-brain-drain-more-academics-continue-to-leave-israel-than-return/000001a2-c6c4-df12-a1b2-efc5a6c80000"
+        },
+        {
+          "title": "Rights groups petition High Court against expansion of rabbinical courts into civil matters",
+          "description": "A law passed in March gives Israel's rabbinical courts the authority to arbitrate civil matters. Petitioners claim it would be particularly detrimental to women, members of the LGBTQ community and non-Jewish Israelis",
+          "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-30/ty-article/.premium/rights-groups-challenge-expansion-of-rabbinical-courts-into-civil-matters/000001a2-c6a1-df12-a1b2-efa5900c0000",
+          "source": "Haaretz",
+          "author": "Chen Maanit",
+          "published": "2026-12-30T16:22:41",
+          "scraped_at": "2026-12-30T16:52:11.784238",
+          "guid": "https://www.haaretz.com/israel-news/israel-politics/2026-12-30/ty-article/.premium/rights-groups-challenge-expansion-of-rabbinical-courts-into-civil-matters/000001a2-c6a1-df12-a1b2-efa5900c0000"
+        },
+        {
+          "title": "'Death is suddenly normal': Depression wracks Israeli teens since Gaza war began",
+          "description": "Boys are particularly suffering, as teenagers' sense of well-being worsened last year, a new study says. 'Violence harms children's development of empathy and morality,' one expert notes",
+          "link": "https://www.haaretz.com/science-and-health/2026-12-29/ty-article/death-is-suddenly-normal-depression-wracks-israeli-teens-since-gaza-war/000001a2-c121-d02c-affb-ef2729d60000",
+          "source": "Haaretz",
+          "author": "Ran Shimoni",
+          "published": "2026-12-29T14:28:44",
+          "scraped_at": "2026-12-29T19:48:25.358110",
+          "guid": "https://www.haaretz.com/science-and-health/2026-12-29/ty-article/death-is-suddenly-normal-depression-wracks-israeli-teens-since-gaza-war/000001a2-c121-d02c-affb-ef2729d60000"
+        },
+        {
+          "title": "In 1891, Ahad Ha'am warned Jews against provoking 'the wrath of the native inhabitants'",
+          "description": "A century after the death of the father of spiritual Zionism, we revisit the essay in which he condemned Jewish arrogance and violence toward Arabs – and warned of the price Jews would pay",
+          "link": "https://www.haaretz.com/jewish/2026-12-29/ty-article-magazine/.premium/in-1891-ahad-haam-warned-jews-not-to-provoke-wrath-of-the-native-inhabitants/000001a2-c117-dc61-a9fb-f35fc9dc0000",
+          "source": "Haaretz",
+          "author": "Ofer Aderet",
+          "published": "2026-12-29T13:39:13",
+          "scraped_at": "2026-12-29T19:48:25.358128",
+          "guid": "https://www.haaretz.com/jewish/2026-12-29/ty-article-magazine/.premium/in-1891-ahad-haam-warned-jews-not-to-provoke-wrath-of-the-native-inhabitants/000001a2-c117-dc61-a9fb-f35fc9dc0000"
+        },
+        {
+          "title": "My year of reporting on Palestinian life",
+          "description": "Six stories that stayed with me in 2026",
+          "link": "https://www.haaretz.com/middle-east-news/palestinians/2026-12-29/ty-article-magazine/my-year-of-reporting-on-palestinian-life/000001a2-bce0-dcd0-adbf-bcf514c50000",
+          "source": "Haaretz",
+          "author": "Nagham Zbeedat",
+          "published": "2026-12-29T18:04:32",
+          "scraped_at": "2026-12-29T19:48:25.357947",
+          "guid": "https://www.haaretz.com/middle-east-news/palestinians/2026-12-29/ty-article-magazine/my-year-of-reporting-on-palestinian-life/000001a2-bce0-dcd0-adbf-bcf514c50000"
+        },
+        {
+          "title": "Hasbara-maxxing: Israel's risky bid to win over young American conservatives",
+          "description": "Israeli influencers – and the state itself – have bet that they can win back young conservative Americans by borrowing the audiences of online personalities they already watch. There may have been some unforeseen consequences",
+          "link": "https://www.haaretz.com/israel-news/haaretz-today/2026-12-29/ty-article/.highlight/hasbara-maxxing-israels-risky-bid-to-win-over-young-american-conservatives/000001a2-c27b-d02c-affb-ef7f1d670000",
+          "source": "Haaretz",
+          "author": "Grace Gilson",
+          "published": "2026-12-29T18:13:40",
+          "scraped_at": "2026-12-29T19:48:25.357933",
+          "guid": "https://www.haaretz.com/israel-news/haaretz-today/2026-12-29/ty-article/.highlight/hasbara-maxxing-israels-risky-bid-to-win-over-young-american-conservatives/000001a2-c27b-d02c-affb-ef7f1d670000"
+        },
+        {
+          "title": "New Israeli settlement would 'destroy natural habitats,' environmentalists warn",
+          "description": "Israel's leading environmental nonprofit is demanding that the IDF order a halt to construction work on a new West Bank settlement near Jerusalem, saying it is illegal and threatens one of the region's most unique natural and heritage sites",
+          "link": "https://www.haaretz.com/science-and-health/nature-environment/2026-12-29/ty-article/.premium/new-israeli-settlement-would-destroy-natural-habitats-environmentalists-warn/000001a2-c1ed-dd7b-a3aa-e3ff8f170000",
+          "source": "Haaretz",
+          "author": "Zafrir Rinat",
+          "published": "2026-12-29T17:05:22",
+          "scraped_at": "2026-12-29T19:48:25.358016",
+          "guid": "https://www.haaretz.com/science-and-health/nature-environment/2026-12-29/ty-article/.premium/new-israeli-settlement-would-destroy-natural-habitats-environmentalists-warn/000001a2-c1ed-dd7b-a3aa-e3ff8f170000"
+        },
+        {
+          "title": "The IDF's robot revolution: Money-saver or billion-dollar gamble?",
+          "description": "The IDF is launching a new robotics division, aiming to deploy 1,000 autonomous vessels, 10,000 ground robots and one million drones within two years. Will the army's senior command be able to adapt to this new era?",
+          "link": "https://www.haaretz.com/israel-news/israel-security/2026-12-29/ty-article/.premium/the-idfs-robot-revolution-money-saver-or-billion-dollar-gamble/000001a2-bdc8-d02c-affb-bfce8d760000",
+          "source": "Haaretz",
+          "author": "Hagai Amit",
+          "published": "2026-12-28T23:15:38",
+          "scraped_at": "2026-12-29T03:30:10.039370",
+          "guid": "https://www.haaretz.com/israel-news/israel-security/2026-12-29/ty-article/.premium/the-idfs-robot-revolution-money-saver-or-billion-dollar-gamble/000001a2-bdc8-d02c-affb-bfce8d760000"
+        },
+        {
+          "title": "Sally Rooney, Macklemore and 'NAZA': A turbulent year in Israeli culture",
+          "description": "Israeli culture gave us plenty to talk about in 2026: from a documentary that changed the discourse on Gaza to international artists speaking out for and against Israel, and the loss of some of our cultural greats",
+          "link": "https://www.haaretz.com/life/2026-12-28/ty-article-magazine/.premium/sally-rooney-macklemore-and-naza-a-turbulent-year-in-israeli-culture/000001a2-b6ca-da91-afeb-fedf46be0000",
+          "source": "Haaretz",
+          "author": "Haaretz",
+          "published": "2026-12-28T13:36:32",
+          "scraped_at": "2026-12-28T20:38:56.538114",
+          "guid": "https://www.haaretz.com/life/2026-12-28/ty-article-magazine/.premium/sally-rooney-macklemore-and-naza-a-turbulent-year-in-israeli-culture/000001a2-b6ca-da91-afeb-fedf46be0000"
+        },
+        {
+          "title": "Long before 9/11, Israel helped shape American Islamophobia, Rozina Ali says",
+          "description": "For journalist Rozina Ali, author of 'Seasons of Fury,' the current wave of anti-Muslim hate cannot be understood without examining decades of U.S. policies targeting Palestinians and their supporters",
+          "link": "https://www.haaretz.com/us-news/2026-12-28/ty-article-magazine/.premium/long-before-9-11-israel-helped-shape-american-islamophobia-rozina-ali-says/000001a2-b9e1-df37-aff6-bbf300230000",
+          "source": "Haaretz",
+          "author": "Etan Nechin",
+          "published": "2026-12-28T19:27:22",
+          "scraped_at": "2026-12-28T20:38:56.537872",
+          "guid": "https://www.haaretz.com/us-news/2026-12-28/ty-article-magazine/.premium/long-before-9-11-israel-helped-shape-american-islamophobia-rozina-ali-says/000001a2-b9e1-df37-aff6-bbf300230000"
+        },
+        {
+          "title": "The essential Haaretz interviews of 2026",
+          "description": "This year, Haaretz questioned writers, historians, activists and politicians on the ways they think Israel is broken, how to begin its repair, and what is changing about Jewish life. Here are 12 conversations worth revisiting",
+          "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-27/ty-article-magazine/the-essential-haaretz-interviews-of-2026/000001a2-b696-df37-aff6-bfb69bbc0000",
+          "source": "Haaretz",
+          "author": "Haaretz",
+          "published": "2026-12-27T16:01:12",
+          "scraped_at": "2026-12-28T09:25:53.885086",
+          "guid": "https://www.haaretz.com/israel-news/israel-politics/2026-12-27/ty-article-magazine/the-essential-haaretz-interviews-of-2026/000001a2-b696-df37-aff6-bfb69bbc0000"
+        },
+        {
+          "title": "In Israel, court gossip still reigns supreme",
+          "description": "People's emotional attachment to groups is stronger than their intellectual attachment to ideas. So we focus on court politics as key decisions are made over our heads",
+          "link": "https://www.haaretz.com/opinion/2026-12-27/ty-article-opinion/.premium/in-israel-court-gossip-still-reigns-supreme/000001a2-2c8c-d839-a9bf-2eacf1700000",
+          "source": "Haaretz",
+          "author": "Shay Aspril",
+          "published": "2026-12-27T13:46:03",
+          "scraped_at": "2026-12-27T17:50:39.501033",
+          "guid": "https://www.haaretz.com/opinion/2026-12-27/ty-article-opinion/.premium/in-israel-court-gossip-still-reigns-supreme/000001a2-2c8c-d839-a9bf-2eacf1700000"
+        },
+        {
+          "title": "The setting might look Swiss, but the settler rioters are pure Israeli",
+          "description": "If anything explains why Israeli society accepts violence against Palestinians, it's that it makes possible a Switzerland or Tuscany in the Land of the Bible",
+          "link": "https://www.haaretz.com/opinion/2026-12-27/ty-article-opinion/.premium/the-setting-might-look-swiss-but-the-settler-rioters-are-pure-israeli/000001a2-b806-da91-afeb-f89fbaa80000",
+          "source": "Haaretz",
+          "author": "Amira Hass",
+          "published": "2026-12-27T17:18:13",
+          "scraped_at": "2026-12-27T17:50:39.500913",
+          "guid": "https://www.haaretz.com/opinion/2026-12-27/ty-article-opinion/.premium/the-setting-might-look-swiss-but-the-settler-rioters-are-pure-israeli/000001a2-b806-da91-afeb-f89fbaa80000"
+        },
+        {
+          "title": "The essential Haaretz interviews of 2026",
+          "description": "This year, Haaretz questioned writers, historians, activists and politicians on the ways they think Israel is broken, how to begin its repair, and what is changing about Jewish life. Here are 12 conversations worth revisiting",
+          "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-27/ty-article-magazine/.premium/the-essential-haaretz-interviews-of-2026/000001a2-b696-df37-aff6-bfb69bbc0000",
+          "source": "Haaretz",
+          "author": "Haaretz",
+          "published": "2026-12-27T16:01:12",
+          "scraped_at": "2026-12-27T17:50:39.500999",
+          "guid": "https://www.haaretz.com/israel-news/israel-politics/2026-12-27/ty-article-magazine/.premium/the-essential-haaretz-interviews-of-2026/000001a2-b696-df37-aff6-bfb69bbc0000"
+        },
+        {
+          "title": "'Blatant erasure of Palestinian history': The battle playing out on Hebrew Wikipedia",
+          "description": "A new study reveals how Hebrew Wikipedia editors erased references to destroyed Palestinian villages, replaced the term 'Palestinians' with 'Arabs' and voted down academic sources",
+          "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-27/ty-article-magazine/.premium/blatant-erasure-of-palestinian-history-the-battle-waged-on-hebrew-wikipedia/000001a2-8370-d571-a7ff-eb7c8a800000",
+          "source": "Haaretz",
+          "author": "Ofer Aderet",
+          "published": "2026-12-27T00:27:42",
+          "scraped_at": "2026-12-27T04:40:23.965785",
+          "guid": "https://www.haaretz.com/israel-news/israel-politics/2026-12-27/ty-article-magazine/.premium/blatant-erasure-of-palestinian-history-the-battle-waged-on-hebrew-wikipedia/000001a2-8370-d571-a7ff-eb7c8a800000"
+        },
+        {
+          "title": "Coexistence? Documentary series explores what life is really like in Israel's Jewish-Arab cities",
+          "description": "A new documentary series traces nearly nine decades of Jewish-Arab life in Israel's mixed cities. 'What gets in the way are wars and politicians,' says one of its co-directors",
+          "link": "https://www.haaretz.com/life/2026-12-26/ty-article-magazine/.highlight/coexistence-docu-series-explores-what-life-is-really-like-in-jewish-arab-cities/000001a2-ac30-da8c-a9e3-fefe29410000",
+          "source": "Haaretz",
+          "author": "Sheren Falah Saab",
+          "published": "2026-12-26T05:51:54",
+          "scraped_at": "2026-12-26T08:28:53.925532",
+          "guid": "https://www.haaretz.com/life/2026-12-26/ty-article-magazine/.highlight/coexistence-docu-series-explores-what-life-is-really-like-in-jewish-arab-cities/000001a2-ac30-da8c-a9e3-fefe29410000"
+        },
+        {
+          "title": "Israel's forests are drying up. A plan to save them will transform the landscape",
+          "description": "Roughly one million pine trees died in 2025 amid severe drought and heat waves. A $90 million, decade-long plan aims to create sparser, more diverse forests better equipped to withstand climate change",
+          "link": "https://www.haaretz.com/israel-news/2026-12-26/ty-article-magazine/.premium/israels-forests-are-drying-up-a-plan-to-save-them-will-transform-the-landscape/000001a2-a7f4-d43f-a1ae-a7fc72a40000",
+          "source": "Haaretz",
+          "author": "Nir Hasson",
+          "published": "2026-12-26T06:48:15",
+          "scraped_at": "2026-12-26T08:28:53.925509",
+          "guid": "https://www.haaretz.com/israel-news/2026-12-26/ty-article-magazine/.premium/israels-forests-are-drying-up-a-plan-to-save-them-will-transform-the-landscape/000001a2-a7f4-d43f-a1ae-a7fc72a40000"
+        },
+        {
+          "title": "Eisenkot's planned defense budget puts Israel at risk of another lost decade",
+          "description": "Following the Yom Kippur War of 1973, Israel experienced inflated and wasteful defense budgets and a long period of low investment. If the defense budget in the coming six years amounts to $333 billion, the result will be another lost decade",
+          "link": "https://www.haaretz.com/opinion/editorial/2026-12-27/ty-article-opinion/eisenkots-planned-defense-budget-puts-israel-at-risk-of-another-lost-decade/000001a2-b41d-da91-afeb-fc9f714c0000",
+          "source": "Haaretz",
+          "author": "Haaretz Editorial",
+          "published": "2026-12-27T03:48:32",
+          "scraped_at": "2026-12-27T04:40:23.965705",
+          "guid": "https://www.haaretz.com/opinion/editorial/2026-12-27/ty-article-opinion/eisenkots-planned-defense-budget-puts-israel-at-risk-of-another-lost-decade/000001a2-b41d-da91-afeb-fc9f714c0000"
+        },
+        {
+          "title": "The settler shepherd who became a leader of a religious leftist anti-occupation movement",
+          "description": "Amana Shlomo grew up in a religious family in a West Bank settlement, never having met a Palestinian – or a leftist. She talks about her radical transformation into a leader of Smol Emuni, Israel's Faithful Left movement",
+          "link": "https://www.haaretz.com/west-bank/2026-12-26/ty-article-magazine/.highlight/the-settler-shepherd-who-became-a-leader-of-a-religious-anti-occupation-movement/000001a2-a94e-dba8-a5f6-addefdad0000",
+          "source": "Haaretz",
+          "author": "Ayelett Shani",
+          "published": "2026-12-26T06:52:46",
+          "scraped_at": "2026-12-26T08:28:53.925484",
+          "guid": "https://www.haaretz.com/west-bank/2026-12-26/ty-article-magazine/.highlight/the-settler-shepherd-who-became-a-leader-of-a-religious-anti-occupation-movement/000001a2-a94e-dba8-a5f6-addefdad0000"
+        },
+        {
+          "title": "Netanyahu's parting gift: A defense budget out of control",
+          "description": "Eisenkot has so far avoided making tough decisions on military spending, but the economy can't wait forever",
+          "link": "https://www.haaretz.com/israel-news/2026-12-26/ty-article/.premium/bibis-parting-gift-a-defense-budget-out-of-control/000001a2-a818-da91-afeb-e89f78970000",
+          "source": "Haaretz",
+          "author": "David Rosenberg",
+          "published": "2026-12-26T01:02:55",
+          "scraped_at": "2026-12-26T02:03:40.205523",
+          "guid": "https://www.haaretz.com/israel-news/2026-12-26/ty-article/.premium/bibis-parting-gift-a-defense-budget-out-of-control/000001a2-a818-da91-afeb-e89f78970000"
+        }
+      ]
+    },
+    "The Forward": {
+      "count": 14,
+      "articles": [
+        {
+          "title": "Israel’s population reaches 10.37 million ahead of 2027",
+          "description": "(JTA) — JERUSALEM — Despite concerns over continuing emigration, Israel’s population grew by 1.7% in 2026, reaching 10.372 million residents, up from a growth rate of 1.4% in 2025, the government announced on Thursday. According to the Central Bureau of Statistics, just over three quarters (7.864 million) of Israel’s population is made up of Jews... The post Israel’s population reaches 10.37 million ahead of 2027 appeared first on The Forward .",
+          "link": "https://forward.com/fast-forward/871368/israels-population-reaches-10-37-million-ahead-of-2027/",
+          "source": "The Forward",
+          "author": "Sam Sokol",
+          "published": "2026-12-31T19:00:50",
+          "scraped_at": "2026-12-31T19:35:18.765859",
+          "guid": "https://forward.com/?p=871368"
+        },
+        {
+          "title": "West Bank excavation unearths ancient history – and reignites debate over control",
+          "description": "(JTA) — HYRCANIA, West Bank – Small white sacks filled with sand are stacked neatly on one side of this dusty hilltop. Worn black buckets piled with shards of pottery stand nearby. Among them, men in well-worn work boots and faded jeans, their hands gloved, clear away more dirt and rocks. This is Hyrcania, and... The post West Bank excavation unearths ancient history – and reignites debate over control appeared first on The Forward .",
+          "link": "https://forward.com/fast-forward/871230/west-bank-excavation-unearths-ancient-history-and-reignites-debate-over-control/",
+          "source": "The Forward",
+          "author": "Ruth Eglash",
+          "published": "2026-12-31T10:54:43",
+          "scraped_at": "2026-12-31T11:58:16.605672",
+          "guid": "https://forward.com/?p=871230"
+        },
+        {
+          "title": "I led the research that sparked debate over Zionism and a one-state solution. Here’s why I trust our findings.",
+          "description": "I am the Principal Investigator of the survey-based study that was challenged in “How to get American Jews to support a one-state solution in two questions.” I welcome the opportunity to engage on the important topic of Jewish Americans’ views on identity, antisemitism, and the Israeli-Palestinian issue. The authors of the piece critique primarily three... The post I led the research that sparked debate over Zionism and a one-state solution. Here’s why I trust our findings. appeared first on The Forward .",
+          "link": "https://forward.com/opinion/871170/zionism-israel-palestinians-equality-umaryland-research/",
+          "source": "The Forward",
+          "author": "Shibley Telhami",
+          "published": "2026-12-30T20:51:42",
+          "scraped_at": "2026-12-30T22:41:14.194726",
+          "guid": "https://forward.com/?p=871170"
+        },
+        {
+          "title": "8 fascinating Jewish news stories from 2026 that you might have missed",
+          "description": "(JTA) — Some Jewish stories of the last year have been impossible to miss: the Iran war, AIPAC’s role in the midterms, a change of power in Israel. Thanks to those blockbuster news items, other stories may have slipped under the radar. Here, we draw your attention to eight fascinating stories you might have missed... The post 8 fascinating Jewish news stories from 2026 that you might have missed appeared first on The Forward .",
+          "link": "https://forward.com/fast-forward/871083/8-fascinating-jewish-news-stories-from-2026-that-you-might-have-missed/",
+          "source": "The Forward",
+          "author": "JTA Staff",
+          "published": "2026-12-30T11:10:37",
+          "scraped_at": "2026-12-30T16:51:58.387493",
+          "guid": "https://forward.com/?p=871083"
+        },
+        {
+          "title": "Watch: Behind the scenes with ‘Slam Frank’",
+          "description": "Andrew Fox and Joel Sinensky’s Slam Frank is a new — real — musical that imagines a Woke 1-era community theater retelling of The Diary of Anne Frank — one that makes her pansexual and LatinX and her fellow attic dwellers a menagerie of marginalized identities: because representation. The provocation is the point and, naturally,... The post Watch: Behind the scenes with &#8216;Slam Frank&#8217; appeared first on The Forward .",
+          "link": "https://forward.com/culture/870936/slam-frank-video-olivia-bernabe/",
+          "source": "The Forward",
+          "author": "PJ Grisar",
+          "published": "2026-12-29T17:26:07",
+          "scraped_at": "2026-12-29T19:48:11.746553",
+          "guid": "https://forward.com/?p=870936"
+        },
+        {
+          "title": "2026 was all about Michigan. As a Jewish reporter, I had a front-row seat.",
+          "description": "(JTA) — The reporter wanted to know if I was “family.” It was the afternoon of March 12, and we were standing in a parking lot in West Bloomfield Township, Michigan, near a kosher cafe and a shawarma shop. Just across the street was Temple Israel, where, not two hours before, a man had driven... The post 2026 was all about Michigan. As a Jewish reporter, I had a front-row seat. appeared first on The Forward .",
+          "link": "https://forward.com/opinion/870834/el-sayed-west-bloomfield-michigan-jewish/",
+          "source": "The Forward",
+          "author": "Andrew Lapin",
+          "published": "2026-12-29T11:10:54",
+          "scraped_at": "2026-12-29T12:02:52.723348",
+          "guid": "https://forward.com/?p=870834"
+        },
+        {
+          "title": "These pioneering Jewish women are among the few to be certified as kosher butchers",
+          "description": "On a typical butchering day, Martha Black gathers her chickens in crates around 7 a.m., then scrubs the equipment and shed where they are processed. The shechita begins after the plucker arrives. Once the slaughters are complete and the feathers removed, it will take a half-hour of soaking, an hour of salting to drain the... The post These pioneering Jewish women are among the few to be certified as kosher butchers appeared first on The Forward .",
+          "link": "https://forward.com/news/870846/female-certified-kosher-butchers-shechita/",
+          "source": "The Forward",
+          "author": "Andrea Cooper",
+          "published": "2026-12-29T11:21:58",
+          "scraped_at": "2026-12-29T12:02:52.723289",
+          "guid": "https://forward.com/?p=870846"
+        },
+        {
+          "title": "Why 2026 was the year of the Jewish Turing Test",
+          "description": "The eyes follow us: blue, unblinking, impossibly wide. They’re the irises of Elizabeth Holmes, and they seem somehow both more and less than human. The poster for Nathan Fielder and Lance Oppenheim’s You Can See Everything, a documentary investigation into Holmes’ multi-billion dollar deception, adorning countless subway walls and movie theater facades seemed ubiquitous in... The post Why 2026 was the year of the Jewish Turing Test appeared first on The Forward .",
+          "link": "https://forward.com/culture/film-tv/869841/jewish-turing-test-nathan-fielder-ai/",
+          "source": "The Forward",
+          "author": "PJ Grisar",
+          "published": "2026-12-28T20:01:41",
+          "scraped_at": "2026-12-28T20:38:43.212285",
+          "guid": "https://forward.com/?p=869841"
+        },
+        {
+          "title": "Israel’s enemy within: Tel Aviv rioters show the perils of Jewish political Messianism",
+          "description": "Imagine the insurrectionists of Jan. 6, 2021, storming the United States Capitol bearing not only American, Confederate and MAGA flags but also bright yellow banners featuring a crown and the word “Messiah,” proclaiming the Second Coming of Christ. Amid the bonfires and burning cars on Tel Aviv’s streets and highways during these three weekends of... The post Israel’s enemy within: Tel Aviv rioters show the perils of Jewish political Messianism appeared first on The Forward .",
+          "link": "https://forward.com/opinion/870630/israel-riots-chabad-political-messianic-nationalism/",
+          "source": "The Forward",
+          "author": "Allan Nadler",
+          "published": "2026-12-27T17:54:40",
+          "scraped_at": "2026-12-27T21:55:59.300004",
+          "guid": "https://forward.com/?p=870630"
+        },
+        {
+          "title": "Netanyahu still believes he can survive by dividing Jews. Here’s one way to prove him wrong.",
+          "description": "I am the son of Holocaust survivors, raised in Yiddish in the Bronx. I spent my teenage years in Israel, performing on its many stages while studying mathematics and physics. I came home in 1977 with the country in my bones. In my parents&#8217; house, Israel was never Republican or Democrat. It was a miracle.... The post Netanyahu still believes he can survive by dividing Jews. Here&#8217;s one way to prove him wrong. appeared first on The Forward .",
+          "link": "https://forward.com/opinion/870546/netanyahu-israel-american-jews-diaspora/",
+          "source": "The Forward",
+          "author": "Avi Hoffman",
+          "published": "2026-12-27T12:31:58",
+          "scraped_at": "2026-12-27T17:50:25.747456",
+          "guid": "https://forward.com/?p=870546"
+        },
+        {
+          "title": "Netanyahu is bringing Israel to the brink of civil war – and that is the plan",
+          "description": "The rioting now unfolding in Israel is not fundamentally about hatred of Arabs but a campaign by Benjamin Netanyahu to frighten the government that emerged from the Oct. 27 election into forgoing its victory and handing power back to him. The racism that has been cultivated in substantial parts of the Israeli right is simply... The post Netanyahu is bringing Israel to the brink of civil war – and that is the plan appeared first on The Forward .",
+          "link": "https://forward.com/opinion/870561/israel-civil-war-netanyahu-eisenkot/",
+          "source": "The Forward",
+          "author": "Dan Perry",
+          "published": "2026-12-27T12:45:14",
+          "scraped_at": "2026-12-27T17:50:25.747417",
+          "guid": "https://forward.com/?p=870561"
+        },
+        {
+          "title": "American Psychological Association barred from accrediting new programs after antisemitism investigation",
+          "description": "(JTA) — The U.S. Department of Education imposed significant restrictions on the American Psychological Association’s accreditation commission after a lengthy antisemitism investigation into the organization, though it found no basis to suspend federal recognition of the commission. Announcing his decision, Under Secretary of Education Nicholas Kent wrote in a Dec. 23 letter to the APA... The post American Psychological Association barred from accrediting new programs after antisemitism investigation appeared first on The Forward .",
+          "link": "https://forward.com/fast-forward/870381/american-psychological-association-barred-from-accrediting-new-programs-after-antisemitism-investigation/",
+          "source": "The Forward",
+          "author": "Micah Arenstein",
+          "published": "2026-12-26T11:10:43",
+          "scraped_at": "2026-12-26T15:33:03.113982",
+          "guid": "https://forward.com/?p=870381"
+        },
+        {
+          "title": "From the Olympics to ‘DWTS’: The top 10 Jewish sports moments of 2026",
+          "description": "(JTA) — It may sound like hyperbole, but 2026 was one of the most momentous years for Jewish and Israeli athletes this century. In fact, two of the biggest Jewish sports stories of the past 25 years occurred one week apart in February. Jewish and Israeli athletes made history in a number of sports, from... The post From the Olympics to ‘DWTS’: The top 10 Jewish sports moments of 2026 appeared first on The Forward .",
+          "link": "https://forward.com/fast-forward/870399/from-the-olympics-to-dwts-the-top-10-jewish-sports-moments-of-2026/",
+          "source": "The Forward",
+          "author": "Jacob Gurvis",
+          "published": "2026-12-26T10:55:13",
+          "scraped_at": "2026-12-26T15:33:03.114098",
+          "guid": "https://forward.com/?p=870399"
+        },
+        {
+          "title": "12 things Jewish New York lost and gained in 2026",
+          "description": "(JTA) — For many Jewish New Yorkers, it will be hard to dwell on losses at the end of this year. After all, 2026 was the year the Knicks won the NBA Finals, their first Larry O’Brien trophy in more than half a century. But a championship ring wasn’t the only thing locals picked up... The post 12 things Jewish New York lost and gained in 2026 appeared first on The Forward .",
+          "link": "https://forward.com/fast-forward/870375/12-things-jewish-new-york-lost-and-gained-in-2026/",
+          "source": "The Forward",
+          "author": "Joseph Strauss",
+          "published": "2026-12-26T11:00:12",
+          "scraped_at": "2026-12-26T15:33:03.114063",
+          "guid": "https://forward.com/?p=870375"
+        }
+      ]
+    },
+    "JTA": {
+      "count": 6,
+      "articles": [
+        {
+          "title": "For young Jews, checking a box on race can be complicated",
+          "description": "People with diverse backgrounds ask whether the label \"white\" tells their whole story. -- The post For young Jews, checking a box on race can be complicated appeared first on Jewish Telegraphic Agency .",
+          "link": "https://www.jta.org/2026/12/31/united-states/for-young-jews-checking-a-box-on-race-can-be-complicated",
+          "source": "JTA",
+          "author": "Leah Perlmutter",
+          "published": "2026-12-31T15:00:00",
+          "scraped_at": "2026-12-31T19:35:16.156146",
+          "guid": "https://www.jta.org/?p=1916467"
+        },
+        {
+          "title": "West Bank excavation unearths ancient history – and reignites debate over control",
+          "description": "Excavations in the West Bank reveal layers of Jewish, Christian and Islamic history. Critics say the digs are more about bolstering the Jewish narrative. -- The post West Bank excavation unearths ancient history – and reignites debate over control appeared first on Jewish Telegraphic Agency .",
+          "link": "https://www.jta.org/2026/12/31/israel/west-bank-excavation-unearths-ancient-history-and-reignites-debate-over-control",
+          "source": "JTA",
+          "author": "Ruth Eglash",
+          "published": "2026-12-31T10:00:00",
+          "scraped_at": "2026-12-31T11:58:13.798115",
+          "guid": "https://www.jta.org/?p=1916436"
+        },
+        {
+          "title": "8 fascinating Jewish news stories from 2026 that you might have missed",
+          "description": "Under-the-radar stories about Jewish memory, sports, literature — and one infamous imposter. -- The post 8 fascinating Jewish news stories from 2026 that you might have missed appeared first on Jewish Telegraphic Agency .",
+          "link": "https://www.jta.org/2026/12/30/united-states/8-fascinating-jewish-news-stories-from-2026-that-you-might-have-missed",
+          "source": "JTA",
+          "author": "JTA Staff",
+          "published": "2026-12-30T10:00:00",
+          "scraped_at": "2026-12-30T16:51:55.926727",
+          "guid": "https://www.jta.org/?p=1916556"
+        },
+        {
+          "title": "These teens are using AI to study Torah, but not to replace their rabbis",
+          "description": "Aware of the warnings, students are finding ways to incorporate AI without sacrificing the traditions of Jewish learning. -- The post These teens are using AI to study Torah, but not to replace their rabbis appeared first on Jewish Telegraphic Agency .",
+          "link": "https://www.jta.org/2026/12/29/religion/these-teens-are-using-ai-to-study-torah-but-not-to-replace-their-rabbis",
+          "source": "JTA",
+          "author": "Jacob Epstein",
+          "published": "2026-12-29T15:00:00",
+          "scraped_at": "2026-12-29T19:48:09.056786",
+          "guid": "https://www.jta.org/?p=1916245"
+        },
+        {
+          "title": "Columbia University held its first event at its newly opened Tel Aviv Center",
+          "description": "Plus, a 9-year-old Jewish DJ who loves Omer Adam. -- The post Columbia University held its first event at its newly opened Tel Aviv Center appeared first on Jewish Telegraphic Agency .",
+          "link": "https://www.jta.org/2026/12/28/ny/columbia-university-held-its-first-event-at-its-newly-opened-tel-aviv-center",
+          "source": "JTA",
+          "author": "New York Jewish Week Staff",
+          "published": "2026-12-28T21:45:00",
+          "scraped_at": "2026-12-29T03:29:54.147442",
+          "guid": "https://www.jta.org/?p=1916503"
+        },
+        {
+          "title": "As some Conservative teens grow more observant, their schools and camps adapt",
+          "description": "Students and campers embrace rigorous practices as part of a post-Oct. 7 surge in Jewish engagement. -- The post As some Conservative teens grow more observant, their schools and camps adapt appeared first on Jewish Telegraphic Agency .",
+          "link": "https://www.jta.org/2026/12/25/religion/as-some-conservative-teens-grow-more-observant-their-schools-and-camps-adapt",
+          "source": "JTA",
+          "author": "Liat Gorlin",
+          "published": "2026-12-25T15:00:00",
+          "scraped_at": "2026-12-25T17:05:46.117225",
+          "guid": "https://www.jta.org/?p=1915009"
+        }
+      ]
+    },
+    "Algemeiner": {
+      "count": 8,
+      "articles": [
+        {
+          "title": "The Algemeiner’s 10 Biggest Stories of 2026",
+          "description": "From the historic US-Israeli war against Iran to the global battle against antisemitism, 2026 was a momentous year for Israel...",
+          "link": "https://www.algemeiner.com/2026/12/30/algemeiners-10-biggest-stories-2026/",
+          "source": "Algemeiner",
+          "author": "Gabriel Ostrovsky",
+          "published": "2026-12-31T02:30:49",
+          "scraped_at": "2026-12-31T03:27:22.594725",
+          "guid": "https://www.algemeiner.com/?p=785032"
+        },
+        {
+          "title": "Palestinian Campaign to Undermine Christian Support for Israel Gains Traction in Western Churches, Report Finds",
+          "description": "A coordinated Palestinian campaign to erode Christian support for Israel is gaining ground within some of the world&#8217;s largest Christian...",
+          "link": "https://www.algemeiner.com/2026/12/29/palestinian-campaign-undermine-christian-support-israel-gains-traction-western-churches-report-finds/",
+          "source": "Algemeiner",
+          "author": "Gabriel Ostrovsky",
+          "published": "2026-12-30T01:53:55",
+          "scraped_at": "2026-12-30T09:01:32.330267",
+          "guid": "https://www.algemeiner.com/?p=784981"
+        },
+        {
+          "title": "Immigration to Israel From France, UK Surges in 2026 Amid Persistently High Antisemitism",
+          "description": "Amid persistently high levels of antisemitism worldwide, immigration to Israel from France and the United Kingdom surged by 41 percent...",
+          "link": "https://www.algemeiner.com/2026/12/29/immigration-israel-france-uk-surges-2026-amid-persistently-high-antisemitism/",
+          "source": "Algemeiner",
+          "author": "Corey Walker",
+          "published": "2026-12-30T03:29:17",
+          "scraped_at": "2026-12-30T09:01:32.330242",
+          "guid": "https://www.algemeiner.com/?p=784977"
+        },
+        {
+          "title": "Poland’s $0 Strategy Against Antisemitism",
+          "description": "The financial table attached to Poland&#8217;s draft strategy against antisemitism contains 144 zeros. It covers public revenue, spending, and balance...",
+          "link": "https://www.algemeiner.com/2026/12/29/polands-0-strategy-against-antisemitism/",
+          "source": "Algemeiner",
+          "author": "Milosz Manasterski",
+          "published": "2026-12-29T18:13:48",
+          "scraped_at": "2026-12-29T19:48:20.727278",
+          "guid": "https://www.algemeiner.com/?p=784914"
+        },
+        {
+          "title": "The Political Identity of the Russian-Speaking Jewish Community in America",
+          "description": "The Jewish community in America cannot be painted with a single political brush. Just like the broader US population, Jews...",
+          "link": "https://www.algemeiner.com/2026/12/28/political-identity-russian-speaking-jewish-community-america/",
+          "source": "Algemeiner",
+          "author": "Mariella Favel",
+          "published": "2026-12-28T18:41:51",
+          "scraped_at": "2026-12-28T20:38:52.046883",
+          "guid": "https://www.algemeiner.com/?p=784870"
+        },
+        {
+          "title": "When Geopolitics Move Faster Than the Mossad",
+          "description": "When Israel&#8217;s covert operation against Hezbollah in Lebanon in September 2024 triggered explosions of thousands of pagers and hundreds of...",
+          "link": "https://www.algemeiner.com/2026/12/28/when-geopolitics-move-faster-than-mossad/",
+          "source": "Algemeiner",
+          "author": "David Adler",
+          "published": "2026-12-28T18:54:48",
+          "scraped_at": "2026-12-28T20:38:52.046863",
+          "guid": "https://www.algemeiner.com/?p=784862"
+        },
+        {
+          "title": "Israel’s Friends in the Middle East: The Voices We Don’t Hear Enough About",
+          "description": "Over the past three years, at pro-Israel gatherings in Germany and elsewhere in Europe, I have repeatedly encountered something that...",
+          "link": "https://www.algemeiner.com/2026/12/28/israels-friends-middle-east-voices-we-dont-hear-enough-about/",
+          "source": "Algemeiner",
+          "author": "Paushali Lass",
+          "published": "2026-12-28T18:59:43",
+          "scraped_at": "2026-12-28T20:38:52.046837",
+          "guid": "https://www.algemeiner.com/?p=784866"
+        },
+        {
+          "title": "Columbia Opens Tel Aviv Center Amid Flurry of Academic Wins for Israel",
+          "description": "Columbia University&#8217;s inauguration of its Global Center in Tel Aviv on Sunday marked the latest in a flurry of positive...",
+          "link": "https://www.algemeiner.com/2026/12/27/columbia-opens-tel-aviv-center-amid-flurry-of-academic-wins-for-israel/",
+          "source": "Algemeiner",
+          "author": "Gabriel Ostrovsky",
+          "published": "2026-12-27T19:13:06",
+          "scraped_at": "2026-12-27T21:56:08.237118",
+          "guid": "https://www.algemeiner.com/?p=784860"
         }
       ]
     },
     "eJewish Philanthropy": {
-      "count": 5,
+      "count": 1,
       "articles": [
         {
-          "title": "When research funding falters, philanthropy can keep Israeli science moving",
-          "description": "When I speak with researchers at Bar-Ilan University these days, the conversation most often turns to a worry that would have been unthinkable only a few years ago: keeping international partnerships alive. Working across borders has long been one of Israeli sciences great strengths. Israeli researchers have teamed up with European universities, institutes and companies... Read More The post When research funding falters, philanthropy can keep Israeli science moving appeared first on eJewishPhilanthropy .",
-          "link": "https://ejewishphilanthropy.com/when-research-funding-falters-philanthropy-can-keep-israeli-science-moving/",
+          "title": "Samueli Foundation invests $30M, provides Orange County moms with $28K in unrestricted cash",
+          "description": "The Bridge Foundation was founded on a simple, yet unconventional idea: When provided with resources, new moms will know what’s best for their kids. The nonprofit’s founder, Holly Fogle, grew up surrounded by poverty in Appalachia, but she also was surrounded by women who knew how to do incredible things with only scraps. In spring... Read More The post Samueli Foundation invests $30M, provides Orange County moms with $28K in unrestricted cash appeared first on eJewishPhilanthropy .",
+          "link": "https://ejewishphilanthropy.com/samueli-foundation-invests-30m-provides-orange-county-moms-with-28k-in-unrestricted-cash/",
           "source": "eJewish Philanthropy",
-          "author": "Randy Spiegel",
-          "published": "2026-12-21T09:35:00",
-          "scraped_at": "2026-12-21T16:40:50.876041",
-          "guid": "https://ejewishphilanthropy.com/?p=184328"
-        },
-        {
-          "title": "The Last Ones Foundation races to record Holocaust survivors’ testimonies as their numbers dwindle",
-          "description": "In January, the Conference on Jewish Material Claims Against Germany estimated that 196,600 Jewish Holocaust survivors were alive, down from 220,000 last year, and in April 2025, the organization projected that 70% of survivors would die within 10 years. “We are very much towards the end,” Leslie Gelrubin Benitah told eJewishPhilanthropy this fall. A Paris-born... Read More The post The Last Ones Foundation races to record Holocaust survivors&#8217; testimonies as their numbers dwindle appeared first on eJewishPhilanthropy .",
-          "link": "https://ejewishphilanthropy.com/the-last-ones-foundation-races-to-record-holocaust-survivors-testimonies-as-their-numbers-dwindle/",
-          "source": "eJewish Philanthropy",
-          "author": "Nira Dayanim",
-          "published": "2026-12-21T12:01:05",
-          "scraped_at": "2026-12-21T16:40:50.875973",
-          "guid": "https://ejewishphilanthropy.com/?p=184344"
-        },
-        {
-          "title": "The preschool test",
-          "description": "Every day school development office eventually organizes itself around two kinds of giving. There is the community campaign: the annual appeal, dinner, raffle, parent ask and alumni mailing. It reaches broadly, generating gifts from $18 to several thousand dollars from people who want to participate but are not yet transformational donors. Then there are major... Read More The post The preschool test appeared first on eJewishPhilanthropy .",
-          "link": "https://ejewishphilanthropy.com/the-preschool-test/",
-          "source": "eJewish Philanthropy",
-          "author": "Jonah Halper",
-          "published": "2026-12-18T14:08:38",
-          "scraped_at": "2026-12-18T18:40:09.682662",
-          "guid": "https://ejewishphilanthropy.com/?p=184273"
-        },
-        {
-          "title": "Who will care for us?",
-          "description": "No one feels qualified enough to take over. I am 81 and need a successor. This answer comes from Sandy L., who leads the chevra kadisha in New Orleans, in a survey Kavod vNichum sent this fall to the volunteer groups that care for the Jewish dead and comfort mourners. Her words were among the... Read More The post Who will care for us? appeared first on eJewishPhilanthropy .",
-          "link": "https://ejewishphilanthropy.com/who-will-care-for-us/",
-          "source": "eJewish Philanthropy",
-          "author": "Sarit Wishnevski",
-          "published": "2026-12-18T14:57:07",
-          "scraped_at": "2026-12-18T18:40:09.682615",
-          "guid": "https://ejewishphilanthropy.com/?p=184286"
-        },
-        {
-          "title": "Your Daily Phil: Poll: Few U.S. Jews identify as Zionists; more aren’t sure",
-          "description": "The post Your Daily Phil: Poll: Few U.S. Jews identify as Zionists; more aren’t sure appeared first on eJewishPhilanthropy .",
-          "link": "https://ejewishphilanthropy.com/your-daily-phil-poll-few-u-s-jews-identify-as-zionists-more-arent-sure/",
-          "source": "eJewish Philanthropy",
-          "author": "EJP",
-          "published": "2026-12-18T16:14:49",
-          "scraped_at": "2026-12-18T18:40:09.682568",
-          "guid": "https://ejewishphilanthropy.com/?p=184305"
+          "author": "Jay Deitcher",
+          "published": "2026-12-29T19:12:59",
+          "scraped_at": "2026-12-29T19:48:06.800220",
+          "guid": "https://ejewishphilanthropy.com/?p=184571"
         }
       ]
     }
   },
   "all_articles": [
     {
-      "title": "Jewish Identity Crisis Poses Greater Threat to Diaspora Jewry Than Antisemitism, Israeli Researchers Warn",
-      "description": "The growing tendency to define Jewish identity through the struggle against antisemitism risks undermining the long-term vitality of Diaspora Jewish...",
-      "link": "https://www.algemeiner.com/2026/12/24/jewish-identity-crisis-poses-greater-threat-diaspora-jewry-antisemitism-israeli-researchers-warn/",
-      "source": "Algemeiner",
-      "author": "Ailin Vilches Arguello",
-      "published": "2026-12-24T21:42:09",
-      "scraped_at": "2026-12-24T21:51:29.679661",
-      "guid": "https://www.algemeiner.com/?p=784741"
-    },
-    {
-      "title": "How to get American Jews to support a one-state solution in two questions",
-      "description": "A new University of Maryland poll of American Jews produced two numbers that raced across social media: a quarter of Jews aged 18 to 34 call themselves anti-Zionist, and nearly two-thirds would choose a single state with full equality for Israelis and Palestinians if two states were off the table. But a closer look at... The post How to get American Jews to support a one-state solution in two questions appeared first on The Forward .",
-      "link": "https://forward.com/opinion/870201/zionist-poll-israel-palestinians-gaza/",
-      "source": "The Forward",
-      "author": "Barak Sella",
-      "published": "2026-12-23T19:49:48",
-      "scraped_at": "2026-12-23T20:28:27.285991",
-      "guid": "https://forward.com/?p=870201"
-    },
-    {
-      "title": "The new survey of Bay Area Jews has a Chabad-sized hole in it",
-      "description": "Jewish Federation Bay Area recently conducted a survey to better understand how our community engages with Jewish life today. In all 58 pages devoted to understanding Jewish life in the Bay Area, the word “Chabad” isn’t mentioned even once. Here’s why that disturbed me. When my family arrived in America from the former Soviet Union [&#8230;]",
-      "link": "https://jweekly.com/2026/12/23/the-new-survey-of-bay-area-jews-has-a-chabad-sized-hole-in-it/",
-      "source": "J. Weekly",
-      "author": "Julia Povlak",
-      "published": "2026-12-23T18:30:00",
-      "scraped_at": "2026-12-23T20:28:19.745702",
-      "guid": "https://jweekly.com/?p=315143"
-    },
-    {
-      "title": "74% of Israelis prefer to remain in Israel, poll finds",
-      "description": "Nearly three-quarters of Israelis would prefer to remain in Israel even if given the opportunity to live and work in a Western country, according to the Israel Democracy Institute’s 2026 Israeli Democracy Index, released on Wednesday. The figure rose to 74% after the Knesset elections, up from 69% in a survey conducted beforehand. In the earlier survey, about 70% of respondents said Israel was a good place to live. Average public trust in state institutions was 35.5%, roughly the same as last year and below the multiyear average of 44.1%. Tensions between the right and left remained the most frequently cited societal divide (48%), while tensions between religious and secular Israelis (24%) surpassed those between Jews and Arabs (21%) for the first time since the index began asking the question in 2012.",
-      "link": "https://www.jns.org/news/israel-news/74-of-israelis-prefer-to-remain-in-israel-poll-finds",
+      "title": "World Jewish population approaches 16 million, study finds",
+      "description": "Approximately 24.8 million people are eligible to immigrate to Israel under the Law of Return.",
+      "link": "https://www.jns.org/news/world/world-jewish-population-approaches-16-million-study-finds",
       "source": "JNS",
       "author": "JNS Staff",
-      "published": "2026-12-23T11:28:33",
-      "scraped_at": "2026-12-23T14:46:01.092116",
-      "guid": "https://www.jns.org/news/israel-news/74-of-israelis-prefer-to-remain-in-israel-poll-finds"
+      "published": "2027-01-01T07:41:13",
+      "scraped_at": "2027-01-01T09:23:01.983659",
+      "guid": "https://www.jns.org/news/world/world-jewish-population-approaches-16-million-study-finds"
     },
     {
-      "title": "Mamdani favored by nearly half of American Jews, says new poll",
-      "description": "Plus, Mamdani’s administration faces an anti-Palestinian discrimination case inherited from his predecessor. -- The post Mamdani favored by nearly half of American Jews, says new poll appeared first on Jewish Telegraphic Agency .",
-      "link": "https://www.jta.org/2026/12/23/ny/mamdani-favored-by-nearly-half-of-american-jews-says-new-poll",
-      "source": "JTA",
-      "author": "New York Jewish Week Staff",
-      "published": "2026-12-23T11:29:29",
-      "scraped_at": "2026-12-23T14:45:51.892474",
-      "guid": "https://www.jta.org/?p=1916178"
-    },
-    {
-      "title": "Herbivores at war and King David for kids: Biblical archaeology's best of 2026",
-      "description": null,
-      "link": "https://www.haaretz.com/archaeology/2026-12-22/ty-article-timeline/warring-herbivores-king-david-for-kids-biblical-archaeology-in-2026/000001a2-9cdf-dc5c-ada3-dfff19b60000",
+      "title": "Global Jewish population reaches 15.9 million in 2026, study finds",
+      "description": "A broader count of people eligible under Israel's Law of Return, including those who do not identify as Jewish, puts the number at 24.78 million – far above the study's 'core Jewish population'",
+      "link": "https://www.haaretz.com/jewish/2027-01-01/ty-article/.premium/global-jewish-population-reaches-15-9-million-in-2026-study-finds/000001a2-ccdb-d607-a7ff-fedf592c0000",
       "source": "Haaretz",
-      "author": "Ruth Schuster",
-      "published": "2026-12-22T20:48:18",
-      "scraped_at": "2026-12-23T01:05:03.868324",
-      "guid": "https://www.haaretz.com/archaeology/2026-12-22/ty-article-timeline/warring-herbivores-king-david-for-kids-biblical-archaeology-in-2026/000001a2-9cdf-dc5c-ada3-dfff19b60000"
+      "author": "Linda Dayan",
+      "published": "2026-12-31T23:13:02",
+      "scraped_at": "2027-01-01T01:13:54.946792",
+      "guid": "https://www.haaretz.com/jewish/2027-01-01/ty-article/.premium/global-jewish-population-reaches-15-9-million-in-2026-study-finds/000001a2-ccdb-d607-a7ff-fedf592c0000"
     },
     {
-      "title": "Jewish Americans see rising anti-Jewish prejudice, split on whether anti-Zionism is antisemitic, poll finds",
-      "description": "The University of Maryland survey also found that respondents viewed Michigan senator-elect Dr. Abdul El-Sayed, New York City Mayor Zohran Mamdani and Sen. Chris Van Hollen more favorably than Senate Minority Leader Chuck Schumer.",
-      "link": "https://www.jns.org/news/u-s-news/jewish-americans-see-rising-anti-jewish-prejudice-split-on-whether-anti-zionism-is-antisemitic-poll-finds",
+      "title": "An AI family tree craze is pushing Europe's archivists to the brink",
+      "description": "A viral trend of using AI to uncover long-lost relatives has taken off in Israel, inundating European Jewish archives with research requests and forcing some to suspend their services",
+      "link": "https://www.haaretz.com/jewish/2026-12-31/ty-article/.premium/an-ai-family-tree-craze-is-pushing-europes-archivists-to-the-brink/000001a2-cc2f-d295-a7ef-deef751a0000",
+      "source": "Haaretz",
+      "author": "Vera Weidenbach",
+      "published": "2026-12-31T14:43:15",
+      "scraped_at": "2026-12-31T19:35:32.571891",
+      "guid": "https://www.haaretz.com/jewish/2026-12-31/ty-article/.premium/an-ai-family-tree-craze-is-pushing-europes-archivists-to-the-brink/000001a2-cc2f-d295-a7ef-deef751a0000"
+    },
+    {
+      "title": "What Israel could learn from Diaspora Jews in 2027",
+      "description": "How does the Judaism young Israelis grow up with compare to the Jewish experience in the Diaspora?",
+      "link": "https://www.haaretz.com/israel-news/haaretz-today/2026-12-31/ty-article/.highlight/what-israel-could-learn-from-diaspora-jews-in-2027/000001a2-cc34-dc56-a5ef-df35a9010000",
+      "source": "Haaretz",
+      "author": "Dahlia Scheindlin",
+      "published": "2026-12-31T18:31:59",
+      "scraped_at": "2026-12-31T19:35:32.571609",
+      "guid": "https://www.haaretz.com/israel-news/haaretz-today/2026-12-31/ty-article/.highlight/what-israel-could-learn-from-diaspora-jews-in-2027/000001a2-cc34-dc56-a5ef-df35a9010000"
+    },
+    {
+      "title": "Even in a sovereign Jewish state, we remain in exile",
+      "description": "A century ago, Gershom Scholem wrote a letter to Franz Rosenzweig that remains relevant today. The letter warned of the dangers in secularizing Hebrew and conflating Zionism with messianism",
+      "link": "https://www.haaretz.com/jewish/2026-12-31/ty-article-magazine/.premium/even-in-a-sovereign-jewish-state-we-remain-in-exile/000001a2-cb38-dde6-a3e6-cf7aed5f0000",
+      "source": "Haaretz",
+      "author": "Delphine Horvilleur",
+      "published": "2026-12-31T15:50:32",
+      "scraped_at": "2026-12-31T19:35:32.571767",
+      "guid": "https://www.haaretz.com/jewish/2026-12-31/ty-article-magazine/.premium/even-in-a-sovereign-jewish-state-we-remain-in-exile/000001a2-cb38-dde6-a3e6-cf7aed5f0000"
+    },
+    {
+      "title": "Israel cut museum funding over low visits despite post-Oct. 7 restrictions",
+      "description": "The Education Ministry froze funding to museums in Israel's north for not meeting required tour hours, despite having banned school trips there after October 7. 'The ministry failed to adjust its eligibility requirements,' one museum director said",
+      "link": "https://www.haaretz.com/israel-news/2026-12-31/ty-article/.premium/israel-cut-museum-funding-over-low-visits-despite-post-oct-7-restrictions/000001a2-cbfc-dde6-a3e6-cffe4a400000",
+      "source": "Haaretz",
+      "author": "Adi Hashmonai",
+      "published": "2026-12-31T16:22:41",
+      "scraped_at": "2026-12-31T19:35:32.571746",
+      "guid": "https://www.haaretz.com/israel-news/2026-12-31/ty-article/.premium/israel-cut-museum-funding-over-low-visits-despite-post-oct-7-restrictions/000001a2-cbfc-dde6-a3e6-cffe4a400000"
+    },
+    {
+      "title": "‘A seed not uprooted’: Palermo to see first synagogue in more than five centuries",
+      "description": "The expulsion of 1492-1493 was intended to bring Jewish life in Sicily to an end. The return of a house of worship reveals the limits of that ambition.",
+      "link": "https://www.jns.org/feature/a-seed-not-uprooted-palermo-to-see-first-synagogue-in-more-than-five-centuries",
       "source": "JNS",
-      "author": "Debra Flax",
-      "published": "2026-12-22T19:37:00",
-      "scraped_at": "2026-12-22T20:14:26.270123",
-      "guid": "https://www.jns.org/news/u-s-news/jewish-americans-see-rising-anti-jewish-prejudice-split-on-whether-anti-zionism-is-antisemitic-poll-finds"
+      "author": "Angelo Leone",
+      "published": "2026-12-31T15:15:00",
+      "scraped_at": "2026-12-31T19:35:25.446659",
+      "guid": "https://www.jns.org/feature/a-seed-not-uprooted-palermo-to-see-first-synagogue-in-more-than-five-centuries"
     },
     {
-      "title": "OPINION | Why rabbis need to start talking about AI",
-      "description": "This story was originally published in the Forward. Click here to get the Forward&#8217;s free email newsletters delivered to your inbox. Warnings about artificial intelligence are everywhere: warnings from AI company executives, dire predictions from computer scientists, and, most recently, an impromptu plea from Timothee Chalamet at the end of last week’s &#8220;Saturday Night Live.&#8221; [&#8230;]",
-      "link": "https://jweekly.com/2026/12/22/why-rabbis-need-to-start-talking-about-ai/",
-      "source": "J. Weekly",
-      "author": "Rabbi Jay Michaelson",
-      "published": "2026-12-22T17:53:32",
-      "scraped_at": "2026-12-22T20:14:12.942608",
-      "guid": "https://jweekly.com/?p=315083"
+      "title": "Israel’s population reaches 10.37 million ahead of 2027",
+      "description": "(JTA) — JERUSALEM — Despite concerns over continuing emigration, Israel’s population grew by 1.7% in 2026, reaching 10.372 million residents, up from a growth rate of 1.4% in 2025, the government announced on Thursday. According to the Central Bureau of Statistics, just over three quarters (7.864 million) of Israel’s population is made up of Jews... The post Israel’s population reaches 10.37 million ahead of 2027 appeared first on The Forward .",
+      "link": "https://forward.com/fast-forward/871368/israels-population-reaches-10-37-million-ahead-of-2027/",
+      "source": "The Forward",
+      "author": "Sam Sokol",
+      "published": "2026-12-31T19:00:50",
+      "scraped_at": "2026-12-31T19:35:18.765859",
+      "guid": "https://forward.com/?p=871368"
     },
     {
-      "title": "This Jewish scholar wants to have a different conversation about antisemitism",
-      "description": "(JTA) — Dov Waxman began thinking about a new book after the 2017 white supremacist rally in Charlottesville, Virginia, and the massacre at the Tree of Life synagogue in Pittsburgh in 2018. He was concerned about the normalization of antisemitism on the right and the rise of white nationalism. But after the Hamas attack on [&#8230;]",
-      "link": "https://jweekly.com/2026/12/22/jewish-scholar-dov-waxman-wants-to-have-a-different-conversation-about-antisemitism/",
-      "source": "J. Weekly",
-      "author": "Andrew Silow-Carroll",
-      "published": "2026-12-22T17:58:53",
-      "scraped_at": "2026-12-22T20:14:12.942556",
-      "guid": "https://jweekly.com/?p=315087"
+      "title": "For young Jews, checking a box on race can be complicated",
+      "description": "People with diverse backgrounds ask whether the label \"white\" tells their whole story. -- The post For young Jews, checking a box on race can be complicated appeared first on Jewish Telegraphic Agency .",
+      "link": "https://www.jta.org/2026/12/31/united-states/for-young-jews-checking-a-box-on-race-can-be-complicated",
+      "source": "JTA",
+      "author": "Leah Perlmutter",
+      "published": "2026-12-31T15:00:00",
+      "scraped_at": "2026-12-31T19:35:16.156146",
+      "guid": "https://www.jta.org/?p=1916467"
     },
     {
-      "title": "Israel signs $778 million deal to secure advanced AI computing capacity",
-      "description": "Israel has signed a six-year agreement worth about 2.59 billion shekels ($778 million) with AI infrastructure company Nebius to provide advanced computing services to academia, industry and the public sector, the Israeli Prime Minister’s Office and Finance Ministry announced on Tuesday. The agreement will provide access to advanced Nvidia graphics processing units (GPUs), with availability expected to begin in November 2027. The infrastructure will operate abroad, with an interim facility in Israel if necessary. The agreement is part of Israel’s national artificial intelligence program, which aims to provide access to 100,000 advanced AI accelerators. Brig. Gen. (res.) Erez Askal, head of the country's National AI Directorate, described the initiative as “a critical milestone in ensuring Israel’s technological sovereignty and ability to act independently.” הודעה משותפת למטה הלאומי לבינה מלאכותית במשרד ראש הממשלה ולאגף החשבת הכללית במשרד האוצר: ישראל מבטיחה גישה לכוח מחשוב מתקדם לבינה מלאכותית עבור האקדמיה, המגזר הציבורי והתעשייה. המטה הלאומי לבינה מלאכותית ואגף החשבת הכללית במשרד האוצר חתמו על הסכם רב-שנתי עם חב' Nebius לאספקת… &mdash; ראש ממשלת ישראל (@IsraeliPM_heb) December 22, 2026",
-      "link": "https://www.jns.org/news/israel-news/israel-signs-778-million-deal-to-secure-advanced-ai-compute",
+      "title": "Cracking the Hebrew code: A language competition goes global",
+      "description": "From Egypt to Japan, students are discovering the intricacies of the Hebrew language as Tel Aviv University expands its annual Hebrew Language Olympiad.",
+      "link": "https://www.jns.org/feature/cracking-the-hebrew-code-a-language-competition-goes-global",
+      "source": "JNS",
+      "author": "Tania Shalom Michaelian",
+      "published": "2026-12-31T07:00:38",
+      "scraped_at": "2026-12-31T11:58:23.115457",
+      "guid": "https://www.jns.org/feature/cracking-the-hebrew-code-a-language-competition-goes-global"
+    },
+    {
+      "title": "Jerusalem seals hint at Hasmonean role in pottery trade",
+      "description": "Israel Antiquities Authority researchers said stamped jar handles unearthed beside the capital suggested state involvement 2,160 years ago.",
+      "link": "https://www.jns.org/news/israel-news/jerusalem-seals-hint-at-hasmonean-role-in-pottery-trade",
+      "source": "JNS",
+      "author": "Joshua Marks",
+      "published": "2026-12-31T10:38:30",
+      "scraped_at": "2026-12-31T11:58:23.115135",
+      "guid": "https://www.jns.org/news/israel-news/jerusalem-seals-hint-at-hasmonean-role-in-pottery-trade"
+    },
+    {
+      "title": "West Bank excavation unearths ancient history – and reignites debate over control",
+      "description": "(JTA) — HYRCANIA, West Bank – Small white sacks filled with sand are stacked neatly on one side of this dusty hilltop. Worn black buckets piled with shards of pottery stand nearby. Among them, men in well-worn work boots and faded jeans, their hands gloved, clear away more dirt and rocks. This is Hyrcania, and... The post West Bank excavation unearths ancient history – and reignites debate over control appeared first on The Forward .",
+      "link": "https://forward.com/fast-forward/871230/west-bank-excavation-unearths-ancient-history-and-reignites-debate-over-control/",
+      "source": "The Forward",
+      "author": "Ruth Eglash",
+      "published": "2026-12-31T10:54:43",
+      "scraped_at": "2026-12-31T11:58:16.605672",
+      "guid": "https://forward.com/?p=871230"
+    },
+    {
+      "title": "West Bank excavation unearths ancient history – and reignites debate over control",
+      "description": "Excavations in the West Bank reveal layers of Jewish, Christian and Islamic history. Critics say the digs are more about bolstering the Jewish narrative. -- The post West Bank excavation unearths ancient history – and reignites debate over control appeared first on Jewish Telegraphic Agency .",
+      "link": "https://www.jta.org/2026/12/31/israel/west-bank-excavation-unearths-ancient-history-and-reignites-debate-over-control",
+      "source": "JTA",
+      "author": "Ruth Eglash",
+      "published": "2026-12-31T10:00:00",
+      "scraped_at": "2026-12-31T11:58:13.798115",
+      "guid": "https://www.jta.org/?p=1916436"
+    },
+    {
+      "title": "The Algemeiner’s 10 Biggest Stories of 2026",
+      "description": "From the historic US-Israeli war against Iran to the global battle against antisemitism, 2026 was a momentous year for Israel...",
+      "link": "https://www.algemeiner.com/2026/12/30/algemeiners-10-biggest-stories-2026/",
+      "source": "Algemeiner",
+      "author": "Gabriel Ostrovsky",
+      "published": "2026-12-31T02:30:49",
+      "scraped_at": "2026-12-31T03:27:22.594725",
+      "guid": "https://www.algemeiner.com/?p=785032"
+    },
+    {
+      "title": "I led the research that sparked debate over Zionism and a one-state solution. Here’s why I trust our findings.",
+      "description": "I am the Principal Investigator of the survey-based study that was challenged in “How to get American Jews to support a one-state solution in two questions.” I welcome the opportunity to engage on the important topic of Jewish Americans’ views on identity, antisemitism, and the Israeli-Palestinian issue. The authors of the piece critique primarily three... The post I led the research that sparked debate over Zionism and a one-state solution. Here’s why I trust our findings. appeared first on The Forward .",
+      "link": "https://forward.com/opinion/871170/zionism-israel-palestinians-equality-umaryland-research/",
+      "source": "The Forward",
+      "author": "Shibley Telhami",
+      "published": "2026-12-30T20:51:42",
+      "scraped_at": "2026-12-30T22:41:14.194726",
+      "guid": "https://forward.com/?p=871170"
+    },
+    {
+      "title": "Israel's brain drain: More academics continue to leave Israel than return",
+      "description": "Nearly 59,000 people who earned degrees in Israel had lived abroad for at least three years. The Weizmann Institute had the highest share of graduates living abroad",
+      "link": "https://www.haaretz.com/israel-news/2026-12-30/ty-article/.premium/israels-brain-drain-more-academics-continue-to-leave-israel-than-return/000001a2-c6c4-df12-a1b2-efc5a6c80000",
+      "source": "Haaretz",
+      "author": "Lior Dattel",
+      "published": "2026-12-30T15:16:02",
+      "scraped_at": "2026-12-30T16:52:11.784351",
+      "guid": "https://www.haaretz.com/israel-news/2026-12-30/ty-article/.premium/israels-brain-drain-more-academics-continue-to-leave-israel-than-return/000001a2-c6c4-df12-a1b2-efc5a6c80000"
+    },
+    {
+      "title": "Palestinian Campaign to Undermine Christian Support for Israel Gains Traction in Western Churches, Report Finds",
+      "description": "A coordinated Palestinian campaign to erode Christian support for Israel is gaining ground within some of the world&#8217;s largest Christian...",
+      "link": "https://www.algemeiner.com/2026/12/29/palestinian-campaign-undermine-christian-support-israel-gains-traction-western-churches-report-finds/",
+      "source": "Algemeiner",
+      "author": "Gabriel Ostrovsky",
+      "published": "2026-12-30T01:53:55",
+      "scraped_at": "2026-12-30T09:01:32.330267",
+      "guid": "https://www.algemeiner.com/?p=784981"
+    },
+    {
+      "title": "Immigration to Israel From France, UK Surges in 2026 Amid Persistently High Antisemitism",
+      "description": "Amid persistently high levels of antisemitism worldwide, immigration to Israel from France and the United Kingdom surged by 41 percent...",
+      "link": "https://www.algemeiner.com/2026/12/29/immigration-israel-france-uk-surges-2026-amid-persistently-high-antisemitism/",
+      "source": "Algemeiner",
+      "author": "Corey Walker",
+      "published": "2026-12-30T03:29:17",
+      "scraped_at": "2026-12-30T09:01:32.330242",
+      "guid": "https://www.algemeiner.com/?p=784977"
+    },
+    {
+      "title": "The expanding Palestinian campaign to dismantle Christian support for Israel",
+      "description": "A coordinated Palestinian effort to influence Western churches is gaining institutional traction, with potentially far-reaching consequences for Israel.",
+      "link": "https://www.jns.org/analysis/the-expanding-palestinian-campaign-to-dismantle-christian-support-for-israel",
+      "source": "JNS",
+      "author": "Alexandra Cohen",
+      "published": "2026-12-30T07:41:20",
+      "scraped_at": "2026-12-30T09:01:30.009250",
+      "guid": "https://www.jns.org/analysis/the-expanding-palestinian-campaign-to-dismantle-christian-support-for-israel"
+    },
+    {
+      "title": "JCFA poll: 72% of Israelis back keeping IDF security zones",
+      "description": "Seventy-two percent of Israelis support keeping buffer zones in Gaza, Lebanon and Syria under Israel Defense Forces control even after hostilities end, according to a survey by the Jerusalem Center for Security and Foreign Affairs (JCFA). Support for maintaining the security zones reached 84% among Jewish Israelis in the survey, which was published on Sunday. Asked about the most important condition for ending the fighting, 57% of respondents cited dismantling terrorist organizations' military capabilities, while just 7% said hostilities should end as soon as possible without conditions. Seventy-two percent expressed little or no confidence in the ability of international forces to keep terror groups from reestablishing themselves near Israel's borders without a permanent IDF presence. JCFA president Dan Diker said that after the Hamas-led Oct. 7, 2023, massacre, \"the Israeli public understands the potential cost of relinquishing security control and relying on external guarantees.\" The survey also found that 59% of Israelis oppose transferring to the Palestinian Authority parts of Area B in Judea and Samaria where no Israeli civilians live, compared with 23% in favor. The poll was conducted on Dec. 23-24 among a representative sample of 701 Jewish and Arab adults, with a maximum sampling error of 3.7 percentage points.",
+      "link": "https://www.jns.org/news/israel-news/jcfa-poll-72-of-israelis-back-keeping-idf-security-zones",
       "source": "JNS",
       "author": "JNS Staff",
-      "published": "2026-12-22T11:27:16",
-      "scraped_at": "2026-12-22T13:36:29.760935",
-      "guid": "https://www.jns.org/news/israel-news/israel-signs-778-million-deal-to-secure-advanced-ai-compute"
+      "published": "2026-12-30T08:05:02",
+      "scraped_at": "2026-12-30T09:01:30.009209",
+      "guid": "https://www.jns.org/news/israel-news/jcfa-poll-72-of-israelis-back-keeping-idf-security-zones"
     },
     {
-      "title": "Nearly half of US Jews live in states projected to lose congressional seats",
-      "description": "New York and California, home to the country’s two largest Jewish populations, could lose as many as six combined seats after the 2030 census.",
-      "link": "https://www.jns.org/news/u-s-news/nearly-half-of-us-jews-live-in-states-projected-to-lose-congressional-seats",
+      "title": "8 fascinating Jewish news stories from 2026 that you might have missed",
+      "description": "(JTA) — Some Jewish stories of the last year have been impossible to miss: the Iran war, AIPAC’s role in the midterms, a change of power in Israel. Thanks to those blockbuster news items, other stories may have slipped under the radar. Here, we draw your attention to eight fascinating stories you might have missed... The post 8 fascinating Jewish news stories from 2026 that you might have missed appeared first on The Forward .",
+      "link": "https://forward.com/fast-forward/871083/8-fascinating-jewish-news-stories-from-2026-that-you-might-have-missed/",
+      "source": "The Forward",
+      "author": "JTA Staff",
+      "published": "2026-12-30T11:10:37",
+      "scraped_at": "2026-12-30T16:51:58.387493",
+      "guid": "https://forward.com/?p=871083"
+    },
+    {
+      "title": "8 fascinating Jewish news stories from 2026 that you might have missed",
+      "description": "Under-the-radar stories about Jewish memory, sports, literature — and one infamous imposter. -- The post 8 fascinating Jewish news stories from 2026 that you might have missed appeared first on Jewish Telegraphic Agency .",
+      "link": "https://www.jta.org/2026/12/30/united-states/8-fascinating-jewish-news-stories-from-2026-that-you-might-have-missed",
+      "source": "JTA",
+      "author": "JTA Staff",
+      "published": "2026-12-30T10:00:00",
+      "scraped_at": "2026-12-30T16:51:55.926727",
+      "guid": "https://www.jta.org/?p=1916556"
+    },
+    {
+      "title": "The forgotten 1066 Muslim pogrom",
+      "description": "The slaughter of the Jews of Granada, Spain, has been erased from public memory.",
+      "link": "https://www.jns.org/opinion/andrew-g-bostom/the-forgotten-1066-muslim-pogrom",
+      "source": "JNS",
+      "author": "Andrew G. Bostom",
+      "published": "2026-12-30T21:45:00",
+      "scraped_at": "2026-12-30T22:41:20.558030",
+      "guid": "https://www.jns.org/opinion/andrew-g-bostom/the-forgotten-1066-muslim-pogrom"
+    },
+    {
+      "title": "'The spirit of our people is in the language'",
+      "description": "As Israel marks Hebrew Language Day, historical documents reveal the ingenuity, arguments and determination behind the transformation of an ancient language into that of a modern Jewish state.",
+      "link": "https://www.jns.org/feature/the-spirit-of-our-people-is-in-the-language",
+      "source": "JNS",
+      "author": "Tania Shalom Michaelian",
+      "published": "2026-12-30T11:50:58",
+      "scraped_at": "2026-12-30T16:52:04.865946",
+      "guid": "https://www.jns.org/feature/the-spirit-of-our-people-is-in-the-language"
+    },
+    {
+      "title": "Rights groups petition High Court against expansion of rabbinical courts into civil matters",
+      "description": "A law passed in March gives Israel's rabbinical courts the authority to arbitrate civil matters. Petitioners claim it would be particularly detrimental to women, members of the LGBTQ community and non-Jewish Israelis",
+      "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-30/ty-article/.premium/rights-groups-challenge-expansion-of-rabbinical-courts-into-civil-matters/000001a2-c6a1-df12-a1b2-efa5900c0000",
+      "source": "Haaretz",
+      "author": "Chen Maanit",
+      "published": "2026-12-30T16:22:41",
+      "scraped_at": "2026-12-30T16:52:11.784238",
+      "guid": "https://www.haaretz.com/israel-news/israel-politics/2026-12-30/ty-article/.premium/rights-groups-challenge-expansion-of-rabbinical-courts-into-civil-matters/000001a2-c6a1-df12-a1b2-efa5900c0000"
+    },
+    {
+      "title": "'Death is suddenly normal': Depression wracks Israeli teens since Gaza war began",
+      "description": "Boys are particularly suffering, as teenagers' sense of well-being worsened last year, a new study says. 'Violence harms children's development of empathy and morality,' one expert notes",
+      "link": "https://www.haaretz.com/science-and-health/2026-12-29/ty-article/death-is-suddenly-normal-depression-wracks-israeli-teens-since-gaza-war/000001a2-c121-d02c-affb-ef2729d60000",
+      "source": "Haaretz",
+      "author": "Ran Shimoni",
+      "published": "2026-12-29T14:28:44",
+      "scraped_at": "2026-12-29T19:48:25.358110",
+      "guid": "https://www.haaretz.com/science-and-health/2026-12-29/ty-article/death-is-suddenly-normal-depression-wracks-israeli-teens-since-gaza-war/000001a2-c121-d02c-affb-ef2729d60000"
+    },
+    {
+      "title": "Israel records 21,127 new immigrants in 2026, down 5%",
+      "description": "A total of 21,127 immigrants arrived in Israel from more than 100 countries in 2026, down 5% from 22,262 last year, according to figures released on Tuesday by the Aliyah and Integration Ministry and the Jewish Agency. Russia led with 5,636 arrivals, followed by France (4,654), the United States and Canada (about 4,150 combined), and Britain (1,159). Immigration from France rose 41%, while arrivals from Britain increased 32%. “In light of rising antisemitism around the world, the State of Israel must prepare to absorb significant waves of aliyah from every corner of the globe,” said Aliyah, Integration and Diaspora Affairs Minister Alex Kushnir.",
+      "link": "https://www.jns.org/news/israel-news/israel-records-21-127-new-immigrants-in-2026-down-5",
+      "source": "JNS",
+      "author": "JNS Staff",
+      "published": "2026-12-29T12:01:32",
+      "scraped_at": "2026-12-29T19:48:18.395267",
+      "guid": "https://www.jns.org/news/israel-news/israel-records-21-127-new-immigrants-in-2026-down-5"
+    },
+    {
+      "title": "Two-thirds of software engineering students in Israeli government training programs are Haredi",
+      "description": "About two-thirds of students in Israeli government-supervised software engineering programs are Haredi, according to an annual employment report published this week by the Kemach Foundation, which promotes Haredi employment. Haredim made up 4,439 of the 6,645 students enrolled in software engineering programs overseen by Israel's Governmental Institute of Technological Education and Training (MAHAT) during the 2025-26 academic year, the report found. Across all MAHAT programs, 11,306 Haredi men and women represented 27.6% of total enrollment, with Haredi women accounting for 47% of all female students. Among the six demographic groups examined, Haredi women had the highest proportion of students qualifying for a professional diploma (83.1%) and of surveyed graduates working in their field of study (72%). The employment rate among Haredi women aged 25 to 66 rose from 51% in 2003 to 81% in 2025, just below the 83% rate among non-Haredi Jewish women.",
+      "link": "https://www.jns.org/news/israel-news/two-thirds-of-software-engineering-students-in-israeli-government-training-programs-are-haredi",
+      "source": "JNS",
+      "author": "JNS Staff",
+      "published": "2026-12-29T08:30:42",
+      "scraped_at": "2026-12-29T12:02:59.190180",
+      "guid": "https://www.jns.org/news/israel-news/two-thirds-of-software-engineering-students-in-israeli-government-training-programs-are-haredi"
+    },
+    {
+      "title": "Israeli classrooms significantly more crowded than OECD average",
+      "description": "Israeli elementary school classes average 27 students, compared with 21 across countries in the Organization for Economic Cooperation and Development (OECD), according to a Knesset Research and Information Center report cited by Ynet on Tuesday. Israeli middle school classes average 30 students, compared with 23 in OECD countries. The averages for European Union countries surveyed are 19 in elementary schools and 21 in middle schools. Some 55% of Israeli middle school students study in classes of more than 30 students, the report found. Classes in secular state middle schools are the most crowded, averaging 31.9 students. The figures remain well above the target set by the Shapira Committee, established in 2023 to examine Israel’s special education system, which recommended reducing regular classes to an average of 19 students.",
+      "link": "https://www.jns.org/news/israel-news/israeli-classrooms-significantly-more-crowded-than-oecd-average",
+      "source": "JNS",
+      "author": "JNS Staff",
+      "published": "2026-12-29T08:33:13",
+      "scraped_at": "2026-12-29T12:02:59.190118",
+      "guid": "https://www.jns.org/news/israel-news/israeli-classrooms-significantly-more-crowded-than-oecd-average"
+    },
+    {
+      "title": "These teens are using AI to study Torah, but not to replace their rabbis",
+      "description": "Aware of the warnings, students are finding ways to incorporate AI without sacrificing the traditions of Jewish learning. -- The post These teens are using AI to study Torah, but not to replace their rabbis appeared first on Jewish Telegraphic Agency .",
+      "link": "https://www.jta.org/2026/12/29/religion/these-teens-are-using-ai-to-study-torah-but-not-to-replace-their-rabbis",
+      "source": "JTA",
+      "author": "Jacob Epstein",
+      "published": "2026-12-29T15:00:00",
+      "scraped_at": "2026-12-29T19:48:09.056786",
+      "guid": "https://www.jta.org/?p=1916245"
+    },
+    {
+      "title": "Samueli Foundation invests $30M, provides Orange County moms with $28K in unrestricted cash",
+      "description": "The Bridge Foundation was founded on a simple, yet unconventional idea: When provided with resources, new moms will know what’s best for their kids. The nonprofit’s founder, Holly Fogle, grew up surrounded by poverty in Appalachia, but she also was surrounded by women who knew how to do incredible things with only scraps. In spring... Read More The post Samueli Foundation invests $30M, provides Orange County moms with $28K in unrestricted cash appeared first on eJewishPhilanthropy .",
+      "link": "https://ejewishphilanthropy.com/samueli-foundation-invests-30m-provides-orange-county-moms-with-28k-in-unrestricted-cash/",
+      "source": "eJewish Philanthropy",
+      "author": "Jay Deitcher",
+      "published": "2026-12-29T19:12:59",
+      "scraped_at": "2026-12-29T19:48:06.800220",
+      "guid": "https://ejewishphilanthropy.com/?p=184571"
+    },
+    {
+      "title": "Watch: Behind the scenes with ‘Slam Frank’",
+      "description": "Andrew Fox and Joel Sinensky’s Slam Frank is a new — real — musical that imagines a Woke 1-era community theater retelling of The Diary of Anne Frank — one that makes her pansexual and LatinX and her fellow attic dwellers a menagerie of marginalized identities: because representation. The provocation is the point and, naturally,... The post Watch: Behind the scenes with &#8216;Slam Frank&#8217; appeared first on The Forward .",
+      "link": "https://forward.com/culture/870936/slam-frank-video-olivia-bernabe/",
+      "source": "The Forward",
+      "author": "PJ Grisar",
+      "published": "2026-12-29T17:26:07",
+      "scraped_at": "2026-12-29T19:48:11.746553",
+      "guid": "https://forward.com/?p=870936"
+    },
+    {
+      "title": "The PA’s false claim of a million years of Palestinian history",
+      "description": "“Judeacation” takes viewers to the heart of Judea and Samaria, where history, faith and modern Israel meet. Hosted by JNS Middle East correspondent Josh Hasten, the series dispels myths and misconceptions about life in the region the world calls the “West Bank,” but which Jews know as the cradle of their civilization. Through on-the-ground reporting and candid conversations with residents, leaders and pioneers, “Judeacation” reveals the truth about the people who live and build in the heart of the Jewish homeland—a place where ancient history and contemporary Zionism intertwine. Each episode offers a look at the realities of Israel’s heartland, countering media bias with firsthand stories of courage, community and connection to the land. Hasten explores topics ranging from security and sovereignty to faith, culture and innovation, spotlighting those shaping Israel’s future from its biblical core. As Hasten often reminds viewers, Jews are called Jews because they come from Judea. And “Judeacation” is where that story continues to unfold. See more at: @JNS_TV and subscribe to our YouTube channel.",
+      "link": "https://www.jns.org/jns-tv/judeacation/the-pas-false-claim-of-a-million-years-of-palestinian-history",
+      "source": "JNS",
+      "author": "Josh Hasten",
+      "published": "2026-12-29T13:29:21",
+      "scraped_at": "2026-12-29T19:48:18.395035",
+      "guid": "https://www.jns.org/jns-tv/judeacation/the-pas-false-claim-of-a-million-years-of-palestinian-history"
+    },
+    {
+      "title": "Who played in the Palestine orchestra?",
+      "description": "Those interested in finding out can buy tickets to one of its concerts. Today, it goes by the name of the Israel Philharmonic Orchestra.",
+      "link": "https://www.jns.org/opinion/max-blankfeld/who-played-in-the-palestine-orchestra",
+      "source": "JNS",
+      "author": "Max Blankfeld",
+      "published": "2026-12-29T07:00:00",
+      "scraped_at": "2026-12-29T12:02:59.190419",
+      "guid": "https://www.jns.org/opinion/max-blankfeld/who-played-in-the-palestine-orchestra"
+    },
+    {
+      "title": "In 1891, Ahad Ha'am warned Jews against provoking 'the wrath of the native inhabitants'",
+      "description": "A century after the death of the father of spiritual Zionism, we revisit the essay in which he condemned Jewish arrogance and violence toward Arabs – and warned of the price Jews would pay",
+      "link": "https://www.haaretz.com/jewish/2026-12-29/ty-article-magazine/.premium/in-1891-ahad-haam-warned-jews-not-to-provoke-wrath-of-the-native-inhabitants/000001a2-c117-dc61-a9fb-f35fc9dc0000",
+      "source": "Haaretz",
+      "author": "Ofer Aderet",
+      "published": "2026-12-29T13:39:13",
+      "scraped_at": "2026-12-29T19:48:25.358128",
+      "guid": "https://www.haaretz.com/jewish/2026-12-29/ty-article-magazine/.premium/in-1891-ahad-haam-warned-jews-not-to-provoke-wrath-of-the-native-inhabitants/000001a2-c117-dc61-a9fb-f35fc9dc0000"
+    },
+    {
+      "title": "My year of reporting on Palestinian life",
+      "description": "Six stories that stayed with me in 2026",
+      "link": "https://www.haaretz.com/middle-east-news/palestinians/2026-12-29/ty-article-magazine/my-year-of-reporting-on-palestinian-life/000001a2-bce0-dcd0-adbf-bcf514c50000",
+      "source": "Haaretz",
+      "author": "Nagham Zbeedat",
+      "published": "2026-12-29T18:04:32",
+      "scraped_at": "2026-12-29T19:48:25.357947",
+      "guid": "https://www.haaretz.com/middle-east-news/palestinians/2026-12-29/ty-article-magazine/my-year-of-reporting-on-palestinian-life/000001a2-bce0-dcd0-adbf-bcf514c50000"
+    },
+    {
+      "title": "Poland’s $0 Strategy Against Antisemitism",
+      "description": "The financial table attached to Poland&#8217;s draft strategy against antisemitism contains 144 zeros. It covers public revenue, spending, and balance...",
+      "link": "https://www.algemeiner.com/2026/12/29/polands-0-strategy-against-antisemitism/",
+      "source": "Algemeiner",
+      "author": "Milosz Manasterski",
+      "published": "2026-12-29T18:13:48",
+      "scraped_at": "2026-12-29T19:48:20.727278",
+      "guid": "https://www.algemeiner.com/?p=784914"
+    },
+    {
+      "title": "Hasbara-maxxing: Israel's risky bid to win over young American conservatives",
+      "description": "Israeli influencers – and the state itself – have bet that they can win back young conservative Americans by borrowing the audiences of online personalities they already watch. There may have been some unforeseen consequences",
+      "link": "https://www.haaretz.com/israel-news/haaretz-today/2026-12-29/ty-article/.highlight/hasbara-maxxing-israels-risky-bid-to-win-over-young-american-conservatives/000001a2-c27b-d02c-affb-ef7f1d670000",
+      "source": "Haaretz",
+      "author": "Grace Gilson",
+      "published": "2026-12-29T18:13:40",
+      "scraped_at": "2026-12-29T19:48:25.357933",
+      "guid": "https://www.haaretz.com/israel-news/haaretz-today/2026-12-29/ty-article/.highlight/hasbara-maxxing-israels-risky-bid-to-win-over-young-american-conservatives/000001a2-c27b-d02c-affb-ef7f1d670000"
+    },
+    {
+      "title": "My son is college-bound. I’d like to know who’s funding his university",
+      "description": "Parents still can’t tell which foreign governments and donors are giving huge sums to American schools.",
+      "link": "https://www.jns.org/opinion/karen-barall/my-son-is-college-bound-id-like-to-know-whos-funding-his-university",
+      "source": "JNS",
+      "author": "Karen Paikin Barall",
+      "published": "2026-12-29T16:00:00",
+      "scraped_at": "2026-12-29T19:48:18.394910",
+      "guid": "https://www.jns.org/opinion/karen-barall/my-son-is-college-bound-id-like-to-know-whos-funding-his-university"
+    },
+    {
+      "title": "New Israeli settlement would 'destroy natural habitats,' environmentalists warn",
+      "description": "Israel's leading environmental nonprofit is demanding that the IDF order a halt to construction work on a new West Bank settlement near Jerusalem, saying it is illegal and threatens one of the region's most unique natural and heritage sites",
+      "link": "https://www.haaretz.com/science-and-health/nature-environment/2026-12-29/ty-article/.premium/new-israeli-settlement-would-destroy-natural-habitats-environmentalists-warn/000001a2-c1ed-dd7b-a3aa-e3ff8f170000",
+      "source": "Haaretz",
+      "author": "Zafrir Rinat",
+      "published": "2026-12-29T17:05:22",
+      "scraped_at": "2026-12-29T19:48:25.358016",
+      "guid": "https://www.haaretz.com/science-and-health/nature-environment/2026-12-29/ty-article/.premium/new-israeli-settlement-would-destroy-natural-habitats-environmentalists-warn/000001a2-c1ed-dd7b-a3aa-e3ff8f170000"
+    },
+    {
+      "title": "Australian Holocaust education initiative expands abroad to combat antisemitism",
+      "description": "A Kindertransport survivor's story brings Holocaust history to primary school students as an Australian royal commission calls for early anti-discrimination education.",
+      "link": "https://www.jns.org/wire/we-are-here-foundation-limited/australian-holocaust-education-initiative-expands-abroad-to-combat-antisemitism-and-other-prejudice",
+      "source": "JNS",
+      "author": null,
+      "published": "2026-12-29T11:23:34",
+      "scraped_at": "2026-12-29T12:02:59.189427",
+      "guid": "https://www.jns.org/wire/we-are-here-foundation-limited/australian-holocaust-education-initiative-expands-abroad-to-combat-antisemitism-and-other-prejudice"
+    },
+    {
+      "title": "2026 was all about Michigan. As a Jewish reporter, I had a front-row seat.",
+      "description": "(JTA) — The reporter wanted to know if I was “family.” It was the afternoon of March 12, and we were standing in a parking lot in West Bloomfield Township, Michigan, near a kosher cafe and a shawarma shop. Just across the street was Temple Israel, where, not two hours before, a man had driven... The post 2026 was all about Michigan. As a Jewish reporter, I had a front-row seat. appeared first on The Forward .",
+      "link": "https://forward.com/opinion/870834/el-sayed-west-bloomfield-michigan-jewish/",
+      "source": "The Forward",
+      "author": "Andrew Lapin",
+      "published": "2026-12-29T11:10:54",
+      "scraped_at": "2026-12-29T12:02:52.723348",
+      "guid": "https://forward.com/?p=870834"
+    },
+    {
+      "title": "These pioneering Jewish women are among the few to be certified as kosher butchers",
+      "description": "On a typical butchering day, Martha Black gathers her chickens in crates around 7 a.m., then scrubs the equipment and shed where they are processed. The shechita begins after the plucker arrives. Once the slaughters are complete and the feathers removed, it will take a half-hour of soaking, an hour of salting to drain the... The post These pioneering Jewish women are among the few to be certified as kosher butchers appeared first on The Forward .",
+      "link": "https://forward.com/news/870846/female-certified-kosher-butchers-shechita/",
+      "source": "The Forward",
+      "author": "Andrea Cooper",
+      "published": "2026-12-29T11:21:58",
+      "scraped_at": "2026-12-29T12:02:52.723289",
+      "guid": "https://forward.com/?p=870846"
+    },
+    {
+      "title": "The IDF's robot revolution: Money-saver or billion-dollar gamble?",
+      "description": "The IDF is launching a new robotics division, aiming to deploy 1,000 autonomous vessels, 10,000 ground robots and one million drones within two years. Will the army's senior command be able to adapt to this new era?",
+      "link": "https://www.haaretz.com/israel-news/israel-security/2026-12-29/ty-article/.premium/the-idfs-robot-revolution-money-saver-or-billion-dollar-gamble/000001a2-bdc8-d02c-affb-bfce8d760000",
+      "source": "Haaretz",
+      "author": "Hagai Amit",
+      "published": "2026-12-28T23:15:38",
+      "scraped_at": "2026-12-29T03:30:10.039370",
+      "guid": "https://www.haaretz.com/israel-news/israel-security/2026-12-29/ty-article/.premium/the-idfs-robot-revolution-money-saver-or-billion-dollar-gamble/000001a2-bdc8-d02c-affb-bfce8d760000"
+    },
+    {
+      "title": "Sally Rooney, Macklemore and 'NAZA': A turbulent year in Israeli culture",
+      "description": "Israeli culture gave us plenty to talk about in 2026: from a documentary that changed the discourse on Gaza to international artists speaking out for and against Israel, and the loss of some of our cultural greats",
+      "link": "https://www.haaretz.com/life/2026-12-28/ty-article-magazine/.premium/sally-rooney-macklemore-and-naza-a-turbulent-year-in-israeli-culture/000001a2-b6ca-da91-afeb-fedf46be0000",
+      "source": "Haaretz",
+      "author": "Haaretz",
+      "published": "2026-12-28T13:36:32",
+      "scraped_at": "2026-12-28T20:38:56.538114",
+      "guid": "https://www.haaretz.com/life/2026-12-28/ty-article-magazine/.premium/sally-rooney-macklemore-and-naza-a-turbulent-year-in-israeli-culture/000001a2-b6ca-da91-afeb-fedf46be0000"
+    },
+    {
+      "title": "Long before 9/11, Israel helped shape American Islamophobia, Rozina Ali says",
+      "description": "For journalist Rozina Ali, author of 'Seasons of Fury,' the current wave of anti-Muslim hate cannot be understood without examining decades of U.S. policies targeting Palestinians and their supporters",
+      "link": "https://www.haaretz.com/us-news/2026-12-28/ty-article-magazine/.premium/long-before-9-11-israel-helped-shape-american-islamophobia-rozina-ali-says/000001a2-b9e1-df37-aff6-bbf300230000",
+      "source": "Haaretz",
+      "author": "Etan Nechin",
+      "published": "2026-12-28T19:27:22",
+      "scraped_at": "2026-12-28T20:38:56.537872",
+      "guid": "https://www.haaretz.com/us-news/2026-12-28/ty-article-magazine/.premium/long-before-9-11-israel-helped-shape-american-islamophobia-rozina-ali-says/000001a2-b9e1-df37-aff6-bbf300230000"
+    },
+    {
+      "title": "The Political Identity of the Russian-Speaking Jewish Community in America",
+      "description": "The Jewish community in America cannot be painted with a single political brush. Just like the broader US population, Jews...",
+      "link": "https://www.algemeiner.com/2026/12/28/political-identity-russian-speaking-jewish-community-america/",
+      "source": "Algemeiner",
+      "author": "Mariella Favel",
+      "published": "2026-12-28T18:41:51",
+      "scraped_at": "2026-12-28T20:38:52.046883",
+      "guid": "https://www.algemeiner.com/?p=784870"
+    },
+    {
+      "title": "When Geopolitics Move Faster Than the Mossad",
+      "description": "When Israel&#8217;s covert operation against Hezbollah in Lebanon in September 2024 triggered explosions of thousands of pagers and hundreds of...",
+      "link": "https://www.algemeiner.com/2026/12/28/when-geopolitics-move-faster-than-mossad/",
+      "source": "Algemeiner",
+      "author": "David Adler",
+      "published": "2026-12-28T18:54:48",
+      "scraped_at": "2026-12-28T20:38:52.046863",
+      "guid": "https://www.algemeiner.com/?p=784862"
+    },
+    {
+      "title": "Israel’s Friends in the Middle East: The Voices We Don’t Hear Enough About",
+      "description": "Over the past three years, at pro-Israel gatherings in Germany and elsewhere in Europe, I have repeatedly encountered something that...",
+      "link": "https://www.algemeiner.com/2026/12/28/israels-friends-middle-east-voices-we-dont-hear-enough-about/",
+      "source": "Algemeiner",
+      "author": "Paushali Lass",
+      "published": "2026-12-28T18:59:43",
+      "scraped_at": "2026-12-28T20:38:52.046837",
+      "guid": "https://www.algemeiner.com/?p=784866"
+    },
+    {
+      "title": "Ed Dept bars American Psychological Association commission from accrediting new programs amid Jew-hatred concerns",
+      "description": "Jewish psychologists who reported “rampant and systemic antisemitism were subjected to further harassment and retaliation, and the commission repeatedly failed to address our concerns,” stated Kenneth Marcus of the Brandeis Center.",
+      "link": "https://www.jns.org/news/u-s-news/ed-dept-bars-american-psychological-association-commission-from-accrediting-new-programs-amid-jew-hatred-concerns",
       "source": "JNS",
       "author": "Rikki Zagelbaum",
-      "published": "2026-12-21T16:49:01",
-      "scraped_at": "2026-12-21T23:28:52.776453",
-      "guid": "https://www.jns.org/news/u-s-news/nearly-half-of-us-jews-live-in-states-projected-to-lose-congressional-seats"
+      "published": "2026-12-28T19:15:46",
+      "scraped_at": "2026-12-28T20:38:49.712786",
+      "guid": "https://www.jns.org/news/u-s-news/ed-dept-bars-american-psychological-association-commission-from-accrediting-new-programs-amid-jew-hatred-concerns"
     },
     {
-      "title": "Report finds 64% of Jewish med students targets of Jew-hatred on campus, just 44% trust schools to respond correctly",
-      "description": "“The consequences could extend far beyond the classroom and directly into patient care,” Liora Rez of StopAntisemitism told JNS.",
-      "link": "https://www.jns.org/news/u-s-news/report-finds-64-of-jewish-med-students-targets-of-jew-hatred-on-campus-just-44-trust-schools-to-respond-correctly",
+      "title": "Jewish Foundation for the Righteous to distribute over $300k to 51 Righteous Gentiles",
+      "description": "The foundation has provided more than $46.5 million to an estimated 3,600 recipients in over 34 countries.",
+      "link": "https://www.jns.org/news/world/jewish-foundation-for-the-righteous-to-distribute-over-300k-to-51-righteous-gentiles",
       "source": "JNS",
-      "author": "Aaron Bandler",
-      "published": "2026-12-21T15:35:07",
-      "scraped_at": "2026-12-21T16:41:03.063666",
-      "guid": "https://www.jns.org/news/u-s-news/report-finds-64-of-jewish-med-students-targets-of-jew-hatred-on-campus-just-44-trust-schools-to-respond-correctly"
+      "author": "JNS Staff",
+      "published": "2026-12-28T19:26:45",
+      "scraped_at": "2026-12-28T20:38:49.712762",
+      "guid": "https://www.jns.org/news/world/jewish-foundation-for-the-righteous-to-distribute-over-300k-to-51-righteous-gentiles"
     },
     {
-      "title": "Defying trend below the border, young Canadian Jews more likely to identify as 'Zionist'",
-      "description": "A survey published by several liberal Jewish organizations found that 75 percent of Canadian Jews remain attached to Israel but support sanctions against violent West Bank settlers and far-right politicians",
-      "link": "https://www.haaretz.com/jewish/diaspora/2026-12-21/ty-article/.premium/young-canadian-jews-more-likely-to-identify-as-zionist-poll-finds/000001a2-986a-d9ec-afe7-d9fe062a0000",
-      "source": "Haaretz",
-      "author": "Judy Maltz",
-      "published": "2026-12-21T14:07:57",
-      "scraped_at": "2026-12-21T16:41:09.859176",
-      "guid": "https://www.haaretz.com/jewish/diaspora/2026-12-21/ty-article/.premium/young-canadian-jews-more-likely-to-identify-as-zionist-poll-finds/000001a2-986a-d9ec-afe7-d9fe062a0000"
-    },
-    {
-      "title": "When research funding falters, philanthropy can keep Israeli science moving",
-      "description": "When I speak with researchers at Bar-Ilan University these days, the conversation most often turns to a worry that would have been unthinkable only a few years ago: keeping international partnerships alive. Working across borders has long been one of Israeli sciences great strengths. Israeli researchers have teamed up with European universities, institutes and companies... Read More The post When research funding falters, philanthropy can keep Israeli science moving appeared first on eJewishPhilanthropy .",
-      "link": "https://ejewishphilanthropy.com/when-research-funding-falters-philanthropy-can-keep-israeli-science-moving/",
-      "source": "eJewish Philanthropy",
-      "author": "Randy Spiegel",
-      "published": "2026-12-21T09:35:00",
-      "scraped_at": "2026-12-21T16:40:50.876041",
-      "guid": "https://ejewishphilanthropy.com/?p=184328"
-    },
-    {
-      "title": "The Last Ones Foundation races to record Holocaust survivors’ testimonies as their numbers dwindle",
-      "description": "In January, the Conference on Jewish Material Claims Against Germany estimated that 196,600 Jewish Holocaust survivors were alive, down from 220,000 last year, and in April 2025, the organization projected that 70% of survivors would die within 10 years. “We are very much towards the end,” Leslie Gelrubin Benitah told eJewishPhilanthropy this fall. A Paris-born... Read More The post The Last Ones Foundation races to record Holocaust survivors&#8217; testimonies as their numbers dwindle appeared first on eJewishPhilanthropy .",
-      "link": "https://ejewishphilanthropy.com/the-last-ones-foundation-races-to-record-holocaust-survivors-testimonies-as-their-numbers-dwindle/",
-      "source": "eJewish Philanthropy",
-      "author": "Nira Dayanim",
-      "published": "2026-12-21T12:01:05",
-      "scraped_at": "2026-12-21T16:40:50.875973",
-      "guid": "https://ejewishphilanthropy.com/?p=184344"
-    },
-    {
-      "title": "Reptiles, dentists and stabbed Neanderthals: A review of 2026 in human evolution",
-      "description": "Sahelanthropus is outed as a hominin, Homo erectus turns out to have a sense of wonder and attraction for Denisovans. But then who didn't",
-      "link": "https://www.haaretz.com/archaeology/2026-12-20/ty-article-timeline/snakes-dentists-and-stabbed-neanderthals-2026-in-human-evolution/000001a2-92d9-de99-a1bb-96f905340000",
-      "source": "Haaretz",
-      "author": "Ruth Schuster",
-      "published": "2026-12-20T18:45:57",
-      "scraped_at": "2026-12-20T20:29:33.470005",
-      "guid": "https://www.haaretz.com/archaeology/2026-12-20/ty-article-timeline/snakes-dentists-and-stabbed-neanderthals-2026-in-human-evolution/000001a2-92d9-de99-a1bb-96f905340000"
-    },
-    {
-      "title": "Jewish scholar Dov Waxman wants to have a different conversation about antisemitism",
-      "description": "(JTA) — Dov Waxman began thinking about a new book after the 2017 white supremacist rally in Charlottesville, Virginia, and the massacre at the Tree of Life synagogue in Pittsburgh in 2018. He was concerned about the normalization of antisemitism on the right and the rise of white nationalism. But after the Hamas attack on... The post Jewish scholar Dov Waxman wants to have a different conversation about antisemitism appeared first on The Forward .",
-      "link": "https://forward.com/fast-forward/869619/jewish-scholar-dov-waxman-wants-to-have-a-different-conversation-about-antisemitism/",
-      "source": "The Forward",
-      "author": "Andrew Silow-Carroll",
-      "published": "2026-12-20T12:23:45",
-      "scraped_at": "2026-12-20T16:56:19.124483",
-      "guid": "https://forward.com/?p=869619"
-    },
-    {
-      "title": "Jewish scholar Dov Waxman wants to have a different conversation about antisemitism",
-      "description": "A new book challenges a communal narrative that defines anti-Zionism as Jew-hatred. -- The post Jewish scholar Dov Waxman wants to have a different conversation about antisemitism appeared first on Jewish Telegraphic Agency .",
-      "link": "https://www.jta.org/2026/12/20/ideas/jewish-scholar-dov-waxman-wants-to-have-a-different-conversation-about-antisemitism",
+      "title": "Columbia University held its first event at its newly opened Tel Aviv Center",
+      "description": "Plus, a 9-year-old Jewish DJ who loves Omer Adam. -- The post Columbia University held its first event at its newly opened Tel Aviv Center appeared first on Jewish Telegraphic Agency .",
+      "link": "https://www.jta.org/2026/12/28/ny/columbia-university-held-its-first-event-at-its-newly-opened-tel-aviv-center",
       "source": "JTA",
-      "author": "Andrew Silow-Carroll",
-      "published": "2026-12-20T11:45:00",
-      "scraped_at": "2026-12-20T16:56:16.619483",
-      "guid": "https://www.jta.org/?p=1915207"
+      "author": "New York Jewish Week Staff",
+      "published": "2026-12-28T21:45:00",
+      "scraped_at": "2026-12-29T03:29:54.147442",
+      "guid": "https://www.jta.org/?p=1916503"
     },
     {
-      "title": "Reform Judaism is moving the goalposts on Israel, but is that enough?",
-      "description": "(JTA) — PHILADELPHIA – Staring down an existential question in the Reform movement, Rabbi Lindsey Danziger invoked a famous Talmudic rivalry. Rabbi Yochanan and Resh Lakish were scholars whose spirited disagreement brought them to a deeper understanding of the Torah, Danziger said, addressing the plenary at the Union for Reform Judaism’s 2026 Biennial conference. Danziger,... The post Reform Judaism is moving the goalposts on Israel, but is that enough? appeared first on The Forward .",
-      "link": "https://forward.com/fast-forward/869580/reform-judaism-is-moving-the-goalposts-on-israel-but-is-that-enough/",
+      "title": "Who will be tapped as the next chief rabbi of the United Kingdom?",
+      "description": "With British Jews facing unprecedented questions and fears about their future, whoever follows Chief Rabbi Ephraim Mirvis is likely to face a challenge few would envy.",
+      "link": "https://www.jns.org/opinion/marcus-dysch/who-will-be-tapped-as-the-next-chief-rabbi-of-the-united-kingdom",
+      "source": "JNS",
+      "author": "Marcus Dysch",
+      "published": "2026-12-28T21:00:00",
+      "scraped_at": "2026-12-29T03:30:03.138551",
+      "guid": "https://www.jns.org/opinion/marcus-dysch/who-will-be-tapped-as-the-next-chief-rabbi-of-the-united-kingdom"
+    },
+    {
+      "title": "IDF establishes fourth branch aimed at Robotics, AI",
+      "description": "The military aims to have one million drones, 10,000 robots and around 1,000 unmanned naval vessels within two years.",
+      "link": "https://www.jns.org/news/israel-news/idf-establishes-fourth-branch-aimed-at-robotics-ai",
+      "source": "JNS",
+      "author": "JNS Staff",
+      "published": "2026-12-28T18:08:03",
+      "scraped_at": "2026-12-28T20:38:49.712888",
+      "guid": "https://www.jns.org/news/israel-news/idf-establishes-fourth-branch-aimed-at-robotics-ai"
+    },
+    {
+      "title": "Why does the idea of separating the art from the artist apply only to antisemitism?",
+      "description": "The controversy over author J.K. Rowling’s views on transgender people underlines an egregious double standard.",
+      "link": "https://www.jns.org/opinion/stuart-n-brotman/why-does-the-idea-of-separating-the-art-from-the-artist-apply-only-to-antisemitism",
+      "source": "JNS",
+      "author": "Stuart N. Brotman",
+      "published": "2026-12-28T20:00:00",
+      "scraped_at": "2026-12-28T20:38:49.712680",
+      "guid": "https://www.jns.org/opinion/stuart-n-brotman/why-does-the-idea-of-separating-the-art-from-the-artist-apply-only-to-antisemitism"
+    },
+    {
+      "title": "Why 2026 was the year of the Jewish Turing Test",
+      "description": "The eyes follow us: blue, unblinking, impossibly wide. They’re the irises of Elizabeth Holmes, and they seem somehow both more and less than human. The poster for Nathan Fielder and Lance Oppenheim’s You Can See Everything, a documentary investigation into Holmes’ multi-billion dollar deception, adorning countless subway walls and movie theater facades seemed ubiquitous in... The post Why 2026 was the year of the Jewish Turing Test appeared first on The Forward .",
+      "link": "https://forward.com/culture/film-tv/869841/jewish-turing-test-nathan-fielder-ai/",
+      "source": "The Forward",
+      "author": "PJ Grisar",
+      "published": "2026-12-28T20:01:41",
+      "scraped_at": "2026-12-28T20:38:43.212285",
+      "guid": "https://forward.com/?p=869841"
+    },
+    {
+      "title": "The essential Haaretz interviews of 2026",
+      "description": "This year, Haaretz questioned writers, historians, activists and politicians on the ways they think Israel is broken, how to begin its repair, and what is changing about Jewish life. Here are 12 conversations worth revisiting",
+      "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-27/ty-article-magazine/the-essential-haaretz-interviews-of-2026/000001a2-b696-df37-aff6-bfb69bbc0000",
+      "source": "Haaretz",
+      "author": "Haaretz",
+      "published": "2026-12-27T16:01:12",
+      "scraped_at": "2026-12-28T09:25:53.885086",
+      "guid": "https://www.haaretz.com/israel-news/israel-politics/2026-12-27/ty-article-magazine/the-essential-haaretz-interviews-of-2026/000001a2-b696-df37-aff6-bfb69bbc0000"
+    },
+    {
+      "title": "Avigdor Liberman is wrong about the Jewish Diaspora",
+      "description": "Jerusalem should treat the defense of Jewish communities worldwide as a national objective.",
+      "link": "https://www.jns.org/opinion/daniel-rosen/avigdor-liberman-is-wrong-about-the-jewish-diaspora",
+      "source": "JNS",
+      "author": "Daniel Rosen",
+      "published": "2026-12-28T06:30:00",
+      "scraped_at": "2026-12-28T09:25:47.262217",
+      "guid": "https://www.jns.org/opinion/daniel-rosen/avigdor-liberman-is-wrong-about-the-jewish-diaspora"
+    },
+    {
+      "title": "Columbia Opens Tel Aviv Center Amid Flurry of Academic Wins for Israel",
+      "description": "Columbia University&#8217;s inauguration of its Global Center in Tel Aviv on Sunday marked the latest in a flurry of positive...",
+      "link": "https://www.algemeiner.com/2026/12/27/columbia-opens-tel-aviv-center-amid-flurry-of-academic-wins-for-israel/",
+      "source": "Algemeiner",
+      "author": "Gabriel Ostrovsky",
+      "published": "2026-12-27T19:13:06",
+      "scraped_at": "2026-12-27T21:56:08.237118",
+      "guid": "https://www.algemeiner.com/?p=784860"
+    },
+    {
+      "title": "Israel’s enemy within: Tel Aviv rioters show the perils of Jewish political Messianism",
+      "description": "Imagine the insurrectionists of Jan. 6, 2021, storming the United States Capitol bearing not only American, Confederate and MAGA flags but also bright yellow banners featuring a crown and the word “Messiah,” proclaiming the Second Coming of Christ. Amid the bonfires and burning cars on Tel Aviv’s streets and highways during these three weekends of... The post Israel’s enemy within: Tel Aviv rioters show the perils of Jewish political Messianism appeared first on The Forward .",
+      "link": "https://forward.com/opinion/870630/israel-riots-chabad-political-messianic-nationalism/",
+      "source": "The Forward",
+      "author": "Allan Nadler",
+      "published": "2026-12-27T17:54:40",
+      "scraped_at": "2026-12-27T21:55:59.300004",
+      "guid": "https://forward.com/?p=870630"
+    },
+    {
+      "title": "Netanyahu still believes he can survive by dividing Jews. Here’s one way to prove him wrong.",
+      "description": "I am the son of Holocaust survivors, raised in Yiddish in the Bronx. I spent my teenage years in Israel, performing on its many stages while studying mathematics and physics. I came home in 1977 with the country in my bones. In my parents&#8217; house, Israel was never Republican or Democrat. It was a miracle.... The post Netanyahu still believes he can survive by dividing Jews. Here&#8217;s one way to prove him wrong. appeared first on The Forward .",
+      "link": "https://forward.com/opinion/870546/netanyahu-israel-american-jews-diaspora/",
+      "source": "The Forward",
+      "author": "Avi Hoffman",
+      "published": "2026-12-27T12:31:58",
+      "scraped_at": "2026-12-27T17:50:25.747456",
+      "guid": "https://forward.com/?p=870546"
+    },
+    {
+      "title": "Netanyahu is bringing Israel to the brink of civil war – and that is the plan",
+      "description": "The rioting now unfolding in Israel is not fundamentally about hatred of Arabs but a campaign by Benjamin Netanyahu to frighten the government that emerged from the Oct. 27 election into forgoing its victory and handing power back to him. The racism that has been cultivated in substantial parts of the Israeli right is simply... The post Netanyahu is bringing Israel to the brink of civil war – and that is the plan appeared first on The Forward .",
+      "link": "https://forward.com/opinion/870561/israel-civil-war-netanyahu-eisenkot/",
+      "source": "The Forward",
+      "author": "Dan Perry",
+      "published": "2026-12-27T12:45:14",
+      "scraped_at": "2026-12-27T17:50:25.747417",
+      "guid": "https://forward.com/?p=870561"
+    },
+    {
+      "title": "The truth about the demonstrations",
+      "description": "The portrayal of Israelis protesting the Eisenkot government as a dangerous, almost fascist mob is the latest expression of a familiar campaign to demonize Israel and the Jewish people.",
+      "link": "https://www.jns.org/opinion/column/fiamma-nirenstein/the-truth-about-the-demonstrations",
+      "source": "JNS",
+      "author": "Fiamma Nirenstein",
+      "published": "2026-12-27T18:12:59",
+      "scraped_at": "2026-12-27T21:56:05.941187",
+      "guid": "https://www.jns.org/opinion/column/fiamma-nirenstein/the-truth-about-the-demonstrations"
+    },
+    {
+      "title": "In Israel, court gossip still reigns supreme",
+      "description": "People's emotional attachment to groups is stronger than their intellectual attachment to ideas. So we focus on court politics as key decisions are made over our heads",
+      "link": "https://www.haaretz.com/opinion/2026-12-27/ty-article-opinion/.premium/in-israel-court-gossip-still-reigns-supreme/000001a2-2c8c-d839-a9bf-2eacf1700000",
+      "source": "Haaretz",
+      "author": "Shay Aspril",
+      "published": "2026-12-27T13:46:03",
+      "scraped_at": "2026-12-27T17:50:39.501033",
+      "guid": "https://www.haaretz.com/opinion/2026-12-27/ty-article-opinion/.premium/in-israel-court-gossip-still-reigns-supreme/000001a2-2c8c-d839-a9bf-2eacf1700000"
+    },
+    {
+      "title": "The setting might look Swiss, but the settler rioters are pure Israeli",
+      "description": "If anything explains why Israeli society accepts violence against Palestinians, it's that it makes possible a Switzerland or Tuscany in the Land of the Bible",
+      "link": "https://www.haaretz.com/opinion/2026-12-27/ty-article-opinion/.premium/the-setting-might-look-swiss-but-the-settler-rioters-are-pure-israeli/000001a2-b806-da91-afeb-f89fbaa80000",
+      "source": "Haaretz",
+      "author": "Amira Hass",
+      "published": "2026-12-27T17:18:13",
+      "scraped_at": "2026-12-27T17:50:39.500913",
+      "guid": "https://www.haaretz.com/opinion/2026-12-27/ty-article-opinion/.premium/the-setting-might-look-swiss-but-the-settler-rioters-are-pure-israeli/000001a2-b806-da91-afeb-f89fbaa80000"
+    },
+    {
+      "title": "Diaspora Jews could help revive Israel’s struggling housing market",
+      "description": "Rising antisemitism is prompting more Jews to consider aliyah, creating what industry leaders see as a major economic and Zionist opportunity.",
+      "link": "https://www.jns.org/feature/diaspora-jews-could-help-revive-israels-struggling-housing-market",
+      "source": "JNS",
+      "author": "Golan Tal",
+      "published": "2026-12-27T14:23:01",
+      "scraped_at": "2026-12-27T17:50:32.347413",
+      "guid": "https://www.jns.org/feature/diaspora-jews-could-help-revive-israels-struggling-housing-market"
+    },
+    {
+      "title": "The essential Haaretz interviews of 2026",
+      "description": "This year, Haaretz questioned writers, historians, activists and politicians on the ways they think Israel is broken, how to begin its repair, and what is changing about Jewish life. Here are 12 conversations worth revisiting",
+      "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-27/ty-article-magazine/.premium/the-essential-haaretz-interviews-of-2026/000001a2-b696-df37-aff6-bfb69bbc0000",
+      "source": "Haaretz",
+      "author": "Haaretz",
+      "published": "2026-12-27T16:01:12",
+      "scraped_at": "2026-12-27T17:50:39.500999",
+      "guid": "https://www.haaretz.com/israel-news/israel-politics/2026-12-27/ty-article-magazine/.premium/the-essential-haaretz-interviews-of-2026/000001a2-b696-df37-aff6-bfb69bbc0000"
+    },
+    {
+      "title": "'Blatant erasure of Palestinian history': The battle playing out on Hebrew Wikipedia",
+      "description": "A new study reveals how Hebrew Wikipedia editors erased references to destroyed Palestinian villages, replaced the term 'Palestinians' with 'Arabs' and voted down academic sources",
+      "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-27/ty-article-magazine/.premium/blatant-erasure-of-palestinian-history-the-battle-waged-on-hebrew-wikipedia/000001a2-8370-d571-a7ff-eb7c8a800000",
+      "source": "Haaretz",
+      "author": "Ofer Aderet",
+      "published": "2026-12-27T00:27:42",
+      "scraped_at": "2026-12-27T04:40:23.965785",
+      "guid": "https://www.haaretz.com/israel-news/israel-politics/2026-12-27/ty-article-magazine/.premium/blatant-erasure-of-palestinian-history-the-battle-waged-on-hebrew-wikipedia/000001a2-8370-d571-a7ff-eb7c8a800000"
+    },
+    {
+      "title": "Holocaust survivor, logotherapy pioneer David Guttmann dies at 94",
+      "description": "Prof. David Guttmann, a Holocaust survivor and internationally renowned expert in logotherapy, died on Saturday at the age of 94. A former head of the University of Haifa’s School of Social Work, he was a close friend and colleague of psychiatrist Viktor Frankl, who founded logotherapy, a form of psychotherapy centered on the search for meaning. Guttmann helped pioneer the approach in Israel. Born in Hungary in 1932, Guttmann survived the Holocaust in the Budapest ghetto. In 1947, he was a passenger on the Exodus , the ship of Jewish refugees that the British turned back. He immigrated to Israel the following year. He is survived by his partner, Michal Yahalom, and two children, Ziv and Nirit. His funeral will take place on Sunday at Haifa's Sde Yehoshua Cemetery.",
+      "link": "https://www.jns.org/news/israel-news/holocaust-survivor-logotherapy-pioneer-david-guttmann-dies-at-94",
+      "source": "JNS",
+      "author": "JNS Staff",
+      "published": "2026-12-27T09:37:04",
+      "scraped_at": "2026-12-27T11:37:41.812384",
+      "guid": "https://www.jns.org/news/israel-news/holocaust-survivor-logotherapy-pioneer-david-guttmann-dies-at-94"
+    },
+    {
+      "title": "American Psychological Association barred from accrediting new programs after antisemitism investigation",
+      "description": "(JTA) — The U.S. Department of Education imposed significant restrictions on the American Psychological Association’s accreditation commission after a lengthy antisemitism investigation into the organization, though it found no basis to suspend federal recognition of the commission. Announcing his decision, Under Secretary of Education Nicholas Kent wrote in a Dec. 23 letter to the APA... The post American Psychological Association barred from accrediting new programs after antisemitism investigation appeared first on The Forward .",
+      "link": "https://forward.com/fast-forward/870381/american-psychological-association-barred-from-accrediting-new-programs-after-antisemitism-investigation/",
       "source": "The Forward",
       "author": "Micah Arenstein",
-      "published": "2026-12-18T21:57:07",
-      "scraped_at": "2026-12-18T22:39:10.167982",
-      "guid": "https://forward.com/?p=869580"
+      "published": "2026-12-26T11:10:43",
+      "scraped_at": "2026-12-26T15:33:03.113982",
+      "guid": "https://forward.com/?p=870381"
     },
     {
-      "title": "Reform Judaism is grappling with wider viewpoints on Israel. Some members say it’s not enough.",
-      "description": "A conference that promised viewpoint diversity had dozens of sessions about Israel, but did not feature any non-Zionists. -- The post Reform Judaism is grappling with wider viewpoints on Israel. Some members say it’s not enough. appeared first on Jewish Telegraphic Agency .",
-      "link": "https://www.jta.org/2026/12/18/united-states/reform-judaism-is-grappling-with-wider-viewpoints-on-israel-some-members-say-its-not-enough",
-      "source": "JTA",
-      "author": "Micah Arenstein",
-      "published": "2026-12-18T20:35:09",
-      "scraped_at": "2026-12-18T22:39:07.544903",
-      "guid": "https://www.jta.org/?p=1915836"
-    },
-    {
-      "title": "Naftali Bennett only ever offered Israel paralysis",
-      "description": "The unity government he wanted would have faltered in forming a state commission of inquiry into October 7, halting the judicial coup and fighting Jewish terror in the West Bank",
-      "link": "https://www.haaretz.com/opinion/2026-12-18/ty-article-opinion/.premium/naftali-bennett-only-ever-offered-israel-paralysis/000001a2-884c-d92c-a9e3-dacf3c9f0000",
+      "title": "Coexistence? Documentary series explores what life is really like in Israel's Jewish-Arab cities",
+      "description": "A new documentary series traces nearly nine decades of Jewish-Arab life in Israel's mixed cities. 'What gets in the way are wars and politicians,' says one of its co-directors",
+      "link": "https://www.haaretz.com/life/2026-12-26/ty-article-magazine/.highlight/coexistence-docu-series-explores-what-life-is-really-like-in-jewish-arab-cities/000001a2-ac30-da8c-a9e3-fefe29410000",
       "source": "Haaretz",
-      "author": "Sami Peretz",
-      "published": "2026-12-18T14:43:36",
-      "scraped_at": "2026-12-18T18:40:28.162174",
-      "guid": "https://www.haaretz.com/opinion/2026-12-18/ty-article-opinion/.premium/naftali-bennett-only-ever-offered-israel-paralysis/000001a2-884c-d92c-a9e3-dacf3c9f0000"
+      "author": "Sheren Falah Saab",
+      "published": "2026-12-26T05:51:54",
+      "scraped_at": "2026-12-26T08:28:53.925532",
+      "guid": "https://www.haaretz.com/life/2026-12-26/ty-article-magazine/.highlight/coexistence-docu-series-explores-what-life-is-really-like-in-jewish-arab-cities/000001a2-ac30-da8c-a9e3-fefe29410000"
     },
     {
-      "title": "The preschool test",
-      "description": "Every day school development office eventually organizes itself around two kinds of giving. There is the community campaign: the annual appeal, dinner, raffle, parent ask and alumni mailing. It reaches broadly, generating gifts from $18 to several thousand dollars from people who want to participate but are not yet transformational donors. Then there are major... Read More The post The preschool test appeared first on eJewishPhilanthropy .",
-      "link": "https://ejewishphilanthropy.com/the-preschool-test/",
-      "source": "eJewish Philanthropy",
-      "author": "Jonah Halper",
-      "published": "2026-12-18T14:08:38",
-      "scraped_at": "2026-12-18T18:40:09.682662",
-      "guid": "https://ejewishphilanthropy.com/?p=184273"
+      "title": "Israel's forests are drying up. A plan to save them will transform the landscape",
+      "description": "Roughly one million pine trees died in 2025 amid severe drought and heat waves. A $90 million, decade-long plan aims to create sparser, more diverse forests better equipped to withstand climate change",
+      "link": "https://www.haaretz.com/israel-news/2026-12-26/ty-article-magazine/.premium/israels-forests-are-drying-up-a-plan-to-save-them-will-transform-the-landscape/000001a2-a7f4-d43f-a1ae-a7fc72a40000",
+      "source": "Haaretz",
+      "author": "Nir Hasson",
+      "published": "2026-12-26T06:48:15",
+      "scraped_at": "2026-12-26T08:28:53.925509",
+      "guid": "https://www.haaretz.com/israel-news/2026-12-26/ty-article-magazine/.premium/israels-forests-are-drying-up-a-plan-to-save-them-will-transform-the-landscape/000001a2-a7f4-d43f-a1ae-a7fc72a40000"
     },
     {
-      "title": "Who will care for us?",
-      "description": "No one feels qualified enough to take over. I am 81 and need a successor. This answer comes from Sandy L., who leads the chevra kadisha in New Orleans, in a survey Kavod vNichum sent this fall to the volunteer groups that care for the Jewish dead and comfort mourners. Her words were among the... Read More The post Who will care for us? appeared first on eJewishPhilanthropy .",
-      "link": "https://ejewishphilanthropy.com/who-will-care-for-us/",
-      "source": "eJewish Philanthropy",
-      "author": "Sarit Wishnevski",
-      "published": "2026-12-18T14:57:07",
-      "scraped_at": "2026-12-18T18:40:09.682615",
-      "guid": "https://ejewishphilanthropy.com/?p=184286"
-    },
-    {
-      "title": "Your Daily Phil: Poll: Few U.S. Jews identify as Zionists; more aren’t sure",
-      "description": "The post Your Daily Phil: Poll: Few U.S. Jews identify as Zionists; more aren’t sure appeared first on eJewishPhilanthropy .",
-      "link": "https://ejewishphilanthropy.com/your-daily-phil-poll-few-u-s-jews-identify-as-zionists-more-arent-sure/",
-      "source": "eJewish Philanthropy",
-      "author": "EJP",
-      "published": "2026-12-18T16:14:49",
-      "scraped_at": "2026-12-18T18:40:09.682568",
-      "guid": "https://ejewishphilanthropy.com/?p=184305"
-    },
-    {
-      "title": "Zionist, anti-Zionist or 'unsure'? New poll finds young U.S. Jews evenly split",
-      "description": "Jewish American adults under 35 are about as likely to identify as anti-Zionist as they are to identify as Zionists, according to a survey released on Wednesday. The University of Maryland&#8217;s Critical Issues Poll found that American Jews ages 18–34 were almost evenly divided into four groups: 23% who identified as Zionist, 27% as non-Zionist, [&#8230;]",
-      "link": "https://jweekly.com/2026/12/18/zionist-anti-zionist-non-zionist-or-unsure-new-poll-finds-young-u-s-jews-evenly-split/",
-      "source": "J. Weekly",
-      "author": "Philissa Cramer",
-      "published": "2026-12-18T17:52:51",
-      "scraped_at": "2026-12-18T18:40:07.100385",
-      "guid": "https://jweekly.com/?p=314993"
-    },
-    {
-      "title": "New books on female artists, parenting, graphic design",
-      "description": "Books coverage is supported by a generous grant from The Milton and Sophie Meyer Fund. This is J.’s semi-regular column featuring new releases across genres by Jewish authors in Northern California. Writers have been busy creating new works about forgotten female artists, parenting, graphic design and more. You can find these books online or at [&#8230;]",
-      "link": "https://jweekly.com/2026/12/18/new-books-on-forgotten-jewish-women-artists-parenting-graphic-design/",
-      "source": "J. Weekly",
-      "author": "Rahel Knight",
-      "published": "2026-12-18T18:19:47",
-      "scraped_at": "2026-12-18T18:40:07.100333",
-      "guid": "https://jweekly.com/?p=314995"
-    },
-    {
-      "title": "The success of ‘NAZA’ reveals Israel’s failure in courting the American public",
-      "description": "Just two years after they released their Oscar-winning documentary No Other Land, Israeli filmmakers Yuval Abraham and Rachel Szor produced NAZA, which investigates the high civilian death toll in Gaza through testimony from IDF soldiers. In October, NAZA was picked up by Neon, a film distributor whose roster includes Anora, Parasite, and this year&#8217;s Palme... The post The success of &#8216;NAZA&#8217; reveals Israel’s failure in courting the American public appeared first on The Forward .",
-      "link": "https://forward.com/culture/869355/naza-abraham-szor-success-no-other-land-distributor-israel-america/",
+      "title": "From the Olympics to ‘DWTS’: The top 10 Jewish sports moments of 2026",
+      "description": "(JTA) — It may sound like hyperbole, but 2026 was one of the most momentous years for Jewish and Israeli athletes this century. In fact, two of the biggest Jewish sports stories of the past 25 years occurred one week apart in February. Jewish and Israeli athletes made history in a number of sports, from... The post From the Olympics to ‘DWTS’: The top 10 Jewish sports moments of 2026 appeared first on The Forward .",
+      "link": "https://forward.com/fast-forward/870399/from-the-olympics-to-dwts-the-top-10-jewish-sports-moments-of-2026/",
       "source": "The Forward",
-      "author": "Olivia Haynie",
-      "published": "2026-12-18T15:28:08",
-      "scraped_at": "2026-12-18T18:40:14.547509",
-      "guid": "https://forward.com/?p=869355"
+      "author": "Jacob Gurvis",
+      "published": "2026-12-26T10:55:13",
+      "scraped_at": "2026-12-26T15:33:03.114098",
+      "guid": "https://forward.com/?p=870399"
     },
     {
-      "title": "Royal commission finds Australian Jews remain under threat a year after Bondi",
-      "description": "The inquiry found no reasonable basis to conclude that additional counterterrorism resources would have enabled authorities to detect and prevent the attack. -- The post Royal commission finds Australian Jews remain under threat a year after Bondi appeared first on Jewish Telegraphic Agency .",
-      "link": "https://www.jta.org/2026/12/18/global/royal-commission-finds-australian-jews-remain-under-threat-a-year-after-bondi",
+      "title": "12 things Jewish New York lost and gained in 2026",
+      "description": "(JTA) — For many Jewish New Yorkers, it will be hard to dwell on losses at the end of this year. After all, 2026 was the year the Knicks won the NBA Finals, their first Larry O’Brien trophy in more than half a century. But a championship ring wasn’t the only thing locals picked up... The post 12 things Jewish New York lost and gained in 2026 appeared first on The Forward .",
+      "link": "https://forward.com/fast-forward/870375/12-things-jewish-new-york-lost-and-gained-in-2026/",
+      "source": "The Forward",
+      "author": "Joseph Strauss",
+      "published": "2026-12-26T11:00:12",
+      "scraped_at": "2026-12-26T15:33:03.114063",
+      "guid": "https://forward.com/?p=870375"
+    },
+    {
+      "title": "Eisenkot's planned defense budget puts Israel at risk of another lost decade",
+      "description": "Following the Yom Kippur War of 1973, Israel experienced inflated and wasteful defense budgets and a long period of low investment. If the defense budget in the coming six years amounts to $333 billion, the result will be another lost decade",
+      "link": "https://www.haaretz.com/opinion/editorial/2026-12-27/ty-article-opinion/eisenkots-planned-defense-budget-puts-israel-at-risk-of-another-lost-decade/000001a2-b41d-da91-afeb-fc9f714c0000",
+      "source": "Haaretz",
+      "author": "Haaretz Editorial",
+      "published": "2026-12-27T03:48:32",
+      "scraped_at": "2026-12-27T04:40:23.965705",
+      "guid": "https://www.haaretz.com/opinion/editorial/2026-12-27/ty-article-opinion/eisenkots-planned-defense-budget-puts-israel-at-risk-of-another-lost-decade/000001a2-b41d-da91-afeb-fc9f714c0000"
+    },
+    {
+      "title": "IDSF survey: Reservists warn territorial withdrawals could erode trust in government",
+      "description": "A poll of 477 respondents, most of them active IDF reservists, found that 58% expect withdrawals from areas where they served to undermine their trust in Israel’s political leadership.",
+      "link": "https://www.jns.org/news/israel-news/idsf-survey-reservists-warn-territorial-withdrawals-could-erode-trust-in-government",
+      "source": "JNS",
+      "author": "Steve Linde",
+      "published": "2026-12-26T14:00:00",
+      "scraped_at": "2026-12-26T15:33:09.794517",
+      "guid": "https://www.jns.org/news/israel-news/idsf-survey-reservists-warn-territorial-withdrawals-could-erode-trust-in-government"
+    },
+    {
+      "title": "The settler shepherd who became a leader of a religious leftist anti-occupation movement",
+      "description": "Amana Shlomo grew up in a religious family in a West Bank settlement, never having met a Palestinian – or a leftist. She talks about her radical transformation into a leader of Smol Emuni, Israel's Faithful Left movement",
+      "link": "https://www.haaretz.com/west-bank/2026-12-26/ty-article-magazine/.highlight/the-settler-shepherd-who-became-a-leader-of-a-religious-anti-occupation-movement/000001a2-a94e-dba8-a5f6-addefdad0000",
+      "source": "Haaretz",
+      "author": "Ayelett Shani",
+      "published": "2026-12-26T06:52:46",
+      "scraped_at": "2026-12-26T08:28:53.925484",
+      "guid": "https://www.haaretz.com/west-bank/2026-12-26/ty-article-magazine/.highlight/the-settler-shepherd-who-became-a-leader-of-a-religious-anti-occupation-movement/000001a2-a94e-dba8-a5f6-addefdad0000"
+    },
+    {
+      "title": "Americans who believe Netanyahu’s ouster signals Israel’s transformation will likely be disappointed",
+      "description": "Current policies on Iran, Gaza, two states and settlements are unlikely to change because most Israelis support them.",
+      "link": "https://www.jns.org/opinion/james-sinkinson/americans-who-believe-netanyahus-ouster-signals-israels-transformation-will-likely-be-disappointed",
+      "source": "JNS",
+      "author": "James Sinkinson",
+      "published": "2026-12-25T07:30:00",
+      "scraped_at": "2026-12-25T17:05:55.568441",
+      "guid": "https://www.jns.org/opinion/james-sinkinson/americans-who-believe-netanyahus-ouster-signals-israels-transformation-will-likely-be-disappointed"
+    },
+    {
+      "title": "Netanyahu's parting gift: A defense budget out of control",
+      "description": "Eisenkot has so far avoided making tough decisions on military spending, but the economy can't wait forever",
+      "link": "https://www.haaretz.com/israel-news/2026-12-26/ty-article/.premium/bibis-parting-gift-a-defense-budget-out-of-control/000001a2-a818-da91-afeb-e89f78970000",
+      "source": "Haaretz",
+      "author": "David Rosenberg",
+      "published": "2026-12-26T01:02:55",
+      "scraped_at": "2026-12-26T02:03:40.205523",
+      "guid": "https://www.haaretz.com/israel-news/2026-12-26/ty-article/.premium/bibis-parting-gift-a-defense-budget-out-of-control/000001a2-a818-da91-afeb-e89f78970000"
+    },
+    {
+      "title": "As some Conservative teens grow more observant, their schools and camps adapt",
+      "description": "Students and campers embrace rigorous practices as part of a post-Oct. 7 surge in Jewish engagement. -- The post As some Conservative teens grow more observant, their schools and camps adapt appeared first on Jewish Telegraphic Agency .",
+      "link": "https://www.jta.org/2026/12/25/religion/as-some-conservative-teens-grow-more-observant-their-schools-and-camps-adapt",
       "source": "JTA",
-      "author": "Nomi Kaltmann",
-      "published": "2026-12-18T15:33:36",
-      "scraped_at": "2026-12-18T18:40:11.884160",
-      "guid": "https://www.jta.org/?p=1915861"
-    },
-    {
-      "title": "Australian Jews remain under threat a year after Bondi, Royal Commission finds",
-      "description": "(JTA) — MELBOURNE — Australian Jews face rising antisemitism and remain under threat, according to a government-commissioned report released Friday, one year after a terror attack at a Hanukkah event on Bondi Beach claimed 16 lives. The report by Australia’s Royal Commission on Antisemitism and Social Cohesion is a three-volume tome that spans more than... The post Australian Jews remain under threat a year after Bondi, Royal Commission finds appeared first on The Forward .",
-      "link": "https://forward.com/fast-forward/869397/australian-jews-remain-under-threat-a-year-after-bondi-royal-commission-finds/",
-      "source": "The Forward",
-      "author": "Nomi Kaltmann",
-      "published": "2026-12-18T21:52:47",
-      "scraped_at": "2026-12-18T22:39:10.168019",
-      "guid": "https://forward.com/?p=869397"
+      "author": "Liat Gorlin",
+      "published": "2026-12-25T15:00:00",
+      "scraped_at": "2026-12-25T17:05:46.117225",
+      "guid": "https://www.jta.org/?p=1915009"
     }
   ]
 }
